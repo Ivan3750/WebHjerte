@@ -87,7 +87,7 @@ export default function RootLayout({ children }) {
                   logo: `${SITE_URL}/W.png`,
                   image: `${SITE_URL}/W.png`,
                   description:
-                    "WebHjerte er et lokalt webbureau i Horsens. Webdesign, hjemmesider og SEO til håndværkere og servicevirksomheder i Horsens og omegn.",
+                    "WebHjerte er et lokalt webbureau i Horsens. Webdesign, hjemmesider og SEO til virksomheder i alle brancher i Horsens og omegn.",
                   telephone: "+4542760577",
                   email: "hej@webhjerte.dk",
                   founder: { "@id": `${SITE_URL}/#ivan` },

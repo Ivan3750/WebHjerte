@@ -38,7 +38,7 @@ const AboutBlock = () => {
 
           <FadeUp as="p" delay={0.1} className="text-[15px] sm:text-[15px] text-[#5f5f5f] leading-[1.85] mb-7 max-w-xl">
             Ingen mellemled og ingen kedelige skabeloner. Bare mig, direkte dialog og en hjemmeside, der rent faktisk
-            virker for din forretning. Jeg bygger hjemmesider til håndværkere og servicefirmaer i Horsens og omegn, og
+            virker for din forretning. Jeg bygger hjemmesider til virksomheder i alle brancher i Horsens og omegn, og
             jeg tager mig personligt af hvert eneste projekt, fra første ide til lancering.
           </FadeUp>
 
