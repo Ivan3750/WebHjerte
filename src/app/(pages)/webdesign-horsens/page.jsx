@@ -136,7 +136,7 @@ const sections = [
   {
     h2: "Hvad koster webdesign i Horsens?",
     paragraphs: [
-      "Du får en fast pris, før vi går i gang – fra en enkel landingside til en hjemmeside med flere sider, SEO og booking. Se pakkerne og beregn din pris under Services, eller læs guiden til, hvad en hjemmeside koster i 2026.",
+      "Du får en fast pris, før vi går i gang – fra en enkel landingside til en hjemmeside med flere sider, SEO og booking. Se pakkerne og priserne under Services, eller læs guiden til, hvad en hjemmeside koster i 2026.",
     ],
     cta: { href: "/blog/hvad-koster-en-hjemmeside-2026", label: "Hvad koster en hjemmeside i 2026?" },
   },

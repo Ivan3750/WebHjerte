@@ -4,7 +4,6 @@ import HeroService from "./_components/HeroService";
 import WhatWeOfferBlock from "./_components/WhatWeOfferBlock";
 import PackagesBlock from "./_components/PackagesBlock";
 import { visibleLinks } from "../../data/hidden";
-import PriceCalculator from "../../components/ui/PriceCalculator";
 import FormToLead from "../../components/ui/FormToLead";
 import { FaqSplit, FaqLd } from "../../components/landing/shared";
 import { PromiseBlock } from "../../components/seo/ServiceLayout";
@@ -19,7 +18,7 @@ import { supportPlans } from "../../data/supportPlans";
 export const metadata = {
   title: "Hjemmeside pris: fra 2.500 kr – faste priser | WebHjerte",
   description:
-    "Hvad koster en hjemmeside? Landingside 2.500 kr, Basis 4.500 kr, Standard 8.500 kr og webshop fra 14.000 kr – fast pris inkl. moms. Se pakker og prisberegner.",
+    "Hvad koster en hjemmeside? Landingside 2.500 kr, Basis 4.500 kr, Standard 8.500 kr og webshop fra 14.000 kr – fast pris inkl. moms. Se pakkerne og hvad de indeholder.",
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "WebHjerte – webbureau i Horsens" }],
     title: "Priser på webdesign – klare pakker uden skjulte gebyrer | WebHjerte",
@@ -182,13 +181,6 @@ const Services = () => {
       <div id="priser" className="scroll-mt-[68px]">
         <PackagesBlock />
       </div>
-
-      {/* Prisberegner – den eneste side med beregner (plus AI SEO og vedligeholdelse) */}
-      <section className="scene bg-[#1c1e1e]">
-        <div className="max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 py-16 sm:py-24">
-          <PriceCalculator dark />
-        </div>
-      </section>
 
       <SupportTariffsBlock />
 

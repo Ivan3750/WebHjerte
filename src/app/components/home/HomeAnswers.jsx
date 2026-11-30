@@ -28,10 +28,10 @@ export const homeFaqs = [
     q: "Hvad koster en professionel hjemmeside?",
     a: [
       "Det afhænger af, hvor mange sider du har brug for, og hvilke funktioner siden skal have – fx booking, kontaktformular eller en webshop. En enkelt landingside er hurtigt lavet, mens en hjemmeside med flere sider, SEO og booking kræver mere arbejde. Hos mig aftaler vi en fast pris skriftligt, før jeg går i gang, så der ikke kommer overraskelser bagefter.",
-      "Leder du efter en billig hjemmeside, så kig på, hvad der er med. En skabelon uden SEO og support ender ofte med at blive bygget om, og så bliver den billigste løsning den dyreste. Se pakkerne og prisberegneren, eller læs guiden til, hvad en hjemmeside koster i 2026 – med de løbende udgifter til domæne og hosting.",
+      "Leder du efter en billig hjemmeside, så kig på, hvad der er med. En skabelon uden SEO og support ender ofte med at blive bygget om, og så bliver den billigste løsning den dyreste. Se pakkerne, eller læs guiden til, hvad en hjemmeside koster i 2026 – med de løbende udgifter til domæne og hosting.",
     ],
     links: [
-      { href: "/services#priser", label: "Priser og prisberegner" },
+      { href: "/services#priser", label: "Priser og pakker" },
       { href: "/blog/hvad-koster-en-hjemmeside-2026", label: "Hvad koster en hjemmeside i 2026?" },
       { href: "/blog/hvad-koster-en-hjemmeside-om-aaret", label: "Hvad koster den om året?" },
       { href: "/blog/hvor-lang-tid-tager-det-at-lave-en-hjemmeside", label: "Hvor lang tid tager det?" },
