@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Instagram, Facebook, Linkedin, Mail } from "lucide-react";
 import { visibleLinks } from "../data/hidden";
+import CurrentYear from "./ui/CurrentYear";
 
 const allGroups = [
   {
@@ -142,7 +143,7 @@ const Footer = () => {
 
         {/* Bund */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-6 border-t border-white/10">
-          <p className="text-[13px] text-[#8a9696]">© 2026 WebHjerte · CVR: 46485823 · Horsens</p>
+          <p className="text-[13px] text-[#8a9696]">© <CurrentYear /> WebHjerte · CVR: 46485823 · Horsens</p>
           <div className="text-[13px] text-[#8a9696] flex gap-6">
             {legalLinks.map(({ href, label }) => (
               <Link key={href} href={href} className="hover:text-white transition-colors">

@@ -85,6 +85,7 @@ const jsonLd = {
             priceCurrency: "DKK",
             valueAddedTaxIncluded: true,
           },
+          priceValidUntil: "2027-12-31",
           availability: "https://schema.org/InStock",
           itemOffered: { "@type": "Service", name: p.name, description: p.description },
         })),

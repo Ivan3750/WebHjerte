@@ -6,11 +6,12 @@ const path = "/blog/hvad-koster-en-hjemmeside-2026";
 // Search Console: siden får flest visninger på hele sitet (pris-søgninger), men lå på side 5.
 // Derfor en komplet prisguide med markedspriser, typer, årlige udgifter og tilbudstjekliste.
 const article = {
-  title: "Hvad koster en hjemmeside i 2026? Fra 2.500 kr",
+  title: "Hvad koster en hjemmeside i 2027? Fra 2.500 kr",
   description:
-    "Hvad koster en hjemmeside i 2026? Fra 2.500 kr til fast pris – og 25.000–150.000 kr hos et bureau. Se priser pr. type, årlige udgifter og beregn din egen pris.",
+    "Hvad koster en hjemmeside i 2027? Fra 2.500 kr til fast pris – og 25.000–150.000 kr hos et bureau. Se priser pr. type, årlige udgifter og en tjekliste til tilbud.",
   keywords: [
     "hvad koster en hjemmeside",
+    "hvad koster en hjemmeside 2027",
     "hvad koster en hjemmeside 2026",
     "hjemmeside pris",
     "hjemmesidepriser",
@@ -22,7 +23,7 @@ const article = {
     "hvad koster det at lave en webshop",
   ],
   published: "2026-10-28",
-  updated: "2026-11-10",
+  updated: "2026-11-30",
 };
 
 const sections = [
@@ -30,7 +31,7 @@ const sections = [
     h2: "Det første spørgsmål, alle stiller",
     paragraphs: [
       "“Hvad koster det?” er næsten altid det første, jeg bliver spurgt om – og det er et fair spørgsmål. Problemet er, at svaret på nettet ofte er “det kommer an på”. Det hjælper ingen, når man skal lægge et budget.",
-      "Så her får du rigtige tal. Både hvad det typisk koster i Danmark i 2026, og hvad det koster hos mig. Jeg har selv kigget på mange tilbud, som kunder har fået andre steder, og priserne nedenfor er dem, jeg oftest ser.",
+      "Så her får du rigtige tal. Både hvad det typisk koster i Danmark i 2027, og hvad det koster hos mig. Jeg har selv kigget på mange tilbud, som kunder har fået andre steder, og priserne nedenfor er dem, jeg oftest ser.",
     ],
   },
   {
@@ -205,9 +206,9 @@ export default function HvadKosterEnHjemmesidePage() {
     <ContentPage
       path={path}
       type="article"
-      name="Hvad koster en hjemmeside i 2026?"
+      name="Hvad koster en hjemmeside i 2027?"
       eyebrow="Guide · Priser · 10 min. læsning"
-      h1="Hvad koster en hjemmeside i 2026? Priser og eksempler"
+      h1="Hvad koster en hjemmeside i 2027? Priser og eksempler"
       intro="Rigtige tal i stedet for “det kommer an på”. Hvad en hjemmeside koster hos en hjemmesidebygger, en freelancer og et bureau – og hvad den koster hos mig."
       summary="En hjemmeside til en lille virksomhed koster typisk 5.000–40.000 kr hos en freelancer og 25.000–150.000 kr hos et webbureau. En webshop koster typisk 15.000–100.000+ kr. Hos WebHjerte koster en landingside 2.500 kr, en Basis-hjemmeside 4.500 kr, en Standard-hjemmeside 8.500 kr og webshops eller skræddersyede løsninger fra 14.000 kr – alle til fast pris inkl. moms. Løbende udgifter er typisk 2.500–6.000 kr om året."
       sections={sections}

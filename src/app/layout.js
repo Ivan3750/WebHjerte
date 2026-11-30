@@ -115,6 +115,7 @@ export default function RootLayout({ children }) {
                     ].map(([name, price, description]) => ({
                       "@type": "Offer",
                       priceCurrency: "DKK",
+                      priceValidUntil: "2027-12-31",
                       priceSpecification: { "@type": "PriceSpecification", minPrice: price, priceCurrency: "DKK", valueAddedTaxIncluded: true },
                       itemOffered: { "@type": "Service", name, description, provider: { "@id": `${SITE_URL}/#organization` } },
                     })),

@@ -109,9 +109,9 @@ const sections = [
     ],
   },
   {
-    h2: "Hvad er godt webdesign i 2026?",
+    h2: "Hvad er godt webdesign i 2027?",
     paragraphs: [
-      "Godt webdesign handler ikke om at have flest effekter, men om at gøre det nemt for den rigtige besøgende at forstå dit tilbud og tage kontakt. I 2026 betyder det en hurtig side på mobil, et klart budskab øverst, tydelige knapper og tillidssignaler som anmeldelser, referencer og CVR-nummer.",
+      "Godt webdesign handler ikke om at have flest effekter, men om at gøre det nemt for den rigtige besøgende at forstå dit tilbud og tage kontakt. I 2027 betyder det en hurtig side på mobil, et klart budskab øverst, tydelige knapper og tillidssignaler som anmeldelser, referencer og CVR-nummer.",
       "Designet skal også hjælpe dig med at blive fundet på Google: klare overskrifter, hurtig indlæsning og tekster, der svarer på det, kunderne spørger om. Et flot design, som ingen finder, er spild af penge.",
     ],
   },
@@ -138,7 +138,7 @@ const sections = [
     paragraphs: [
       "Du får en fast pris, før vi går i gang – fra en enkel landingside til en hjemmeside med flere sider, SEO og booking. Se pakkerne og priserne under Services, eller læs guiden til, hvad en hjemmeside koster i 2026.",
     ],
-    cta: { href: "/blog/hvad-koster-en-hjemmeside-2026", label: "Hvad koster en hjemmeside i 2026?" },
+    cta: { href: "/blog/hvad-koster-en-hjemmeside-2026", label: "Hvad koster en hjemmeside i 2027?" },
   },
   {
     h2: "Webdesign i Horsens og resten af Jylland",

@@ -152,7 +152,7 @@ export default function Home() {
               <FadeUp as="p" delay={0.2} className="text-[15px] text-[#5f5f5f] leading-[1.85] mt-4">
                 Skal du først finde ud af, hvad det hele koster, så start med guiden{" "}
                 <Link href="/blog/hvad-koster-en-hjemmeside-2026" className="text-[#1c1e1e] font-medium underline underline-offset-4 decoration-[#00a8e8] hover:text-[#00a8e8]">
-                  Hvad koster en hjemmeside i 2026?
+                  Hvad koster en hjemmeside i 2027?
                 </Link>
                 {" "}eller se{" "}
                 <Link href="/blog/hvor-lang-tid-tager-det-at-lave-en-hjemmeside" className="text-[#1c1e1e] font-medium underline underline-offset-4 decoration-[#00a8e8] hover:text-[#00a8e8]">

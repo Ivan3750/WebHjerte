@@ -32,7 +32,7 @@ export const homeFaqs = [
     ],
     links: [
       { href: "/services#priser", label: "Priser og pakker" },
-      { href: "/blog/hvad-koster-en-hjemmeside-2026", label: "Hvad koster en hjemmeside i 2026?" },
+      { href: "/blog/hvad-koster-en-hjemmeside-2026", label: "Hvad koster en hjemmeside i 2027?" },
       { href: "/blog/hvad-koster-en-hjemmeside-om-aaret", label: "Hvad koster den om året?" },
       { href: "/blog/hvor-lang-tid-tager-det-at-lave-en-hjemmeside", label: "Hvor lang tid tager det?" },
     ],

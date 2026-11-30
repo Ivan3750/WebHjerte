@@ -16,11 +16,11 @@ export const metadata = {
 const legacy = [
   {
     href: "/blog/hvad-koster-en-hjemmeside-2026",
-    title: "Hvad koster en hjemmeside i 2026?",
+    title: "Hvad koster en hjemmeside i 2027?",
     desc: "Rigtige tal: hjemmesidebygger, freelancer og bureau sammenlignet – og hvad en hjemmeside koster hos mig.",
     category: "Priser",
     readMinutes: 10,
-    updated: "2026-11-10",
+    updated: "2026-11-30",
   },
 ];
 

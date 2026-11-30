@@ -1,6 +1,6 @@
 # Sider på webhjerte.dk
 
-Opdateret: 30. november 2026 (Black Friday fjernet med 301 til /services; forsiden skrevet til håndværkere i Horsens; AI SEO og chatbot er tilvalg). Tidligere: 27. november 2026 (7 nye sæson-guides om jul, nytår og 2027 i bloggen). Tidligere: 25. november 2026 (SEO-gennemgang ud fra Search Console: /webdesign-horsens genåbnet, nye titler, flere interne links).
+Opdateret: 30. november 2026 (klar til 2027: årstal i guider og titler, selvopdaterende årstal i footeren, priser gyldige til 31.12.2027 i schema; Black Friday fjernet med 301 til /services; forsiden skrevet til håndværkere i Horsens; AI SEO og chatbot er tilvalg). Tidligere: 27. november 2026 (7 nye sæson-guides om jul, nytår og 2027 i bloggen). Tidligere: 25. november 2026 (SEO-gennemgang ud fra Search Console: /webdesign-horsens genåbnet, nye titler, flere interne links).
 Tidligere opdatering: 16. november 2026 (aften). Branchesider, 'hjemmeside til virksomhed' og /hjemmeside-pris er fjernet med 301 til /services. Indholdssider viser nu hele deres tekst og FAQ (se `components/seo/ServiceLayout.jsx`), og SEO-titler/ekstra afsnit ligger i `data/content/extra.js`. Alle sider findes stadig i koden. De skjulte sider er **ikke** slettet –
 de returnerer bare 404, er fjernet fra menu, footer, interne links, sitemap og `llms.txt`.
 
