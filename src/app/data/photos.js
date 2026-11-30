@@ -38,17 +38,31 @@ export const photos = {
     hero: ivan,
     work: { src: Hireon, alt: "En af de hjemmesider, WebHjerte holder kørende" },
   },
+  // Bysiderne viser færdige hjemmesider, ikke portrættet af Ivan
   "webbureau-vejle": {
     hero: { src: Hesteklub, alt: "Hjemmeside til en hesteklub, bygget af WebHjerte" },
-    work: ivan,
+    work: { src: Pizzle, alt: "Restauranthjemmeside med egen onlinebestilling, bygget af WebHjerte" },
   },
   "webbureau-midtjylland": {
-    work: ivan,
+    work: { src: Workout, alt: "Hjemmeside til et fitnesscenter, vist på computer og mobil" },
   },
   "webbureau-aarhus": {
-    hero: ivan,
+    hero: { src: Improve, alt: "Skræddersyet hjemmeside med online booking, bygget af WebHjerte" },
     work: { src: Monolit, alt: "B2B-hjemmeside bygget af WebHjerte" },
   },
 };
+
+// Branchesiderne bruger portrættet af Ivan ved siden af løfterne (ingen fremmede kunders billeder).
+for (const slug of [
+  "hjemmeside-til-haandvaerkere",
+  "hjemmeside-til-vvs",
+  "hjemmeside-til-elektriker",
+  "hjemmeside-til-tomrer",
+  "hjemmeside-til-maler",
+  "hjemmeside-til-murer",
+  "hjemmeside-til-blikkenslager",
+]) {
+  photos[slug] = { work: ivan };
+}
 
 export const photoFor = (slug, slot) => photos[slug]?.[slot] || (slot === "work" ? ivan : null);

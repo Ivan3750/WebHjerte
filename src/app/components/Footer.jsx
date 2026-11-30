@@ -39,6 +39,9 @@ const allGroups = [
       { href: "/hjemmeside-til-vvs", label: "VVS" },
       { href: "/hjemmeside-til-elektriker", label: "Elektrikere" },
       { href: "/hjemmeside-til-tomrer", label: "Tømrere" },
+      { href: "/hjemmeside-til-maler", label: "Malere" },
+      { href: "/hjemmeside-til-murer", label: "Murere" },
+      { href: "/hjemmeside-til-blikkenslager", label: "Blikkenslagere" },
     ],
   },
   {
@@ -97,7 +100,7 @@ const Footer = () => {
               Web<span className="text-[#00a8e8]">Hjerte</span>
             </p>
             <p className="text-[15px] text-[#b4bdbd] leading-[1.7] max-w-[300px] mb-6">
-              Enkle, hurtige hjemmesider til håndværkere og servicevirksomheder i Horsens og omegn.
+              Enkle, hurtige hjemmesider til virksomheder i Horsens og omegn.
             </p>
             <Link href="/kontakt" className="btn-primary mb-8">
               Få et gratis tilbud

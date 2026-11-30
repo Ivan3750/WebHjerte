@@ -18,9 +18,9 @@ const TilbydeSection = dynamic(() => import("./components/home/TilbydeSection"))
 const HomeCases = dynamic(() => import("./components/home/HomeCases"));
 
 export const metadata = {
-  title: "Hjemmeside til håndværkere i Horsens – fra 2.500 kr | WebHjerte",
+  title: "Hjemmeside til virksomheder i Horsens – fra 2.500 kr | WebHjerte",
   description:
-    "Hjemmeside til VVS, el, tømrer, værksted og salon i Horsens: fast pris fra 2.500 kr, live på 2–10 dage. Se første design på 48 timer – 0 kr, hvis det ikke passer.",
+    "Hjemmeside til din virksomhed i Horsens, uanset branche: fast pris fra 2.500 kr, live på 2–10 dage. Se første design på 48 timer – 0 kr, hvis det ikke passer.",
   keywords: [
     "webbureau Horsens",
     "webdesign Horsens",
@@ -40,9 +40,9 @@ export const metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Hjemmeside til håndværkere og servicefirmaer i Horsens | WebHjerte",
+    title: "Hjemmeside til virksomheder i Horsens | WebHjerte",
     description:
-      "Hurtige hjemmesider til håndværkere og servicefirmaer i Horsens og omegn. Fast pris og direkte kontakt med udvikleren – ingen mellemled.",
+      "Hurtige hjemmesider til lokale virksomheder i Horsens og omegn: håndværkere, klinikker, butikker, caféer og konsulenter. Fast pris og direkte kontakt med udvikleren – ingen mellemled.",
     url: "https://www.webhjerte.dk/",
     siteName: "WebHjerte",
     locale: "da_DK",
@@ -50,9 +50,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hjemmeside til håndværkere og servicefirmaer i Horsens | WebHjerte",
+    title: "Hjemmeside til virksomheder i Horsens | WebHjerte",
     description:
-      "Hurtige hjemmesider til håndværkere og servicefirmaer i Horsens og omegn. Fast pris og direkte kontakt med udvikleren – ingen mellemled.",
+      "Hurtige hjemmesider til lokale virksomheder i Horsens og omegn: håndværkere, klinikker, butikker, caféer og konsulenter. Fast pris og direkte kontakt med udvikleren – ingen mellemled.",
   },
 };
 
@@ -61,7 +61,7 @@ const jsonLd = {
   "@type": "WebPage",
   "@id": "https://www.webhjerte.dk/#webpage",
   url: "https://www.webhjerte.dk/",
-  name: "Hjemmeside til håndværkere i Horsens – fra 2.500 kr | WebHjerte",
+  name: "Hjemmeside til virksomheder i Horsens – fra 2.500 kr | WebHjerte",
   inLanguage: "da-DK",
   isPartOf: { "@id": "https://www.webhjerte.dk/#website" },
   about: { "@id": "https://www.webhjerte.dk/#organization" },
@@ -141,12 +141,12 @@ export default function Home() {
                 className="text-[#1c1e1e] font-semibold tracking-tight leading-[1.12] text-[clamp(24px,2.6vw,34px)] mb-6"
               />
               <FadeUp as="p" data-speakable delay={0.1} className="text-[15px] text-[#5f5f5f] leading-[1.85] mb-4">
-                WebHjerte bygger hjemmesider til håndværkere og servicefirmaer i Horsens fra 2.500 kr (inkl. moms) med levering på 2–10 dage. Jeg hjælper lokale virksomheder med at blive fundet på Google og omsætte
+                WebHjerte bygger hjemmesider til virksomheder i Horsens fra 2.500 kr (inkl. moms) med levering på 2–10 dage. Jeg hjælper lokale virksomheder, fra håndværkere og klinikker til butikker, caféer og konsulenter, med at blive fundet på Google og omsætte
                 besøgende til henvendelser. Du får en hurtig, mobilvenlig hjemmeside med SEO bygget ind fra første dag –
                 til en fast pris, så du ved præcis, hvad det koster.
               </FadeUp>
               <FadeUp as="p" delay={0.15} className="text-[15px] text-[#5f5f5f] leading-[1.85]">
-                Jeg er baseret i Horsens og arbejder først og fremmest med håndværkere og servicevirksomheder i Horsens og omegn. Du har én
+                Jeg er baseret i Horsens og arbejder med virksomheder i alle brancher i Horsens og omegn. Du har én
                 kontaktperson fra første samtale til lancering – ingen mellemled, ingen overraskelser.
               </FadeUp>
               <FadeUp as="p" delay={0.2} className="text-[15px] text-[#5f5f5f] leading-[1.85] mt-4">

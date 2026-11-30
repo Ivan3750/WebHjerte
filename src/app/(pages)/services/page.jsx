@@ -125,6 +125,9 @@ const trades = visibleLinks([
   { href: "/hjemmeside-til-vvs", title: "VVS", desc: "Akutte opkald og badeværelsesprojekter." },
   { href: "/hjemmeside-til-elektriker", title: "Elektrikere", desc: "Autorisation, tillid og elbil-ladere." },
   { href: "/hjemmeside-til-tomrer", title: "Tømrere", desc: "Vis projekterne, og få bedre opgaver." },
+  { href: "/hjemmeside-til-maler", title: "Malere", desc: "Før/efter-billeder og et tilbud, der er til at forstå." },
+  { href: "/hjemmeside-til-murer", title: "Murere", desc: "Fliser, puds og tilbygninger – vis det færdige arbejde." },
+  { href: "/hjemmeside-til-blikkenslager", title: "Blikkenslagere", desc: "Tagrender, tage og stormskader – også når det haster." },
   { href: "/hjemmeside-til-restauranter", title: "Restauranter", desc: "Menu, booking og bestilling uden mellemled." },
   { href: "/hjemmeside-til-saloner", title: "Saloner", desc: "Booking, prisliste og billeder." },
 ]);

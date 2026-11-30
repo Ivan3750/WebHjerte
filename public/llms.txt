@@ -66,6 +66,13 @@
 - [Hosting og vedligeholdelse](https://www.webhjerte.dk/hosting-og-vedligeholdelse): Hvad koster det at have en hjemmeside kørende? Hosting, domæne, backup og opdateringer forklaret – og vedligeholdelse fra 249 kr/md uden binding.
 - [Webbureau Aarhus](https://www.webhjerte.dk/webbureau-aarhus): Webbureau til virksomheder i Aarhus: hjemmesider fra 2.500 kr, lokal SEO og direkte kontakt. Baseret i Horsens, ca. 45 minutter væk.
 - [Webbureau Vejle](https://www.webhjerte.dk/webbureau-vejle): Hjemmesider til virksomheder i Vejle og trekantsområdet: fast pris fra 2.500 kr, første design på 48 timer og direkte kontakt med udvikleren.
+- [Hjemmeside til håndværkere](https://www.webhjerte.dk/hjemmeside-til-haandvaerkere): Hvad kunderne leder efter, opbygningen der giver opkald, og fejlene der koster henvendelser. Hjemmeside til håndværkere – fast pris og første design på 48 timer.
+- [Hjemmeside til VVS-firma](https://www.webhjerte.dk/hjemmeside-til-vvs): Hjemmeside til VVS: én vej til den akutte kunde og én til badeværelsesprojektet. Lokal SEO i Horsens og omegn og fast pris.
+- [Hjemmeside til elektriker](https://www.webhjerte.dk/hjemmeside-til-elektriker): Hjemmeside til elektrikere: vis autorisation, priser og elbil-ladere, så kunden vælger dig. Lokal SEO, fast pris og første design på 48 timer.
+- [Hjemmeside til tømrer](https://www.webhjerte.dk/hjemmeside-til-tomrer): Hjemmeside til tømrere: projektgalleri, før/efter og en enkel tilbudsformular, der giver bedre opgaver. Lokal SEO og fast pris.
+- [Hjemmeside til maler](https://www.webhjerte.dk/hjemmeside-til-maler): Hjemmeside til malerfirmaer: vis før/efter, gør tilbuddet let at forstå og bliv fundet, når kunderne skal have malet. Praktiske råd til malere.
+- [Hjemmeside til murer](https://www.webhjerte.dk/hjemmeside-til-murer): Hjemmeside til murere: vis fliser, puds og tilbygninger, forklar forløbet og bliv valgt af både private kunder og entreprenører. Praktiske råd.
+- [Hjemmeside til blikkenslager](https://www.webhjerte.dk/hjemmeside-til-blikkenslager): Hjemmeside til blikkenslagere: gør det klart, hvad du laver ved tag og tagrender, få akutte henvendelser efter storm og vis dit arbejde. Praktiske råd.
 
 ## Guides
 - [Er din hjemmeside klar til jul? 12 ting at tjekke i december](https://www.webhjerte.dk/blog/hjemmeside-klar-til-jul-tjekliste): Tjekliste til din hjemmeside før julen: åbningstider, kontaktformular, betaling, levering, Google-profil og hastighed. 12 ting, du kan nå på en aften.
