@@ -57,7 +57,7 @@ export const seo = {
   "hjemmeside-til-haandvaerkere": {
     title: "Hjemmeside til håndværkere – flere opkald fra Google",
     description:
-      "Hvad kunderne leder efter, opbygningen der giver opkald, og fejlene der koster henvendelser. Hjemmeside til håndværkere – Lokal synlighed fra 9.500 kr.",
+      "Hvad kunderne leder efter, opbygningen der giver opkald, og fejlene der koster henvendelser. Hjemmeside til håndværkere – fast pris og første design på 48 timer.",
   },
   "hjemmeside-til-vvs": {
     title: "Hjemmeside til VVS-firma – akutte opkald og tilbud",

@@ -2,7 +2,7 @@
 // Skrevet som praktisk viden – hvad kunderne leder efter, hvad siden skal indeholde, og hvilke fejl man skal undgå.
 // Priser nævnes kun kort og peger videre til prisguiden, så siderne ikke gentager de samme tal.
 
-const rel = {
+export const rel = {
   haandvaerkere: {
     href: "/hjemmeside-til-haandvaerkere",
     title: "Hjemmeside til håndværkere",
@@ -11,6 +11,9 @@ const rel = {
   vvs: { href: "/hjemmeside-til-vvs", title: "Hjemmeside til VVS", desc: "Akutte opkald, serviceaftaler og lokale søgninger." },
   el: { href: "/hjemmeside-til-elektriker", title: "Hjemmeside til elektriker", desc: "Tillid, autorisation og elbil-ladere." },
   tomrer: { href: "/hjemmeside-til-tomrer", title: "Hjemmeside til tømrer", desc: "Vis projekterne, så kunden kan se kvaliteten." },
+  maler: { href: "/hjemmeside-til-maler", title: "Hjemmeside til maler", desc: "Før/efter, tydeligt tilbud og de rigtige årstider." },
+  murer: { href: "/hjemmeside-til-murer", title: "Hjemmeside til murer", desc: "Fliser, puds og tilbygninger – og samarbejde med andre fag." },
+  blikkenslager: { href: "/hjemmeside-til-blikkenslager", title: "Hjemmeside til blikkenslager", desc: "Tagrender, tage og stormskader." },
   saloner: { href: "/hjemmeside-til-saloner", title: "Hjemmeside til saloner", desc: "Booking, prisliste og billeder, der sælger tider." },
   restauranter: { href: "/hjemmeside-til-restauranter", title: "Hjemmeside til restauranter", desc: "Menu, booking og bestilling uden mellemled." },
   seo: { href: "/seo-horsens", title: "SEO Horsens", desc: "Sådan bliver du fundet af kunder i dit område." },
@@ -23,7 +26,6 @@ export const nichePages = [
   /* ─────────────────────────── Håndværkere (overblik) ─────────────────────────── */
   {
     slug: "hjemmeside-til-haandvaerkere",
-    nichePackage: "håndværkere", // viser pakken "Lokal synlighed"
     type: "service",
     title: "Hjemmeside til håndværkere i Horsens | WebHjerte",
     description:
@@ -124,7 +126,10 @@ export const nichePages = [
           { title: "VVS", tag: "Branche", text: "Akutte opkald, serviceaftaler og de søgninger, der kommer, når der er vand i kælderen.", href: "/hjemmeside-til-vvs", cta: "Se VVS-siden" },
           { title: "Elektriker", tag: "Branche", text: "Autorisation, tavler, fejlfinding og den hastigt voksende efterspørgsel på elbil-ladere.", href: "/hjemmeside-til-elektriker", cta: "Se elektrikerens side" },
           { title: "Tømrer", tag: "Branche", text: "Store projekter, hvor kunden vil se kvaliteten, før de ringer: terrasser, tilbygninger og køkkener.", href: "/hjemmeside-til-tomrer", cta: "Se tømrerens side" },
-          { title: "Maler, murer, gulvlægger m.fl.", tag: "Også muligt", text: "Samme principper gælder: ydelser, område, billeder og en nem vej til tilbud. Kontakt mig, så tilpasser jeg til dit fag." },
+          { title: "Maler", tag: "Branche", text: "Før/efter-billeder, et tilbud der er til at forstå, og de søgninger der kommer med årstiderne.", href: "/hjemmeside-til-maler", cta: "Se malerens side" },
+          { title: "Murer", tag: "Branche", text: "Fliser, puds og tilbygninger. Både private kunder og entreprenører skal kunne se, hvad du kan.", href: "/hjemmeside-til-murer", cta: "Se murerens side" },
+          { title: "Blikkenslager", tag: "Branche", text: "Tagrender, tage og stormskader. Kunden ved sjældent, hvad faget hedder, så siden skal oversætte.", href: "/hjemmeside-til-blikkenslager", cta: "Se blikkenslagerens side" },
+          { title: "Gulvlægger og andre fag", tag: "Også muligt", text: "Samme principper gælder: ydelser, område, billeder og en nem vej til tilbud. Kontakt mig, så tilpasser jeg til dit fag." },
         ],
       },
       {
@@ -172,7 +177,6 @@ export const nichePages = [
   /* ─────────────────────────── VVS ─────────────────────────── */
   {
     slug: "hjemmeside-til-vvs",
-    nichePackage: "VVS-firmaer", // viser pakken "Lokal synlighed"
     type: "service",
     title: "Hjemmeside til VVS-firma i Horsens | WebHjerte",
     description:
@@ -300,7 +304,6 @@ export const nichePages = [
   /* ─────────────────────────── Elektriker ─────────────────────────── */
   {
     slug: "hjemmeside-til-elektriker",
-    nichePackage: "elektrikere", // viser pakken "Lokal synlighed"
     type: "service",
     title: "Hjemmeside til elektriker i Horsens | WebHjerte",
     description:
@@ -448,7 +451,6 @@ export const nichePages = [
   /* ─────────────────────────── Tømrer ─────────────────────────── */
   {
     slug: "hjemmeside-til-tomrer",
-    nichePackage: "tømrere", // viser pakken "Lokal synlighed"
     type: "service",
     title: "Hjemmeside til tømrer i Horsens | WebHjerte",
     description:

@@ -39,6 +39,9 @@ const allGroups = [
       { href: "/hjemmeside-til-vvs", label: "VVS" },
       { href: "/hjemmeside-til-elektriker", label: "Elektrikere" },
       { href: "/hjemmeside-til-tomrer", label: "Tømrere" },
+      { href: "/hjemmeside-til-maler", label: "Malere" },
+      { href: "/hjemmeside-til-murer", label: "Murere" },
+      { href: "/hjemmeside-til-blikkenslager", label: "Blikkenslagere" },
     ],
   },
   {

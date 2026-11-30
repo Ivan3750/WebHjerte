@@ -51,4 +51,17 @@ export const photos = {
   },
 };
 
+// Branchesiderne bruger portrættet af Ivan ved siden af løfterne (ingen fremmede kunders billeder).
+for (const slug of [
+  "hjemmeside-til-haandvaerkere",
+  "hjemmeside-til-vvs",
+  "hjemmeside-til-elektriker",
+  "hjemmeside-til-tomrer",
+  "hjemmeside-til-maler",
+  "hjemmeside-til-murer",
+  "hjemmeside-til-blikkenslager",
+]) {
+  photos[slug] = { work: ivan };
+}
+
 export const photoFor = (slug, slot) => photos[slug]?.[slot] || (slot === "work" ? ivan : null);
