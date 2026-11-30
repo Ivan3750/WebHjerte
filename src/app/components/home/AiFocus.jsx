@@ -10,9 +10,9 @@ import { isHiddenHref } from "../../data/hidden";
 const allCards = [
   {
     href: "/ai-chatbot-til-hjemmeside",
-    title: "AI-chatbot, der svarer 24/7",
-    text: "Svarer på dine priser og ydelser og booker tider – også når du sover.",
-    visual: <VisualChat a="Hvad koster en ny tagrende?" b="Fra 4.900 kr inkl. montering. Vil du have et tilbud?" />,
+    title: "Tilvalg: AI-chatbot",
+    text: "Svarer på dine ydelser og åbningstider og samler henvendelser. Tilkøb til din hjemmeside – pris aftales.",
+    visual: <VisualChat a="Kan I lave en terrasse til foråret?" b="Ja – send mål og et billede, så får du et tilbud." />,
   },
   {
     href: "/ai-automatisering-virksomhed",
@@ -22,14 +22,14 @@ const allCards = [
   },
   {
     href: "/geo-ai-synlighed",
-    title: "Bliv anbefalet af ChatGPT",
-    text: "Så du bliver nævnt, når kunder spørger AI om hjælp.",
+    title: "Tilvalg: AI-synlighed",
+    text: "Klare svar og ensartede oplysninger, så AI-assistenter kan forstå din virksomhed. Ingen garanti for at blive nævnt.",
     visual: <VisualAiAnswer />,
   },
   {
     href: "/ai-seo",
-    title: "AI SEO fra 3.500 kr",
-    text: "Højere i Google og med i Googles AI-oversigter.",
+    title: "Tilvalg: AI SEO fra 3.500 kr",
+    text: "Bedre indhold og struktur til Google. Tilkøb, når hjemmesiden er på plads.",
     visual: <VisualSeo />,
   },
 ];
@@ -46,7 +46,7 @@ export default function AiFocus() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
           <div>
             <RevealLines
-              lines={["Ikke bare en hjemmeside –", "AI, der arbejder for dig"]}
+              lines={["Når hjemmesiden er på plads –", "kan du bygge videre"]}
               className="text-white font-semibold tracking-tight leading-[1.1] text-[clamp(24px,2.6vw,34px)]"
             />
           </div>
@@ -55,7 +55,7 @@ export default function AiFocus() {
               href="/ai-seo"
               className="btn-primary"
             >
-              Se AI SEO
+              Se tilvalgene
             </Link>
           </FadeUp>
         </div>

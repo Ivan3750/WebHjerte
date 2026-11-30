@@ -12,15 +12,15 @@ const path = "/ai-chatbot-til-hjemmeside";
 const wrap = "max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 py-16 sm:py-24";
 
 export const metadata = {
-  title: "AI-chatbot til hjemmeside: svar kunder 24/7 | WebHjerte",
+  title: "AI-chatbot til hjemmeside – tilvalg | WebHjerte",
   description:
-    "AI-chatbot til hjemmeside eller webshop: svarer kunder, kvalificerer leads og booker tider – trænet på dine egne oplysninger. Fast pris.",
+    "AI-chatbot som tilvalg til din hjemmeside: svarer på de spørgsmål, kunderne oftest stiller, og samler henvendelser – ud fra dine egne oplysninger. Pris aftales.",
   keywords: ["AI chatbot hjemmeside", "chatbot til hjemmeside", "chatbot virksomhed", "chatbot webshop", "AI kundeservice", "AI booking"],
   alternates: { canonical: `https://www.webhjerte.dk${path}` },
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "WebHjerte – webbureau i Horsens" }],
-    title: "AI-chatbot til hjemmeside: svar kunder 24/7 | WebHjerte",
-    description: "En chatbot, der kender din virksomhed, svarer kunderne med det samme og sender dig henvendelserne.",
+    title: "AI-chatbot til hjemmeside – tilvalg | WebHjerte",
+    description: "En chatbot, der svarer ud fra dine egne oplysninger og sender dig henvendelserne. Tilvalg til din hjemmeside.",
     url: `https://www.webhjerte.dk${path}`,
     type: "website",
   },
@@ -29,7 +29,7 @@ export const metadata = {
 const faqsAll = [
   {
     q: "Hvad koster en AI-chatbot til hjemmesiden?",
-    a: "AI-funktioner indgår i skræddersyede løsninger fra 14.000 kr inkl. moms. En chatbot til en eksisterende hjemmeside aftales individuelt, og du får et fast tilbud inden for 24 timer.",
+    a: "En chatbot er et tilvalg oven på din hjemmeside, så den er ikke med i pakkerne. Prisen aftales ud fra, hvilke spørgsmål den skal svare på, og du får et fast tilbud, før jeg går i gang.",
   },
   {
     q: "Kan chatbotten finde på forkerte svar?",
@@ -65,8 +65,8 @@ export default function ChatbotPage() {
         path={path}
         name="AI-chatbot til hjemmeside"
         serviceType="AI-chatbot"
-        price="14000"
-        priceNote="AI-funktioner indgår i skræddersyede løsninger fra 14.000 kr (inkl. moms); chatbot til eksisterende hjemmeside aftales individuelt"
+        price={null}
+                priceNote="Tilvalg til hjemmesiden – pris aftales individuelt"
         description="AI-chatbot til hjemmeside eller webshop: svarer kunder, indsamler henvendelser og booker tider – trænet på dine egne oplysninger."
         faqs={faqs}
       />
@@ -78,11 +78,11 @@ export default function ChatbotPage() {
           <div className="text-center flex flex-col items-center mb-12 sm:mb-16">
             <RevealLines
               as="h1"
-              lines={["Chatbotten svarer dine kunder,", "mens du arbejder"]}
+              lines={["Chatbot som tilvalg:", "svar på de samme spørgsmål"]}
               className="maintitle !text-center !leading-[1.2] !text-[clamp(28px,3.4vw,46px)] mb-6 max-w-[28ch]"
             />
             <FadeUp as="p" delay={0.15} className="text-[16px] sm:text-[17px] text-[#b4bdbd] leading-[1.75] max-w-[60ch] mb-8">
-              En AI-chatbot, der kender din virksomhed, svarer på kundernes spørgsmål med det samme, samler henvendelser og booker tider – også uden for åbningstid. Prøv den selv herunder.
+              En AI-chatbot er et tilvalg, du kan lægge oven på din hjemmeside, når den er på plads. Den svarer ud fra dine egne oplysninger om ydelser, område og åbningstider og samler henvendelserne i din indbakke. Prøv et eksempel herunder.
             </FadeUp>
             <FadeUp delay={0.25} className="flex flex-wrap justify-center gap-3">
               <PrimaryLink href="/kontakt">Få et gratis forslag</PrimaryLink>

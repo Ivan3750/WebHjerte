@@ -4,10 +4,7 @@ import Link from "next/link";
 import Ivan from "../../assets/Ivan.jpg";
 import { FadeUp, RevealLines } from "./fx/Reveal";
 
-const quote = {
-  text: "Vi kan varmt anbefale Ivan! Han arbejder professionelt og hurtigt, kommer med nyttige anbefalinger og har tålmodighed med vores kaotiske ideer. Nem og behagelig kommunikation.",
-  name: "Vasyl",
-};
+import { featuredTestimonial as quote } from "../../data/testimonials";
 
 const AboutBlock = () => {
   return (
@@ -40,10 +37,9 @@ const AboutBlock = () => {
           />
 
           <FadeUp as="p" delay={0.1} className="text-[15px] sm:text-[15px] text-[#5f5f5f] leading-[1.85] mb-7 max-w-xl">
-            Ingen bureauer, ingen mellemled, ingen kedelige skabeloner. Bare mig, direkte dialog og en hjemmeside der
-            rent faktisk virker for din forretning. Jeg har hjulpet lokale virksomheder i Horsens og Midtjylland med at
-            gå fra usynlige til synlige online - og jeg tager mig personligt af hvert eneste projekt, fra første ide til
-            lancering.
+            Ingen mellemled og ingen kedelige skabeloner. Bare mig, direkte dialog og en hjemmeside, der rent faktisk
+            virker for din forretning. Jeg bygger hjemmesider til håndværkere og servicefirmaer i Horsens og omegn, og
+            jeg tager mig personligt af hvert eneste projekt, fra første ide til lancering.
           </FadeUp>
 
 

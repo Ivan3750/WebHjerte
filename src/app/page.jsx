@@ -5,7 +5,6 @@ import ScrollStatement from "./components/home/ScrollStatement";
 import AboutBlock from "./components/home/AboutBlock";
 import QuickLeadForm from "./components/ui/QuickLeadForm";
 import ScrollProgress from "./components/ui/ScrollProgress";
-import BlackFridaySection from "./components/home/BlackFridaySection";
 import AiFocus from "./components/home/AiFocus";
 import GuaranteesBlock from "./components/home/GuaranteesBlock";
 import HomeAnswers, { homeFaqs } from "./components/home/HomeAnswers";
@@ -17,12 +16,11 @@ import { isHiddenHref } from "./data/hidden";
 const BuildStory = dynamic(() => import("./components/home/BuildStory"));
 const TilbydeSection = dynamic(() => import("./components/home/TilbydeSection"));
 const HomeCases = dynamic(() => import("./components/home/HomeCases"));
-const StickyCallButton = dynamic(() => import("./components/ui/StickyCallButton"));
 
 export const metadata = {
-  title: "Webbureau i Horsens – hjemmeside fra 2.500 kr | WebHjerte",
+  title: "Hjemmeside til håndværkere i Horsens – fra 2.500 kr | WebHjerte",
   description:
-    "Lokalt webbureau i Horsens: hjemmesider i WordPress, Shopify eller kode til fast pris fra 2.500 kr. Se første design på 48 timer – 0 kr, hvis det ikke passer.",
+    "Hjemmeside til VVS, el, tømrer, værksted og salon i Horsens: fast pris fra 2.500 kr, live på 2–10 dage. Se første design på 48 timer – 0 kr, hvis det ikke passer.",
   keywords: [
     "webbureau Horsens",
     "webdesign Horsens",
@@ -42,9 +40,9 @@ export const metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Webbureau i Horsens | WebHjerte",
+    title: "Hjemmeside til håndværkere og servicefirmaer i Horsens | WebHjerte",
     description:
-      "Professionelle og hurtige hjemmesider til virksomheder i Horsens og Midtjylland. Direkte kontakt med udvikleren – ingen mellemled.",
+      "Hurtige hjemmesider til håndværkere og servicefirmaer i Horsens og omegn. Fast pris og direkte kontakt med udvikleren – ingen mellemled.",
     url: "https://www.webhjerte.dk/",
     siteName: "WebHjerte",
     locale: "da_DK",
@@ -52,9 +50,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Webbureau i Horsens | WebHjerte",
+    title: "Hjemmeside til håndværkere og servicefirmaer i Horsens | WebHjerte",
     description:
-      "Professionelle hjemmesider til virksomheder i Horsens og Midtjylland. Direkte kontakt med udvikleren – ingen mellemled.",
+      "Hurtige hjemmesider til håndværkere og servicefirmaer i Horsens og omegn. Fast pris og direkte kontakt med udvikleren – ingen mellemled.",
   },
 };
 
@@ -63,7 +61,7 @@ const jsonLd = {
   "@type": "WebPage",
   "@id": "https://www.webhjerte.dk/#webpage",
   url: "https://www.webhjerte.dk/",
-  name: "Webbureau Horsens – hjemmesider fra 2.500 kr | WebHjerte",
+  name: "Hjemmeside til håndværkere i Horsens – fra 2.500 kr | WebHjerte",
   inLanguage: "da-DK",
   isPartOf: { "@id": "https://www.webhjerte.dk/#website" },
   about: { "@id": "https://www.webhjerte.dk/#organization" },
@@ -106,7 +104,7 @@ const localLinks = [
     href: "/services#priser",
     title: "Hjemmeside priser",
     visual: <VisualPrice />,
-    desc: "Faste priser fra 2.500 kr inkl. moms og prisberegner – ingen skjulte gebyrer.",
+    desc: "Faste priser fra 2.500 kr inkl. moms – ingen skjulte gebyrer.",
   },
 ].filter((l) => !isHiddenHref(l.href));
 
@@ -125,7 +123,6 @@ export default function Home() {
       <ScrollProgress />
 
       <HomeHero />
-      <BlackFridaySection />
       <ScrollStatement />
       <BuildStory />
       <TilbydeSection />
@@ -140,16 +137,16 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
             <div>
               <RevealLines
-                lines={["Webbureau i Horsens, der", "leverer kunder – ikke", "bare et design"]}
+                lines={["Hjemmesider i Horsens, der", "giver dig kunder – ikke", "bare et design"]}
                 className="text-[#1c1e1e] font-semibold tracking-tight leading-[1.12] text-[clamp(24px,2.6vw,34px)] mb-6"
               />
               <FadeUp as="p" data-speakable delay={0.1} className="text-[15px] text-[#5f5f5f] leading-[1.85] mb-4">
-                WebHjerte er et webbureau i Horsens, der bygger hjemmesider fra 2.500 kr (inkl. moms) med levering på 2–10 dage. Som webbureau i Horsens hjælper jeg lokale virksomheder med at blive fundet på Google og omsætte
+                WebHjerte bygger hjemmesider til håndværkere og servicefirmaer i Horsens fra 2.500 kr (inkl. moms) med levering på 2–10 dage. Jeg hjælper lokale virksomheder med at blive fundet på Google og omsætte
                 besøgende til henvendelser. Du får en hurtig, mobilvenlig hjemmeside med SEO bygget ind fra første dag –
                 til en fast pris, så du ved præcis, hvad det koster.
               </FadeUp>
               <FadeUp as="p" delay={0.15} className="text-[15px] text-[#5f5f5f] leading-[1.85]">
-                Jeg er baseret i Horsens og arbejder med virksomheder i hele Midtjylland og Danmark. Du har én
+                Jeg er baseret i Horsens og arbejder først og fremmest med håndværkere og servicevirksomheder i Horsens og omegn. Du har én
                 kontaktperson fra første samtale til lancering – ingen mellemled, ingen overraskelser.
               </FadeUp>
               <FadeUp as="p" delay={0.2} className="text-[15px] text-[#5f5f5f] leading-[1.85] mt-4">
@@ -211,8 +208,8 @@ export default function Home() {
               {[
                 { label: "Svartid", value: "Inden for 24 timer" },
                 { label: "Første samtale", value: "Gratis & uforpligtende" },
-                { label: "Arbejdsområde", value: "Hele Danmark" },
-                { label: "Baseret i", value: "Horsens, Midtjylland" },
+                { label: "Arbejdsområde", value: "Horsens og omegn" },
+                { label: "Baseret i", value: "Horsens" },
               ].map(({ label, value }) => (
                 <div key={label} className="rounded-2xl bg-[#242828] border border-white/10 p-4 sm:p-5">
                 <p className="text-[13px] text-[#8a9696] mb-1.5">{label}</p>
@@ -232,7 +229,6 @@ export default function Home() {
         </div>
       </section>
 
-      <StickyCallButton />
     </>
   );
 }

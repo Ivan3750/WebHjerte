@@ -89,6 +89,21 @@ const PackagesBlock = () => {
           ))}
         </div>
 
+        {/* Én forklaring på de tre tider, så de ikke forveksles */}
+        <FadeUp as="ol" className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4 list-none p-0">
+          {[
+            ["Svar", "inden for 24 timer", "Du får et skriftligt svar og en fast pris."],
+            ["Første designudkast", "48 timer efter vores samtale", "Passer det ikke, betaler du 0 kr for designet."],
+            ["Levering", "efter pakke: 2, 5 eller 10 dage", "Tiden står på hver pakke ovenfor."],
+          ].map(([t, v, d], i) => (
+            <li key={t} className="rounded-2xl bg-white/70 border border-[#dfe6ea] px-5 py-4">
+              <p className="text-[11px] uppercase tracking-[0.12em] text-[#00a8e8]">{i + 1}. {t}</p>
+              <p className="mt-1 text-[15px] font-semibold text-[#1c1e1e]">{v}</p>
+              <p className="mt-1 text-[13px] text-[#5a5a5a] leading-snug">{d}</p>
+            </li>
+          ))}
+        </FadeUp>
+
         <FadeUp className="mt-6 rounded-3xl p-6 sm:p-8 bg-white border border-[#dfe6ea] grid grid-cols-1 md:grid-cols-[auto_1fr_1fr] gap-6 md:gap-10 items-start">
           <div className="flex items-center gap-3 md:self-center">
             <span className="w-11 h-11 rounded-2xl bg-[#00a8e8] flex items-center justify-center shrink-0">

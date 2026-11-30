@@ -6,15 +6,15 @@ import ContactForm from "../../../components/ui/ContactForm";
 import { FadeUp, RevealLines } from "../../../components/home/fx/Reveal";
 
 const channels = [
-  { label: "Ring til mig", value: "+45 42 76 05 77", href: "tel:+4542760577", hint: "Direkte til mig" },
   { label: "Skriv en e-mail", value: "hej@webhjerte.dk", href: "mailto:hej@webhjerte.dk", hint: "Svar inden for 24 timer" },
+  { label: "Telefon", value: "+45 42 76 05 77", href: "tel:+4542760577", hint: "Skriv gerne først – så svarer jeg skriftligt" },
 ];
 
 const facts = [
   { label: "Svartid", value: "Inden for 24 timer" },
   { label: "Første samtale", value: "Gratis & uforpligtende" },
-  { label: "Arbejdsområde", value: "Hele Danmark" },
-  { label: "Baseret i", value: "Horsens, Midtjylland" },
+  { label: "Arbejdsområde", value: "Horsens og omegn" },
+  { label: "Baseret i", value: "Horsens" },
 ];
 
 export default function KontaktClient() {

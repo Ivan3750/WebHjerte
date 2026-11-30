@@ -4,7 +4,6 @@ import HeroService from "./_components/HeroService";
 import WhatWeOfferBlock from "./_components/WhatWeOfferBlock";
 import PackagesBlock from "./_components/PackagesBlock";
 import { visibleLinks } from "../../data/hidden";
-import PriceCalculator from "../../components/ui/PriceCalculator";
 import FormToLead from "../../components/ui/FormToLead";
 import { FaqSplit, FaqLd } from "../../components/landing/shared";
 import { PromiseBlock } from "../../components/seo/ServiceLayout";
@@ -19,7 +18,7 @@ import { supportPlans } from "../../data/supportPlans";
 export const metadata = {
   title: "Hjemmeside pris: fra 2.500 kr – faste priser | WebHjerte",
   description:
-    "Hvad koster en hjemmeside? Landingside 2.500 kr, Basis 4.500 kr, Standard 8.500 kr og webshop fra 14.000 kr – fast pris inkl. moms. Se pakker og prisberegner.",
+    "Hvad koster en hjemmeside? Landingside 2.500 kr, Basis 4.500 kr, Standard 8.500 kr og webshop fra 14.000 kr – fast pris inkl. moms. Se pakkerne og hvad de indeholder.",
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "WebHjerte – webbureau i Horsens" }],
     title: "Priser på webdesign – klare pakker uden skjulte gebyrer | WebHjerte",
@@ -46,8 +45,7 @@ const packageLd = [
   { name: "Landingside", price: "2500", url: "/kontakt?pakke=landingside", description: "1 side, mobilvenlig, kontaktformular, basic SEO. Levering: 2 dage. Ændringer på sitet inkluderet i 30 dage." },
   { name: "Basis hjemmeside", price: "4500", url: "/kontakt?pakke=basis", description: "3–5 sider, mobilvenlig, kontaktformular, basic SEO. Levering: 5 dage. Ændringer på sitet inkluderet i 30 dage." },
   { name: "Standard hjemmeside", price: "8500", url: "/kontakt?pakke=standard", description: "Op til 8 sider, SEO, Google Analytics, booking og formularer. Levering: 10 dage. Ændringer på sitet inkluderet i 30 dage." },
-  { name: "Lokal synlighed", price: "9500", url: "/kontakt?pakke=lokal-synlighed", description: "Standard-hjemmeside + Google Business Profile, lokal SEO, anmeldelses-flow og 3 måneders vedligehold Standard. Til håndværkere og lokale servicevirksomheder." },
-  { name: "Skræddersyet løsning", price: "14000", url: "/kontakt?pakke=skraeddersyet", description: "Fuld tilpasning, integrationer, e-commerce og AI-funktioner. Fra 14.000 kr." },
+  { name: "Skræddersyet løsning", price: "14000", url: "/kontakt?pakke=skraeddersyet", description: "Fuld tilpasning, integrationer og e-commerce. AI-chatbot kan tilkøbes. Fra 14.000 kr." },
 ];
 
 const jsonLd = {
@@ -71,8 +69,8 @@ const jsonLd = {
       provider: orgRef,
       areaServed: [
         { "@type": "City", name: "Horsens" },
-        { "@type": "AdministrativeArea", name: "Midtjylland" },
-        { "@type": "Country", name: "Danmark" },
+        { "@type": "City", name: "Vejle" },
+        { "@type": "City", name: "Skanderborg" },
       ],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
@@ -183,13 +181,6 @@ const Services = () => {
       <div id="priser" className="scroll-mt-[68px]">
         <PackagesBlock />
       </div>
-
-      {/* Prisberegner – den eneste side med beregner (plus AI SEO og vedligeholdelse) */}
-      <section className="scene bg-[#1c1e1e]">
-        <div className="max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 py-16 sm:py-24">
-          <PriceCalculator dark />
-        </div>
-      </section>
 
       <SupportTariffsBlock />
 

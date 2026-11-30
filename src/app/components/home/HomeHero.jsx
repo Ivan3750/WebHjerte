@@ -183,14 +183,14 @@ export default function HomeHero() {
               <span className="pulse-ring absolute inset-0 rounded-full text-[#3ddc97]" />
               <span className="relative w-2 h-2 rounded-full bg-[#3ddc97]" />
             </span>
-            Horsens &amp; Midtjylland · Tager nye projekter
+            Horsens og omegn · Tager nye projekter
           </motion.div>
 
           {/* Samme regler som på de andre sider: blå Unbounded-overskrift, rolig underlinje og læsevenlig brødtekst */}
           <motion.h1 variants={item} className="mb-6">
-            <span className="maintitle block !text-left !leading-[1.15] !text-[clamp(28px,3.4vw,44px)]">Webbureau i Horsens</span>
-            <span className="block mt-3 max-w-[30ch] text-[clamp(18px,1.9vw,24px)] font-medium text-white leading-[1.4]">
-              Hjemmesider og AI-løsninger til fast pris – live på 2–10 dage
+            <span className="maintitle block !text-left !leading-[1.15] !text-[clamp(26px,3.1vw,40px)]">Hjemmeside til håndværkere og servicefirmaer i Horsens</span>
+            <span className="block mt-3 max-w-[34ch] text-[clamp(18px,1.9vw,24px)] font-medium text-white leading-[1.4]">
+              Fast pris fra 2.500 kr – live på 2–10 dage
             </span>
           </motion.h1>
 
@@ -198,22 +198,33 @@ export default function HomeHero() {
             variants={item}
             className="readable text-[#b4bdbd] text-[16px] sm:text-[17px] leading-[1.75] max-w-[54ch] mb-8"
           >
-            Hjemmesider på WordPress, Shopify eller skræddersyet kode – og AI, der svarer kunder,
-            booker tider og gør dig synlig i ChatGPT. Du taler direkte med mig, ikke et mellemled.
+            VVS, el, tømrer, autoværksted eller salon: du får en hurtig hjemmeside, en Google-profil og en
+            enkel kontaktformular, så kunderne finder dig og skriver til dig. Du taler direkte med mig,
+            ikke et mellemled.
           </motion.p>
 
-          <motion.div variants={item} className="flex items-center gap-5 flex-wrap mb-6">
-            <Link href="/services">
-              <Button name="Se priser" />
+          <motion.div variants={item} className="flex items-center gap-x-5 gap-y-3 flex-wrap mb-6">
+            <Link href="/kontakt">
+              <Button name="Skriv til mig" />
             </Link>
             <Link
-              href="/kontakt"
+              href="/services#priser"
               className="group inline-flex items-center gap-2 text-sm text-[#d6dcdc] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#00a8e8]"
             >
-              Skriv til mig
+              Se priser
               <ArrowIcon className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
             </Link>
           </motion.div>
+
+          <motion.p variants={item} className="text-[13px] text-[#8a9696] mb-5">
+            Ikke klar endnu?{" "}
+            <Link
+              href="/gratis-seo-tjek-horsens"
+              className="text-[#d6dcdc] underline underline-offset-4 decoration-[#00a8e8] hover:text-white"
+            >
+              Få et gratis SEO-tjek af din nuværende side
+            </Link>
+          </motion.p>
 
           <motion.p variants={item} className="flex items-start gap-2 text-[13px] text-[#b4bdbd] leading-snug">
             <span className="mt-0.5 shrink-0"><CheckIcon /></span>

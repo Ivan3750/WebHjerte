@@ -1,6 +1,6 @@
 # Sider på webhjerte.dk
 
-Opdateret: 27. november 2026 (7 nye sæson-guides om jul, nytår og 2027 i bloggen). Tidligere: 25. november 2026 (SEO-gennemgang ud fra Search Console: /webdesign-horsens genåbnet, nye titler, flere interne links).
+Opdateret: 30. november 2026 (Black Friday fjernet med 301 til /services; forsiden skrevet til håndværkere i Horsens; AI SEO og chatbot er tilvalg). Tidligere: 27. november 2026 (7 nye sæson-guides om jul, nytår og 2027 i bloggen). Tidligere: 25. november 2026 (SEO-gennemgang ud fra Search Console: /webdesign-horsens genåbnet, nye titler, flere interne links).
 Tidligere opdatering: 16. november 2026 (aften). Branchesider, 'hjemmeside til virksomhed' og /hjemmeside-pris er fjernet med 301 til /services. Indholdssider viser nu hele deres tekst og FAQ (se `components/seo/ServiceLayout.jsx`), og SEO-titler/ekstra afsnit ligger i `data/content/extra.js`. Alle sider findes stadig i koden. De skjulte sider er **ikke** slettet –
 de returnerer bare 404, er fjernet fra menu, footer, interne links, sitemap og `llms.txt`.
 
@@ -109,7 +109,7 @@ Ingen – `/webdesign-horsens` er åbnet igen.
 
 ## Fjernet helt
 - `/hjemmeside-til-haandvaerkere`, `-vvs`, `-elektriker`, `-tomrer`, `-restauranter`, `-saloner` og `/hjemmeside-til-virksomhed` → 301 til `/services`
-- `/hjemmeside-pris` → 301 til `/services#priser` (priser og prisberegner står nu på /services)
+- `/hjemmeside-pris` → 301 til `/services#priser` (priser og pakker står nu på /services)
 - `/freelancer-vs-bureau` → omdirigerer til `/om-mig`
 - `/ofte-stillede-spoergsmaal` (FAQ) → omdirigerer til `/`
 - `/webbureau-jylland` → 301 til `/webbureau-midtjylland`

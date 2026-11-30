@@ -14,7 +14,7 @@ export const homeFaqs = [
   {
     q: "Hvem laver hjemmesider i Horsens til fast pris?",
     a: [
-      "Det gør jeg. WebHjerte er mit webbureau i Horsens, og jeg både designer og bygger hjemmesiden selv – du taler med den samme person fra første samtale til lancering. Som webdesigner i Horsens kender jeg byen og oplandet, fra midtbyen til Hedensted, Brædstrup og Gedved, og jeg ved, hvordan lokale kunder søger efter dig på Google.",
+      "Det gør jeg. WebHjerte er mit firma i Horsens, og jeg både designer og bygger hjemmesiden selv – du taler med den samme person fra første samtale til lancering. Som webdesigner i Horsens kender jeg byen og oplandet, fra midtbyen til Hedensted, Brædstrup og Gedved, og jeg ved, hvordan lokale kunder søger efter dig på Google.",
       "Du får første designudkast inden for 48 timer, og er du ikke tilfreds med det, betaler du 0 kr for designet. Domæne og kode tilhører dig, og de fleste hjemmesider er klar på 2–10 dage.",
     ],
     links: [
@@ -28,10 +28,10 @@ export const homeFaqs = [
     q: "Hvad koster en professionel hjemmeside?",
     a: [
       "Det afhænger af, hvor mange sider du har brug for, og hvilke funktioner siden skal have – fx booking, kontaktformular eller en webshop. En enkelt landingside er hurtigt lavet, mens en hjemmeside med flere sider, SEO og booking kræver mere arbejde. Hos mig aftaler vi en fast pris skriftligt, før jeg går i gang, så der ikke kommer overraskelser bagefter.",
-      "Leder du efter en billig hjemmeside, så kig på, hvad der er med. En skabelon uden SEO og support ender ofte med at blive bygget om, og så bliver den billigste løsning den dyreste. Se pakkerne og prisberegneren, eller læs guiden til, hvad en hjemmeside koster i 2026 – med de løbende udgifter til domæne og hosting.",
+      "Leder du efter en billig hjemmeside, så kig på, hvad der er med. En skabelon uden SEO og support ender ofte med at blive bygget om, og så bliver den billigste løsning den dyreste. Se pakkerne, eller læs guiden til, hvad en hjemmeside koster i 2026 – med de løbende udgifter til domæne og hosting.",
     ],
     links: [
-      { href: "/services#priser", label: "Priser og prisberegner" },
+      { href: "/services#priser", label: "Priser og pakker" },
       { href: "/blog/hvad-koster-en-hjemmeside-2026", label: "Hvad koster en hjemmeside i 2026?" },
       { href: "/blog/hvad-koster-en-hjemmeside-om-aaret", label: "Hvad koster den om året?" },
       { href: "/blog/hvor-lang-tid-tager-det-at-lave-en-hjemmeside", label: "Hvor lang tid tager det?" },
@@ -76,7 +76,7 @@ export const homeFaqs = [
     q: "Er min nuværende hjemmeside god nok?",
     a: [
       "Det kan et gratis webtjek hurtigt give et billede af. Jeg gennemgår hastighed, mobilvisning, SEO og synlighed i Google og siger, hvad der bør rettes først – uden binding og uden at du skal købe noget bagefter.",
-      "Vil du have flere kunder til at finde dig, kan en AI-chatbot på siden svare på spørgsmål døgnet rundt, og AI SEO gør, at du også bliver nævnt, når kunderne spørger ChatGPT eller Google AI.",
+      "Når siden er på plads, kan du tilkøbe en AI-chatbot, der svarer på de samme spørgsmål igen og igen, og AI SEO, der gør dit indhold lettere at forstå for Google og AI-assistenter. Ingen kan love at blive nævnt i et AI-svar, så det er et tilvalg og ikke en del af grundpakken.",
     ],
     links: [
       { href: "/gratis-seo-tjek-horsens", label: "Gratis SEO-tjek" },

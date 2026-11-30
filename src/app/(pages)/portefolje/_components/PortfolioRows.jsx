@@ -66,6 +66,13 @@ export default function PortfolioRows({ projects }) {
 
                   <p className="text-[15px] text-[#5a5f5f] leading-[1.8] line-clamp-4 max-w-[54ch]">{p.overview}</p>
 
+                  {p.result && (
+                    <p className="flex flex-wrap items-baseline gap-x-3 text-[#1c1e1e]">
+                      <span className="text-[clamp(22px,2.2vw,28px)] font-semibold tracking-tight text-[#0092cb]">{p.result.value}</span>
+                      <span className="text-[14px] text-[#5a5f5f]">{p.result.label}</span>
+                    </p>
+                  )}
+
                   <ul className="flex flex-wrap gap-x-5 gap-y-2 pt-1">
                     {p.services.slice(0, 4).map((s) => (
                       <li key={s} className="flex items-center gap-2 text-[12.5px] text-[#3a3f3f]">

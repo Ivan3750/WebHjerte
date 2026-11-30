@@ -985,7 +985,7 @@ export const seasonArticles = [
         paragraphs: [
           "Jeg viser dig et designudkast hurtigt, typisk inden for 48 timer efter vores samtale. Passer det ikke, betaler du ikke for designet. Intet bygges, før du har godkendt det, og domæne og kode tilhører dig. Prisen står klart, før jeg går i gang, så du ikke får en overraskelse bagefter. Pakker og priser finder du under Services.",
         ],
-        cta: { href: "/services", label: "Se pakker og beregn din pris" },
+        cta: { href: "/services", label: "Se pakker og priser" },
       },
       {
         h2: "Vil du vide, hvad din side har brug for?",
@@ -999,7 +999,7 @@ export const seasonArticles = [
       { q: "Hvordan ved jeg, om jeg har brug for en ny hjemmeside?", a: "Hvis den ikke virker på mobil, er langsom, ikke giver henvendelser, eller ikke længere passer til din virksomhed, er det et godt tegn. Er det kun indholdet, der er forældet, kan en opfriskning være nok." },
       { q: "Hvornår er det bedst at få en ny hjemmeside?", a: "Januar og februar er et godt tidspunkt, fordi du kan være klar til foråret og slippe for at ændre noget i julen. Men det rigtige tidspunkt er, når du har tid til at give tekster og billeder, og ikke midt i din travleste periode." },
       { q: "Mister jeg min placering i Google ved en ny hjemmeside?", a: "Ikke nødvendigvis, men det kræver, at gamle adresser videresendes korrekt, og at indholdet ikke forsvinder. Det er noget, man planlægger fra starten." },
-      { q: "Hvad koster en ny hjemmeside?", a: "Det afhænger af, hvor stor den skal være, og hvad den skal kunne. Du kan se pakker og beregne din pris under Services, og du får altid en fast pris, før jeg går i gang." },
+      { q: "Hvad koster en ny hjemmeside?", a: "Det afhænger af, hvor stor den skal være, og hvad den skal kunne. Du kan se pakkerne og priserne under Services, og du får altid en fast pris, før jeg går i gang." },
     ],
     related: [
       { href: "/blog/nytaarstjek-hjemmeside-2027", title: "Nytårstjek", desc: "Se først, hvad der faktisk er galt." },

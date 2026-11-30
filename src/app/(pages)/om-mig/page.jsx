@@ -1,6 +1,7 @@
 import IntroOmOs from "./_components/IntroOmOs";
 import HistorieBlock from "./_components/HistorieBlock";
 import WhyEasyToWorkWithMe from "./_components/WhyEasyToWorkWithMe";
+import TestimonialBlock from "../../components/ui/TestimonialBlock";
 import { breadcrumbLd, SITE_URL } from "../../lib/seo";
 
 export const metadata = {
@@ -10,7 +11,7 @@ export const metadata = {
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "WebHjerte – webbureau i Horsens" }],
     title: "Om Ivan – Webudvikleren bag WebHjerte",
-    description: "Direkte kontakt med den person der bygger din hjemmeside – fra første samtale til lancering. Baseret i Horsens, arbejder i hele Danmark.",
+    description: "Direkte kontakt med den person der bygger din hjemmeside – fra første samtale til lancering. Baseret i Horsens, arbejder med virksomheder i Horsens og omegn.",
     url: "https://www.webhjerte.dk/om-mig",
     siteName: "WebHjerte",
     locale: "da_DK",
@@ -46,7 +47,7 @@ const jsonLd = {
       name: "Ivan Kohan",
       jobTitle: "Webudvikler og stifter af WebHjerte",
       description:
-        "Webudvikler i Horsens, der bygger hjemmesider, webshops og SEO til lokale virksomheder i Midtjylland og resten af Danmark.",
+        "Webudvikler i Horsens, der bygger hjemmesider, webshops og SEO til lokale virksomheder i Horsens og omegn.",
       image: `${SITE_URL}/ivan-kohan.jpg`,
       url: `${SITE_URL}/om-mig`,
       email: "hej@webhjerte.dk",
@@ -73,6 +74,7 @@ const OmOs = () => {
       />
       <IntroOmOs />
       <HistorieBlock />
+      <TestimonialBlock />
       <WhyEasyToWorkWithMe />
     </>
   );

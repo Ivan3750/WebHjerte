@@ -51,7 +51,7 @@ const faqsAll = [
   { q: "Hvad gør en WordPress-hjemmeside professionel?", a: "Et unikt design, hurtig indlæsning, korrekt SEO-opsætning, tydelige kontaktveje, sikkerhed og backup – og så få, velvalgte plugins, så siden ikke bliver langsom eller sårbar." },
   { q: "Kan I flytte eller forbedre min nuværende WordPress-side?", a: "Ja. Jeg kan redesigne, gøre en langsom WordPress-side hurtigere, rydde op i plugins eller flytte siden til ny hosting – uden at du mister dine placeringer på Google." },
   { q: "Hvad koster drift af en WordPress-hjemmeside?", a: "Domæne koster ca. 100–200 kr om året, og hosting typisk 50–300 kr om måneden. Vil du have opdateringer, backup og små rettelser, koster vedligeholdelse 249–799 kr om måneden. Det er frivilligt og kan opsiges løbende." },
-  { q: "Arbejder du kun i Horsens?", a: "Nej. Jeg sidder i Horsens, men bygger WordPress-hjemmesider til virksomheder i hele Danmark. Alt kan klares online." },
+  { q: "Arbejder du kun i Horsens?", a: "Jeg sidder i Horsens og arbejder først og fremmest med virksomheder i Horsens og omegn. Ligger du et andet sted i Midtjylland, så skriv – vi finder ud af, om det giver mening." },
 ];
 // Ingen kronebeløb på denne side (priser står under Services)
 const faqs = faqsWithoutPrices(faqsAll);
@@ -66,7 +66,7 @@ const jsonLd = {
       serviceType: "WordPress-udvikling",
       url,
       provider: { "@id": `${SITE_URL}/#organization` },
-      areaServed: { "@type": "Country", name: "Danmark" },
+      areaServed: { "@type": "City", name: "Horsens" },
       offers: {
         "@type": "Offer",
         priceCurrency: "DKK",
@@ -94,7 +94,7 @@ const WordpressHjemmeside = () => {
         actions={
           <>
             <PrimaryLink href="/kontakt">Få et gratis tilbud</PrimaryLink>
-            <GhostLink href="/blog/hvad-koster-en-hjemmeside-2026#prisberegner">Beregn pris</GhostLink>
+            <GhostLink href="/services#priser">Se priser</GhostLink>
           </>
         }
       />

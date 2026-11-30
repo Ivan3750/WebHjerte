@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import useFormToken from "./useFormToken";
+import { leadSourceLabel, pushLeadEvent } from "../../lib/leadSource";
 
 const MAX_COMMENT = 500;
 
@@ -27,13 +28,13 @@ export default function QuickLeadForm() {
           email: form.email,
           website: form.website,
           pakke: "Quick lead",
+          kilde: leadSourceLabel(),
           message: [form.comment.trim(), form.url && `Nuværende hjemmeside: ${form.url}`].filter(Boolean).join("\n\n"),
         }),
       });
 
       if (res.ok) {
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({ event: "quick_lead_success" });
+        pushLeadEvent("quick_lead_success");
         setStatus("success");
       } else {
         setStatus("error");

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import useFormToken from "../../../components/ui/useFormToken";
+import { leadSourceLabel, pushLeadEvent } from "../../../lib/leadSource";
 
 const fieldClass =
   "w-full bg-white text-[14px] text-[#3a3a3a] placeholder:text-[#777] border border-[#e8e8e8] rounded-xl px-4 py-3.5 outline-none focus:border-[#00a8e8] transition-colors";
@@ -27,13 +28,13 @@ export default function AnalyseForm() {
           email: form.email,
           website: form.website, // honeypot
           pakke: "Gratis analyse",
+          kilde: leadSourceLabel(),
           message: `Hjemmeside til analyse: ${form.url}`,
         }),
       });
 
       if (res.ok) {
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({ event: "gratis_analyse_success" });
+        pushLeadEvent("gratis_analyse_success");
         setStatus("success");
       } else {
         setStatus("error");

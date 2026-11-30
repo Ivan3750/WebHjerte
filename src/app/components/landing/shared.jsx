@@ -31,16 +31,21 @@ export function LandingLd({ path, name, serviceType, description, faqs = [], pri
       provider: { "@id": `${SITE_URL}/#organization` },
       areaServed: areas || [
         { "@type": "City", name: "Horsens" },
-        { "@type": "AdministrativeArea", name: "Midtjylland" },
-        { "@type": "Country", name: "Danmark" },
+        { "@type": "City", name: "Vejle" },
+        { "@type": "City", name: "Skanderborg" },
       ],
-      offers: {
-        "@type": "Offer",
-        priceCurrency: "DKK",
-        price,
-        priceSpecification: { "@type": "PriceSpecification", price, priceCurrency: "DKK", valueAddedTaxIncluded: true },
-        description: priceNote || "Priser starter fra 2.500 kr (inkl. moms) for en landingside",
-      },
+      // price={null}: pris aftales (fx tilvalg som chatbot) – så udelader vi tilbudet i stedet for at opfinde et beløb
+      ...(price === null
+        ? {}
+        : {
+            offers: {
+              "@type": "Offer",
+              priceCurrency: "DKK",
+              price,
+              priceSpecification: { "@type": "PriceSpecification", price, priceCurrency: "DKK", valueAddedTaxIncluded: true },
+              description: priceNote || "Priser starter fra 2.500 kr (inkl. moms) for en landingside",
+            },
+          }),
     },
     { "@type": "BreadcrumbList", itemListElement: breadcrumbLd([{ name: "Forside", path: "/" }, { name, path }]).itemListElement },
   ];
