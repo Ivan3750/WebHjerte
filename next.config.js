@@ -45,6 +45,8 @@ const nextConfig = {
         destination: "/services",
         permanent: true,
       })),
+      // Black Friday-kampagnen sluttede 30. november 2026
+      { source: "/black-friday-hjemmeside", destination: "/services", permanent: true },
       // Priser og prisberegner står nu på /services
       { source: "/hjemmeside-pris", destination: "/services#priser", permanent: true },
       // Fjernede kunde-cases (VEKA Center, VitraZH): 301 til porteføljen

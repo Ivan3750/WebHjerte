@@ -44,7 +44,7 @@ export default function CityPage({ city }) {
         serviceType: "Webbureau",
         url,
         provider: { "@id": `${SITE_URL}/#organization` },
-        areaServed: [{ "@type": "City", name: city.name }, { "@type": "Country", name: "Danmark" }],
+        areaServed: [{ "@type": "City", name: city.name }],
         offers: {
           "@type": "Offer",
           priceCurrency: "DKK",

@@ -1,12 +1,7 @@
 import AnimatedInView from "../ui/AnimatedInView";
+import { testimonials } from "../../data/testimonials";
 
-const quotes = [
-  {
-    text: "Vi kan varmt anbefale Ivan! Han arbejder professionelt og hurtigt, kommer med nyttige anbefalinger og har tålmodighed med vores kaotiske ideer. Nem og behagelig kommunikation.",
-    name: "Vasyl",
-    city: null,
-  },
-];
+const quotes = testimonials.map((t) => ({ ...t, city: null }));
 
 const SocialProof = () => {
   return (

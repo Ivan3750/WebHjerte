@@ -57,7 +57,7 @@ export const packages = [
       "Ubegrænset antal sider",
       "Webshop (e-commerce)",
       "Kundeportal / dashboard",
-      "AI-funktioner (fx chatbot)",
+      "Integrationer og specialfunktioner",
       "Prioriteret support",
     ],
   },

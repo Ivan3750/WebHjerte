@@ -11,14 +11,14 @@ const path = "/ai-seo";
 const wrap = "max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 py-16 sm:py-24";
 
 export const metadata = {
-  title: "AI SEO – bliv fundet i Google og ChatGPT, fra 3.500 kr",
+  title: "AI SEO – tilvalg til din hjemmeside, fra 3.500 kr | WebHjerte",
   description:
-    "AI SEO til lokale virksomheder: analyse, indhold og struktureret data, så du rangerer i Google og nævnes i ChatGPT og Google AI. Pakker fra 3.500 kr.",
+    "AI SEO som tilvalg til din hjemmeside: analyse, bedre indhold og struktureret data, så Google og AI-assistenter lettere forstår din virksomhed. Ingen garanti for placering. Fra 3.500 kr.",
   keywords: ["AI SEO", "AI synlighed", "GEO", "ChatGPT synlighed", "Google AI Overviews", "AI SEO Horsens"],
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "WebHjerte – webbureau i Horsens" }],
     title: "AI SEO – få din virksomhed fundet på Google | WebHjerte",
-    description: "AI SEO til små virksomheder i Horsens og Midtjylland. Bliv fundet i Google og nævnt i AI-svar.",
+    description: "AI SEO som tilvalg til lokale virksomheder i Horsens: bedre indhold og struktur til Google og AI-svar.",
     url: "https://www.webhjerte.dk/ai-seo",
     siteName: "WebHjerte",
     locale: "da_DK",
@@ -28,7 +28,7 @@ export const metadata = {
     images: ["/opengraph-image"],
     card: "summary_large_image",
     title: "AI SEO i Horsens – få mere synlighed med AI | WebHjerte",
-    description: "AI SEO til lokale virksomheder. Bliv fundet i Google og nævnt af AI-assistenter.",
+    description: "AI SEO som tilvalg til din hjemmeside: bedre indhold og struktur til Google og AI-svar.",
   },
   alternates: { canonical: "https://www.webhjerte.dk/ai-seo" },
 };
@@ -71,14 +71,14 @@ export default function AiSeoPage() {
         serviceType="AI SEO"
         price="3500"
         priceNote="AI SEO-pakker fra 3.500 kr (inkl. moms)"
-        description="AI SEO til lokale virksomheder: bliv fundet i Google og nævnt i ChatGPT og Googles AI-oversigter. Pakker fra 3.500 kr."
+        description="AI SEO som tilvalg til lokale virksomheder: bedre indhold og struktur til Google og AI-assistenter. Ingen garanti for placering. Pakker fra 3.500 kr."
         faqs={faqs}
       />
 
       {/* 1. Hero med AI-svar-demo */}
       <PageHero
-        titleLines={["Bliv nævnt, når kunderne", "spørger ChatGPT og Google AI"]}
-        lead="Flere finder en lokal virksomhed ved at stille et spørgsmål til en AI-assistent. Jeg gør din hjemmeside nem at forstå, nem at citere og nem at stole på – for både Google, ChatGPT, Gemini og Perplexity. Faste priser fra 3.500 kr inkl. moms."
+        titleLines={["Gør din hjemmeside nem at", "forstå – for Google og AI"]}
+        lead="AI SEO er et tilvalg, når din hjemmeside allerede er på plads. Jeg rydder op i indhold, struktur og oplysninger, så Google og AI-assistenter som ChatGPT lettere kan forstå, hvad du laver og hvor. Det giver bedre forudsætninger, men ingen garanti for at blive nævnt. Faste priser fra 3.500 kr inkl. moms."
         actions={
           <>
             <PrimaryLink href="#priser">Se pakkerne</PrimaryLink>
@@ -110,6 +110,28 @@ export default function AiSeoPage() {
         </div>
       </section>
 
+      {/* Sådan foregår det: processen i stedet for et løfte */}
+      <section className="scene bg-white border-y border-[#e8e6e6]">
+        <div className={wrap}>
+          <SectionHead lines={["Sådan foregår det", "– trin for trin"]} />
+          <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10 list-none p-0">
+            {[
+              ["1", "Gennemgang", "Jeg tjekker din side, din Google-profil og de spørgsmål, kunderne faktisk stiller, og siger ærligt, hvad der bør rettes først."],
+              ["2", "Svar og struktur", "Jeg skriver klare svar på kundernes spørgsmål og tilføjer struktureret data, så siderne er lette at forstå for både mennesker og maskiner."],
+              ["3", "Ens oplysninger", "Navn, adresse, åbningstider og ydelser skal være ens på hjemmesiden, i Google-profilen og andre steder, du står opført."],
+              ["4", "Måling", "Med Standard får du hver måned tal fra Search Console: visninger, klik og henvendelser. Du ser, hvad der bevæger sig."],
+            ].map(([n, t, d]) => (
+              <li key={n} className="rounded-3xl border border-[#e8e6e6] bg-[#fbfafa] p-6">
+                <span className="text-[13px] font-semibold text-[#00a8e8]">Trin {n}</span>
+                <p className="mt-2 text-[17px] font-semibold text-[#1c1e1e]">{t}</p>
+                <p className="mt-2 text-[14.5px] text-[#5f5f5f] leading-[1.7]">{d}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-6 text-[13px] text-[#7a7a7a] max-w-[70ch]">Intet af det her kan love en bestemt placering eller et bestemt svar fra en AI-assistent. Det gør forudsætningerne bedre, og du kan måle effekten.</p>
+        </div>
+      </section>
+
       {/* 5. Priser som tabel */}
       <section id="priser" className="scene bg-[#e4f0f7] scroll-mt-20">
         <div className={wrap}>
@@ -119,7 +141,7 @@ export default function AiSeoPage() {
       </section>
 
       <CtaBand
-        title={["Hvor synlig er du,", "når kunden spørger AI?"]}
+        title={["Hvor klar er din side", "til Google og AI?"]}
         text="Start med et gratis tjek af din side. Du får et ærligt billede af, hvad der virker, og hvad der bør rettes først."
         href="/gratis-seo-tjek-horsens"
         label="Få et gratis tjek"
@@ -127,7 +149,7 @@ export default function AiSeoPage() {
 
       <FaqSplit dark title={["Ærlige svar om", "AI SEO"]} faqs={faqs} />
       <FormToLead
-        titleLine="Klar til at blive fundet af AI?"
+        titleLine="Vil du høre mere om AI SEO?"
         description="Skriv kort om din virksomhed og din hjemmeside. Jeg svarer inden for 24 timer – gratis og uforpligtende."
       />
     </>

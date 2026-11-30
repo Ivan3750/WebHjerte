@@ -76,7 +76,7 @@ const own = [
       {
         h2: "Vil du have hjælp?",
         paragraphs: [
-          "Jeg bygger AI-chatbots, booking, lead-kvalificering og små automatiseringer til virksomheder i Horsens og resten af Danmark. Fortæl mig, hvad der stjæler mest af din tid, så siger jeg ærligt, om AI kan hjælpe – og hvad det koster.",
+          "Jeg bygger AI-chatbots, booking, lead-kvalificering og små automatiseringer til virksomheder i Horsens og omegn. Fortæl mig, hvad der stjæler mest af din tid, så siger jeg ærligt, om AI kan hjælpe – og hvad det koster.",
         ],
         cta: { href: "/ai-loesninger", label: "Se AI-løsninger" },
       },

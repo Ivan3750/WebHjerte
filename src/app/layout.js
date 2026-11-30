@@ -2,9 +2,10 @@ import { Unbounded, Inter } from "next/font/google";
 import "./globals.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
-import BlackFridayBar from "./components/ui/BlackFridayBar";
 import Script from "next/script";
 import OwnerModeBadge from "./components/ui/OwnerModeBadge";
+import StickyContactButton from "./components/ui/StickyContactButton";
+import LeadSourceCapture from "./components/ui/LeadSourceCapture";
 
 const unbounded = Unbounded({
   variable: "--font-unbounded",
@@ -86,7 +87,7 @@ export default function RootLayout({ children }) {
                   logo: `${SITE_URL}/W.png`,
                   image: `${SITE_URL}/W.png`,
                   description:
-                    "WebHjerte er et lokalt webbureau i Horsens. Webdesign, hjemmesider og SEO til små og mellemstore virksomheder i Horsens, Midtjylland og resten af Danmark.",
+                    "WebHjerte er et lokalt webbureau i Horsens. Webdesign, hjemmesider og SEO til håndværkere og servicevirksomheder i Horsens og omegn.",
                   telephone: "+4542760577",
                   email: "hej@webhjerte.dk",
                   founder: { "@id": `${SITE_URL}/#ivan` },
@@ -109,9 +110,8 @@ export default function RootLayout({ children }) {
                       ["Landingside", "2500", "1 side til kampagner og annoncer. Levering på ca. 2 dage."],
                       ["Basis-hjemmeside", "4500", "3–5 sider med basis-SEO. Levering på ca. 5 dage."],
                       ["Standard-hjemmeside", "8500", "Op til 8 sider med SEO, analytics og booking. Levering på ca. 10 dage."],
-                      ["Lokal synlighed", "9500", "Standard-hjemmeside, Google Business Profile, lokal SEO og 3 måneders vedligehold."],
                       ["Skræddersyet løsning / webshop", "14000", "Webshop, kundeportal og specialløsninger. Pris aftales."],
-                      ["AI SEO", "3500", "Synlighed i Google og AI-assistenter som ChatGPT."],
+                      ["AI SEO (tilvalg)", "3500", "Tilvalg til hjemmesiden: bedre indhold og struktur til Google og AI-assistenter. Ingen garanti for placering."],
                     ].map(([name, price, description]) => ({
                       "@type": "Offer",
                       priceCurrency: "DKK",
@@ -127,8 +127,8 @@ export default function RootLayout({ children }) {
                   },
                   areaServed: [
                     { "@type": "City", name: "Horsens" },
-                    { "@type": "AdministrativeArea", name: "Midtjylland" },
-                    { "@type": "Country", name: "Danmark" },
+                    { "@type": "City", name: "Vejle" },
+                    { "@type": "City", name: "Skanderborg" },
                   ],
                   sameAs: [
                     "https://www.facebook.com/profile.php?id=61575549052729",
@@ -227,10 +227,11 @@ export default function RootLayout({ children }) {
           Spring til indhold
         </a>
         <OwnerModeBadge />
-        <BlackFridayBar />
+        <LeadSourceCapture />
         <Header />
         <main id="main-content">{children}</main>
         <Footer />
+        <StickyContactButton />
       </body>
     </html>
   );

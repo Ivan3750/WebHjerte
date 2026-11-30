@@ -72,6 +72,7 @@ export async function POST(req) {
     const phone = clean(body?.phone, 40);
     const pakke = clean(body?.pakke, 80) || "Ikke angivet";
     const message = clean(body?.message, 3000);
+    const kilde = clean(body?.kilde, 200);
 
     // Mindst én måde at kontakte kunden på (e-mail eller telefon); navn er valgfrit
     if (!email && !phone) {
@@ -98,6 +99,7 @@ export async function POST(req) {
       email && `Email: ${email}`,
       phone && `Telefon: ${phone}`,
       `Pakke: ${pakke}`,
+      kilde && `Kilde: ${kilde}`,
       message && `Besked: ${message}`,
     ]
       .filter(Boolean)

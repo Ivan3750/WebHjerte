@@ -4,14 +4,16 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { supportPlans } from "../../data/supportPlans";
 import useFormToken from "./useFormToken";
+import { leadSourceLabel, pushLeadEvent } from "../../lib/leadSource";
 
-// Kun WebHjertes faste, offentliggjorte priser (inkl. moms) – ingen opfundne tillæg
+// Kun WebHjertes faste, offentliggjorte priser (inkl. moms) – ingen opfundne tillæg.
+// Samme fire pakker og samme leveringstider som på /services (se data/packages.js).
+// `support` er den vedligeholdelsesaftale, der passer til pakken, og som vælges som udgangspunkt.
 const PACKAGES = [
-  { id: "landing", name: "Landingside", price: 2500, from: false, desc: "1 side · klar på ca. 2 dage" },
-  { id: "basis", name: "Basis", price: 4500, from: false, desc: "3–5 sider · klar på ca. 5 dage" },
-  { id: "standard", name: "Standard", price: 8500, from: false, desc: "Op til 8 sider · SEO, booking, analytics" },
-  { id: "lokal", name: "Lokal synlighed", price: 9500, from: true, desc: "Standard + Google-profil, lokal SEO, anmeldelser" },
-  { id: "custom", name: "Webshop / skræddersyet", price: 14000, from: true, desc: "Webshop, kundeportal, AI-chatbot m.m." },
+  { id: "landing", name: "Landingside", price: 2500, from: false, desc: "1 side · levering ca. 2 dage", support: "basis" },
+  { id: "basis", name: "Basis", price: 4500, from: false, desc: "3–5 sider · levering ca. 5 dage", support: "basis" },
+  { id: "standard", name: "Standard", price: 8500, from: false, desc: "Op til 8 sider med SEO, booking og analytics · levering ca. 10 dage", support: "standard" },
+  { id: "custom", name: "Webshop / skræddersyet", price: 14000, from: true, desc: "Webshop, kundeportal og specialløsninger · tid aftales", support: "standard" },
 ];
 
 const SUPPORT = [
@@ -19,7 +21,7 @@ const SUPPORT = [
   ...supportPlans.map((x) => ({ id: x.id, name: `Vedligehold ${x.name}`, monthly: x.price })),
 ];
 
-// AI SEO-pakker (samme priser som på /ai-seo), engangsbeløb
+// Tilvalg: AI SEO (samme priser som på /ai-seo), engangsbeløb. Chatbot er et separat tilvalg med aftalt pris.
 const ADDONS = [
   { id: "none", name: "Ingen", price: 0, desc: "Basic SEO er med i alle pakker" },
   { id: "aiseo-basis", name: "AI SEO Basis", price: 3500, desc: "Søgeord, 10 indholdselementer, Google-profil" },
@@ -32,7 +34,7 @@ const fmt = (n) => n.toLocaleString("da-DK");
 
 /** Lille tegning af, hvor stor siden er – så man kan se forskellen uden at læse. */
 function PackageArt({ id, active }) {
-  const pages = { landing: 1, basis: 3, standard: 5, lokal: 5, custom: 6 }[id] || 1;
+  const pages = { landing: 1, basis: 3, standard: 5, custom: 6 }[id] || 1;
   const stroke = active ? "#00a8e8" : "#9aa5a5";
   return (
     <svg viewBox="0 0 64 40" width="64" height="40" fill="none" aria-hidden className="shrink-0">
@@ -46,7 +48,6 @@ function PackageArt({ id, active }) {
           </g>
         );
       })}
-      {id === "lokal" && <path d="M54 6a5 5 0 0 1 5 5c0 4-5 9-5 9s-5-5-5-9a5 5 0 0 1 5-5z" fill="#00a8e8" />}
       {id === "custom" && <path d="M48 28h4l1.5 6h8l1.5-9H51" stroke="#00a8e8" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />}
     </svg>
   );
@@ -54,8 +55,17 @@ function PackageArt({ id, active }) {
 
 export default function PriceCalculator({ dark = false }) {
   const loadToken = useFormToken();
+  // Pakke og vedligeholdelse hænger sammen: Basis → Vedligehold Basis, Standard → Vedligehold Standard.
+  // Vælger man selv en aftale, bliver den stående, når man skifter pakke.
   const [pkg, setPkg] = useState("basis");
-    const [support, setSupport] = useState("standard");
+  const [support, setSupport] = useState("basis");
+  const [supportTouched, setSupportTouched] = useState(false);
+  const [chatbot, setChatbot] = useState(false);
+  const choosePackage = (id) => {
+    setPkg(id);
+    if (!supportTouched) setSupport(PACKAGES.find((x) => x.id === id)?.support || "basis");
+    track("price_calculator_change", { field: "pakke", value: id });
+  };
   const [form, setForm] = useState({ name: "", contact: "", website: "" });
   const [status, setStatus] = useState("idle");
 
@@ -65,7 +75,7 @@ export default function PriceCalculator({ dark = false }) {
   const a = ADDONS.find((x) => x.id === addon);
   const firstYear = p.price + a.price + s.monthly * 12 + DOMAIN_PER_YEAR;
 
-  const estimate = `${p.name}${p.from ? " (fra)" : ""} ${fmt(p.price)} kr${a.price ? ` · ${a.name} ${fmt(a.price)} kr` : ""} · ${s.name}${
+  const estimate = `${p.name}${p.from ? " (fra)" : ""} ${fmt(p.price)} kr${a.price ? ` · ${a.name} ${fmt(a.price)} kr` : ""}${chatbot ? " · AI-chatbot (pris aftales)" : ""} · ${s.name}${
     s.monthly ? ` ${s.monthly} kr/md` : ""
   } · 1. år ca. ${fmt(firstYear)} kr inkl. moms`;
 
@@ -92,10 +102,11 @@ export default function PriceCalculator({ dark = false }) {
           website: form.website,
           pakke: `Prisberegner: ${p.name}`,
           message: `Prisberegner – ${estimate}`,
+          kilde: leadSourceLabel(),
         }),
       });
       if (res.ok) {
-        track("price_calculator_lead", { pakke: p.name, value: p.price });
+        pushLeadEvent("price_calculator_lead", { lead_package: p.name, value: p.price });
         setStatus("success");
       } else setStatus("error");
     } catch {
@@ -136,7 +147,7 @@ export default function PriceCalculator({ dark = false }) {
         <legend className={legend}>Hvor stor skal siden være?</legend>
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
           {PACKAGES.map((x) => (
-            <button type="button" key={x.id} aria-pressed={pkg === x.id} onClick={() => { setPkg(x.id); track("price_calculator_change", { field: "pakke", value: x.id }); }} className={option(pkg === x.id)}>
+            <button type="button" key={x.id} aria-pressed={pkg === x.id} onClick={() => choosePackage(x.id)} className={option(pkg === x.id)}>
               <span className="flex items-center gap-3">
                 <PackageArt id={x.id} active={pkg === x.id} />
                 <span className="min-w-0">
@@ -151,7 +162,7 @@ export default function PriceCalculator({ dark = false }) {
       </fieldset>
 
       <fieldset className="mb-9">
-        <legend className={legend}>Vil du også findes bedre på Google og i AI?</legend>
+        <legend className={legend}>Tilvalg (valgfrit)</legend>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
           {ADDONS.map((x) => (
             <button type="button" key={x.id} aria-pressed={addon === x.id} onClick={() => { setAddon(x.id); track("price_calculator_change", { field: "tilvalg", value: x.id }); }} className={option(addon === x.id)}>
@@ -161,13 +172,23 @@ export default function PriceCalculator({ dark = false }) {
             </button>
           ))}
         </div>
+        <button
+          type="button"
+          aria-pressed={chatbot}
+          onClick={() => { setChatbot((v) => !v); track("price_calculator_change", { field: "tilvalg", value: "chatbot" }); }}
+          className={`${option(chatbot)} w-full mt-3`}
+        >
+          <span className={`block text-[14.5px] font-semibold ${c.text}`}>AI-chatbot</span>
+          <span className={`block text-[13.5px] ${chatbot ? "text-[#00a8e8]" : c.muted} mt-1`}>Pris aftales</span>
+          <span className={`block text-[12.5px] ${c.muted} mt-2 leading-snug`}>Svarer på kundernes faste spørgsmål ud fra dine oplysninger. Ikke med i totalen – du får et fast tilbud.</span>
+        </button>
       </fieldset>
 
       <fieldset className="mb-2">
         <legend className={legend}>Vil du have hjælp, når siden er live?</legend>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
           {SUPPORT.map((x) => (
-            <button type="button" key={x.id} aria-pressed={support === x.id} onClick={() => setSupport(x.id)} className={option(support === x.id)}>
+            <button type="button" key={x.id} aria-pressed={support === x.id} onClick={() => { setSupport(x.id); setSupportTouched(true); }} className={option(support === x.id)}>
               <span className={`block text-[14px] font-semibold ${c.text}`}>{x.name.replace("Vedligehold ", "")}</span>
               <span className={`block text-[13px] ${support === x.id ? "text-[#00a8e8]" : c.muted} mt-1`}>{x.monthly ? `${x.monthly} kr/md` : "Kun ved behov"}</span>
             </button>
@@ -234,8 +255,8 @@ export default function PriceCalculator({ dark = false }) {
           <input
             name="contact"
             required
-            aria-label="Telefon eller e-mail"
-            placeholder="Telefon eller e-mail"
+            aria-label="E-mail (eller telefon)"
+            placeholder="E-mail (eller telefon)"
             value={form.contact}
             onChange={(e) => setForm((f) => ({ ...f, contact: e.target.value }))}
             className={`w-full text-[13px] border rounded-xl px-4 py-3 outline-none focus:border-[#00a8e8] ${c.input}`}
@@ -249,7 +270,7 @@ export default function PriceCalculator({ dark = false }) {
             {status === "loading" ? "Sender..." : "Få fast tilbud"}
           </button>
           {status === "error" && (
-            <p className="text-[12px] text-red-500">Noget gik galt. Prøv igen eller ring på +45 42 76 05 77.</p>
+            <p className="text-[12px] text-red-500">Noget gik galt. Prøv igen eller skriv til hej@webhjerte.dk.</p>
           )}
           <p className={`text-[12.5px] ${c.muted}`}>Gratis og uforpligtende. Ingen spam – kun dit tilbud.</p>
         </form>

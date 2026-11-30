@@ -6,8 +6,8 @@ import ContactForm from "./ContactForm";
 const defaultFacts = [
   { label: "Svartid", value: "Inden for 24 timer" },
   { label: "Vurdering af siden", value: "Gratis & uforpligtende" },
-  { label: "Arbejdsområde", value: "Hele Danmark" },
-  { label: "Baseret i", value: "Horsens, Midtjylland" },
+  { label: "Arbejdsområde", value: "Horsens og omegn" },
+  { label: "Baseret i", value: "Horsens" },
 ];
 
 export default function FormToLead({

@@ -121,8 +121,8 @@ export default function ContentPage({
       provider: { "@id": `${SITE_URL}/#organization` },
       areaServed: [
         { "@type": "City", name: "Horsens" },
-        { "@type": "AdministrativeArea", name: "Midtjylland" },
-        { "@type": "Country", name: "Danmark" },
+        { "@type": "City", name: "Vejle" },
+        { "@type": "City", name: "Skanderborg" },
       ],
       offers: {
         "@type": "Offer",

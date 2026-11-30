@@ -29,6 +29,13 @@ export type Project = {
   site?: string;
   /** true = casen vises på sitet, men holdes ude af Google (så kundens brandnavn ikke giver WebHjerte-hits) */
   noindex?: boolean;
+  /**
+   * Én målt tal fra casen (fx PageSpeed på mobil, antal henvendelser de første 30 dage, placering på Google).
+   * Skriv kun tal, der er målt. Vises som en fremhævet boks på portefølje-oversigten og case-siden.
+   */
+  result?: { value: string; label: string; date?: string };
+  /** Kort citat fra kunden (med kundens samtykke). */
+  quote?: { text: string; name: string };
 };
 export const projects: Project[] = [
   {

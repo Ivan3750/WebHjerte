@@ -30,7 +30,7 @@ export const metadata = {
 const faqsAll = [
   {
     q: "Arbejder I kun med virksomheder i Horsens?",
-    a: "Nej. Jeg er baseret i Horsens, men arbejder med virksomheder i hele Midtjylland og resten af Danmark. Samarbejdet foregår online via video, telefon og mail, så afstand er ikke en hindring.",
+    a: "Jeg er baseret i Horsens og arbejder først og fremmest med virksomheder i Horsens og omegn. Ligger du i Vejle, Skanderborg eller Aarhus-området, kan vi sagtens lave en aftale – skriv til mig, så ser vi, om det passer.",
   },
   {
     q: "Hvad koster en hjemmeside fra et webbureau i Midtjylland?",

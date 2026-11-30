@@ -731,10 +731,10 @@ export function HeroGeo() {
 
 /* ───────── AI-chatbot: hjemmeside med chat, der ender i et lead ───────── */
 const CONVO = [
-  ["user", "Hej, hvad koster det at få renset tagrender?"],
-  ["bot", "Typisk 1.200–1.800 kr for et parcelhus. Hvor bor du?"],
-  ["user", "Brædstrup"],
-  ["bot", "Det dækker vi 👍 Må jeg få dit nummer, så ringer Lars i morgen?"],
+  ["user", "Hej, kan I komme og se på et nyt badeværelse?"],
+  ["bot", "Ja, det kan vi. Hvor bor du, og hvornår passer det dig?"],
+  ["user", "Brædstrup – gerne i næste uge"],
+  ["bot", "Det dækker vi 👍 Skriv dit navn og din e-mail, så skriver Lars til dig i morgen."],
 ];
 
 export function HeroChatbot() {

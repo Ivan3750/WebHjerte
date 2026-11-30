@@ -211,8 +211,8 @@ export function GeoSteps() {
 export function ChatbotLead() {
   const fields = [
     ["Navn", "Karin Holm"],
-    ["Telefon", "+45 •• •• •• ••"],
-    ["Opgave", "Rens af tagrender, parcelhus"],
+    ["E-mail", "karin@•••••.dk"],
+    ["Opgave", "Nyt badeværelse, parcelhus"],
     ["By", "Brædstrup"],
     ["Hvornår", "Inden for 2 uger"],
   ];
@@ -222,7 +222,7 @@ export function ChatbotLead() {
         <SectionHead eyebrow="Fra samtale til opgave" lines={["Chatten slutter –", "et færdigt lead lander hos dig"]} className="mb-10" />
         <div className="grid md:grid-cols-[1fr_auto_1fr] gap-4 items-center">
           <FadeUp className="rounded-3xl bg-white border border-[#e4f0f7] p-5 flex flex-col gap-2">
-            {["Hvad koster rens af tagrender?", "Typisk 1.200–1.800 kr. Hvor bor du?", "Brædstrup – gerne snart", "Det dækker vi. Må jeg få dit nummer?"].map((t, i) => (
+            {["Kan I se på et nyt badeværelse?", "Ja. Hvor bor du, og hvornår passer det?", "Brædstrup – gerne snart", "Det dækker vi. Hvad er din e-mail?"].map((t, i) => (
               <p key={t} className={`max-w-[85%] rounded-2xl px-3.5 py-2.5 text-[13px] ${i % 2 ? "self-start bg-[#f7f6f6] text-[#1c1e1e]" : "self-end bg-[#00a8e8] text-white"}`}>
                 {t}
               </p>

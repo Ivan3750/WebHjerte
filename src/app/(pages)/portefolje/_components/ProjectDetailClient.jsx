@@ -106,6 +106,19 @@ export default function ProjectDetailClient({ project, next }) {
             <FadeUp as="p" delay={0.05} className="text-[15px] text-[#5a5a5a] leading-[1.9]">
               {project.overviewExtra}
             </FadeUp>
+            {project.result && (
+              <FadeUp delay={0.08} className="rounded-2xl bg-[#1c1e1e] text-white px-6 py-5 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+                <span className="text-[clamp(26px,3vw,38px)] font-semibold tracking-tight text-[#00a8e8]">{project.result.value}</span>
+                <span className="text-[15px] text-[#d6dcdc]">{project.result.label}</span>
+                {project.result.date && <span className="text-[12px] text-[#8a9696] ml-auto">Målt {project.result.date}</span>}
+              </FadeUp>
+            )}
+            {project.quote && (
+              <FadeUp as="figure" delay={0.1} className="rounded-2xl border border-[#d8dcdc] bg-white px-6 py-5">
+                <blockquote className="text-[15px] text-[#2a2a2a] leading-[1.75]">“{project.quote.text}”</blockquote>
+                <figcaption className="mt-3 text-[13px] font-medium text-[#6a6f6f]">{project.quote.name}</figcaption>
+              </FadeUp>
+            )}
             {project.site && (
               <FadeUp delay={0.1} className="mt-3">
                 <a

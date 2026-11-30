@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 import useFormToken from "./useFormToken";
+import { leadSourceLabel, pushLeadEvent } from "../../lib/leadSource";
 
 // Kort liste som før: 4 hjemmesidepakker, "ved ikke" og AI.
 const packages = [
@@ -28,7 +29,6 @@ const extras = {
   "vedligehold-standard": "Vedligehold Standard – 449 DKK/md",
   "vedligehold-pro": "Vedligehold Pro – 799 DKK/md",
   partnerskab: "Partnerskab (bureau / revisor)",
-  "black-friday": "Black Friday-tilbud (15% rabat)",
 };
 
 const resolve = (raw) => {
@@ -75,12 +75,11 @@ const ContactForm = ({ defaultPakke = "" }) => {
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...form, token }),
+        body: JSON.stringify({ ...form, token, kilde: leadSourceLabel() }),
       });
 
       if (res.ok) {
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({ event: "contact_form_success" });
+        pushLeadEvent("contact_form_success", { lead_package: form.pakke || "ikke angivet" });
         setStatus("success");
       } else {
         setStatus(res.status === 429 ? "ratelimit" : "error");

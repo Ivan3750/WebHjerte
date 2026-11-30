@@ -123,7 +123,7 @@ export const localPages = [
     faqs: [
       {
         q: "Hvilke dele af Jylland arbejder I i?",
-        a: "Hele Jylland – og resten af Danmark. Samarbejdet foregår online, så der er ingen geografiske begrænsninger.",
+        a: "Jeg arbejder først og fremmest i Horsens og omegn. Ligger du et andet sted i Jylland, så skriv – de fleste aftaler kan klares online, og vi finder ud af, om det giver mening.",
       },
       {
         q: "Skal jeg møde jer fysisk?",

@@ -41,11 +41,11 @@ const allNavItems = [
     label: "AI",
     columns: [
       {
-        title: "AI til din virksomhed",
+        title: "Tilvalg til din hjemmeside",
         links: [
           { href: "/ai-loesninger", label: "AI-løsninger", desc: "Spar tid hver uge" },
-          { href: "/ai-seo", label: "AI SEO", desc: "Bliv nævnt af ChatGPT og Google AI" },
-          { href: "/ai-chatbot-til-hjemmeside", label: "AI-chatbot", desc: "Svar kunder 24/7" },
+          { href: "/ai-seo", label: "AI SEO", desc: "Tilvalg: struktur til Google og AI-svar" },
+          { href: "/ai-chatbot-til-hjemmeside", label: "AI-chatbot", desc: "Tilvalg: svar på de samme spørgsmål" },
         ],
       },
     ],
