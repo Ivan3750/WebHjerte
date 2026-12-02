@@ -18,9 +18,9 @@ const TilbydeSection = dynamic(() => import("./components/home/TilbydeSection"))
 const HomeCases = dynamic(() => import("./components/home/HomeCases"));
 
 export const metadata = {
-  title: "Hjemmeside til håndværkere i Horsens – fra 2.500 kr | WebHjerte",
+  title: "Webbureau i Horsens – hjemmesider fra 2.500 kr | WebHjerte",
   description:
-    "Hjemmeside til VVS, el, tømrer, værksted og salon i Horsens: fast pris fra 2.500 kr, live på 2–10 dage. Se første design på 48 timer – 0 kr, hvis det ikke passer.",
+    "Webbureau i Horsens: hjemmeside, webshop og SEO til fast pris fra 2.500 kr. Se første design på 48 timer – 0 kr, hvis det ikke passer. Direkte kontakt med udvikleren.",
   keywords: [
     "webbureau Horsens",
     "webdesign Horsens",
@@ -40,9 +40,9 @@ export const metadata = {
     follow: true,
   },
   openGraph: {
-    title: "Hjemmeside til håndværkere og servicefirmaer i Horsens | WebHjerte",
+    title: "Webbureau i Horsens – hjemmesider til fast pris | WebHjerte",
     description:
-      "Hurtige hjemmesider til håndværkere og servicefirmaer i Horsens og omegn. Fast pris og direkte kontakt med udvikleren – ingen mellemled.",
+      "Hurtige hjemmesider, webshops og SEO til virksomheder i Horsens og omegn. Fast pris og direkte kontakt med udvikleren – ingen mellemled.",
     url: "https://www.webhjerte.dk/",
     siteName: "WebHjerte",
     locale: "da_DK",
@@ -50,9 +50,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hjemmeside til håndværkere og servicefirmaer i Horsens | WebHjerte",
+    title: "Webbureau i Horsens – hjemmesider til fast pris | WebHjerte",
     description:
-      "Hurtige hjemmesider til håndværkere og servicefirmaer i Horsens og omegn. Fast pris og direkte kontakt med udvikleren – ingen mellemled.",
+      "Hurtige hjemmesider, webshops og SEO til virksomheder i Horsens og omegn. Fast pris og direkte kontakt med udvikleren – ingen mellemled.",
   },
 };
 
@@ -61,7 +61,7 @@ const jsonLd = {
   "@type": "WebPage",
   "@id": "https://www.webhjerte.dk/#webpage",
   url: "https://www.webhjerte.dk/",
-  name: "Hjemmeside til håndværkere i Horsens – fra 2.500 kr | WebHjerte",
+  name: "Webbureau i Horsens – hjemmesider fra 2.500 kr | WebHjerte",
   inLanguage: "da-DK",
   isPartOf: { "@id": "https://www.webhjerte.dk/#website" },
   about: { "@id": "https://www.webhjerte.dk/#organization" },
@@ -99,6 +99,18 @@ const localLinks = [
     title: "WordPress-hjemmeside",
     visual: <VisualSite />,
     desc: "Professionel side, du selv kan rette i – fra 4.500 kr og klar til Google.",
+  },
+  {
+    href: "/webdesign-horsens",
+    title: "Webdesign Horsens",
+    visual: <VisualSite />,
+    desc: "Lokal webdesigner: design på 48 timer – 0 kr, hvis det ikke passer.",
+  },
+  {
+    href: "/webshop-hjemmeside",
+    title: "Hjemmeside med webshop",
+    visual: <VisualPrice />,
+    desc: "WooCommerce, Shopify eller skræddersyet – fast pris fra 14.000 kr.",
   },
   {
     href: "/services#priser",
@@ -141,12 +153,12 @@ export default function Home() {
                 className="text-[#1c1e1e] font-semibold tracking-tight leading-[1.12] text-[clamp(24px,2.6vw,34px)] mb-6"
               />
               <FadeUp as="p" data-speakable delay={0.1} className="text-[15px] text-[#5f5f5f] leading-[1.85] mb-4">
-                WebHjerte bygger hjemmesider til håndværkere og servicefirmaer i Horsens fra 2.500 kr (inkl. moms) med levering på 2–10 dage. Jeg hjælper lokale virksomheder med at blive fundet på Google og omsætte
+                WebHjerte er et lille webbureau i Horsens, der bygger hjemmesider, webshops og SEO til lokale virksomheder fra 2.500 kr (inkl. moms) med levering på 2–10 dage. Jeg hjælper lokale virksomheder med at blive fundet på Google og omsætte
                 besøgende til henvendelser. Du får en hurtig, mobilvenlig hjemmeside med SEO bygget ind fra første dag –
                 til en fast pris, så du ved præcis, hvad det koster.
               </FadeUp>
               <FadeUp as="p" delay={0.15} className="text-[15px] text-[#5f5f5f] leading-[1.85]">
-                Jeg er baseret i Horsens og arbejder først og fremmest med håndværkere og servicevirksomheder i Horsens og omegn. Du har én
+                Jeg er baseret i Horsens og arbejder med virksomheder i Horsens, Vejle, Aarhus og resten af Midtjylland – fra håndværkere til butikker og klinikker. Du har én
                 kontaktperson fra første samtale til lancering – ingen mellemled, ingen overraskelser.
               </FadeUp>
               <FadeUp as="p" delay={0.2} className="text-[15px] text-[#5f5f5f] leading-[1.85] mt-4">
