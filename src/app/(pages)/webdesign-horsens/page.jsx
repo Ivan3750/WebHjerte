@@ -5,9 +5,9 @@ import LocalLandingPage from "../../components/seo/LocalLandingPage";
 const path = "/webdesign-horsens";
 
 export const metadata = {
-  title: "Webdesign Horsens – design på 48 timer, fra 2.500 kr | WebHjerte",
+  title: "Webdesign Horsens – lokal webdesigner, fra 2.500 kr | WebHjerte",
   description:
-    "Webdesigner i Horsens: skræddersyet design, hurtig kode og SEO til fast pris fra 2.500 kr. Første udkast på 48 timer – 0 kr, hvis du ikke kan lide det.",
+    "Lokal webdesigner i Horsens: se dit design på 48 timer – 0 kr, hvis du ikke kan lide det. Fast pris fra 2.500 kr, direkte kontakt og kaffe i byen. Få et tilbud i dag.",
   keywords: [
     "webdesign Horsens",
     "webdesigner Horsens",
