@@ -5,8 +5,8 @@
 //   count – antal anmeldelser, fx 7
 export const trustpilot = {
   url: "https://dk.trustpilot.com/review/webhjerte.dk",
-  score: 0,
-  count: 0,
+  score: 3.7,
+  count: 1,
 };
 
 export const trustpilotReady = Boolean(trustpilot.url) && trustpilot.score > 0 && trustpilot.count > 0;

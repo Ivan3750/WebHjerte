@@ -28,12 +28,13 @@ export default function TrustpilotBadge({ variant = "light", className = "" }) {
   const { url, score, count } = trustpilot;
   const dark = variant === "dark";
   const scoreText = score.toFixed(1).replace(".", ",");
+  const countText = `${count} ${count === 1 ? "anmeldelse" : "anmeldelser"}`;
   return (
     <a
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={`Trustpilot: ${scoreText} ud af 5 baseret på ${count} anmeldelser. Åbn profilen`}
+      aria-label={`Trustpilot: ${scoreText} ud af 5 baseret på ${countText}. Åbn profilen`}
       className={`group inline-flex flex-col gap-2 w-fit ${className}`}
     >
       <span className="flex items-center gap-2">
@@ -48,7 +49,7 @@ export default function TrustpilotBadge({ variant = "light", className = "" }) {
         ))}
       </span>
       <span className={`text-[14px] leading-snug ${dark ? "text-[#b4bdbd]" : "text-[#4a4a4a]"} group-hover:underline underline-offset-4`}>
-        <strong className={dark ? "text-white" : "text-[#1c1e1e]"}>{scoreText}</strong> ud af 5 · {count} {count === 1 ? "anmeldelse" : "anmeldelser"}
+        <strong className={dark ? "text-white" : "text-[#1c1e1e]"}>{scoreText}</strong> ud af 5 · {countText}
       </span>
     </a>
   );
