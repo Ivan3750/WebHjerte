@@ -6,6 +6,7 @@ import Script from "next/script";
 import OwnerModeBadge from "./components/ui/OwnerModeBadge";
 import StickyContactButton from "./components/ui/StickyContactButton";
 import LeadSourceCapture from "./components/ui/LeadSourceCapture";
+import { trustpilot } from "./data/trustpilot";
 
 const unbounded = Unbounded({
   variable: "--font-unbounded",
@@ -134,6 +135,7 @@ export default function RootLayout({ children }) {
                     "https://www.facebook.com/profile.php?id=61575549052729",
                     "https://www.instagram.com/webhjerte",
                     "https://www.linkedin.com/company/webhjerte",
+                    trustpilot.url,
                   ],
                 },
               ],

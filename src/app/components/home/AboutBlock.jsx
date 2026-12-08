@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Ivan from "../../assets/Ivan.jpg";
 import { FadeUp, RevealLines } from "./fx/Reveal";
+import TrustpilotBadge from "../ui/TrustpilotBadge";
 
 import { featuredTestimonial as quote } from "../../data/testimonials";
 
@@ -59,6 +60,10 @@ const AboutBlock = () => {
                 </span>
               </figcaption>
             </figure>
+          </FadeUp>
+
+          <FadeUp delay={0.22} className="mb-8 empty:hidden">
+            <TrustpilotBadge />
           </FadeUp>
 
           <FadeUp delay={0.25}>
