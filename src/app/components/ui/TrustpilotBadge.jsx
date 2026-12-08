@@ -3,7 +3,7 @@ import { trustpilot, trustpilotReady } from "../../data/trustpilot";
 const GREEN = "#00b67a";
 const EMPTY = "#dcdce6";
 
-function Star({ fill }) {
+export function Star({ fill }) {
   // fill 0–1: hvor stor en del af stjernen er grøn (fx 0.8 for 4,8)
   return (
     <span
