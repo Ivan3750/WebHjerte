@@ -3,6 +3,7 @@ import HistorieBlock from "./_components/HistorieBlock";
 import WhyEasyToWorkWithMe from "./_components/WhyEasyToWorkWithMe";
 import TestimonialBlock from "../../components/ui/TestimonialBlock";
 import { breadcrumbLd, SITE_URL } from "../../lib/seo";
+import { trustpilot } from "../../data/trustpilot";
 
 export const metadata = {
   title: "Om Ivan – webudvikleren bag WebHjerte i Horsens",
@@ -59,6 +60,7 @@ const jsonLd = {
         "https://www.linkedin.com/company/webhjerte",
         "https://www.facebook.com/profile.php?id=61575549052729",
         "https://www.instagram.com/webhjerte",
+        trustpilot.url,
       ],
     },
     { ...breadcrumbLd([{ name: "Forside", path: "/" }, { name: "Om mig", path: "/om-mig" }]), "@id": `${SITE_URL}/om-mig#breadcrumb` },

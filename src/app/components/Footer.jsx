@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Instagram, Facebook, Linkedin, Mail } from "lucide-react";
 import { visibleLinks } from "../data/hidden";
+import TrustpilotBadge from "./ui/TrustpilotBadge";
 
 const allGroups = [
   {
@@ -110,6 +111,7 @@ const Footer = () => {
                 hej@webhjerte.dk
               </a>
             </div>
+            <TrustpilotBadge variant="dark" className="mb-6" />
             <div className="flex gap-2">
               {socials.map(({ href, icon: Icon, label }) => (
                 <Link
