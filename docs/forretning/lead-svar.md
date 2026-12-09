@@ -92,12 +92,26 @@ Ivan
 
 ## 6. Efter levering – bed om anmeldelse (efter 7 dage)
 
+Send den til **alle** kunder, ikke kun dem, du tror er tilfredse. Tilbyd ikke rabat eller gave for en anmeldelse. Både Trustpilot og Google forbyder begge dele, og det kan koste dig profilen.
+
+**Mail**
+
 Hej [navn]
 
 Nu har siden kørt en uge – jeg håber, du er glad for den!
 
-Vil du hjælpe mig med en kort anmeldelse på Google? Det tager 1 minut og betyder meget for en lille virksomhed som min:
-[link til Google-anmeldelse]
+Vil du hjælpe mig med en kort anmeldelse? Det tager 1 minut og betyder meget for en lille virksomhed som min. Skriv gerne konkret, hvad du fik hjælp til, og også hvis noget kunne have været bedre:
+https://www.webhjerte.dk/anmeld
 
 Tusind tak!
 Ivan
+
+**SMS (kortere)**
+
+Hej [navn], nu har siden kørt en uge. Vil du give mig en kort anmeldelse? Tager 1 minut: https://www.webhjerte.dk/anmeld – tak! /Ivan
+
+**Hvornår og hvordan**
+- Send den, når kunden selv har sagt noget positivt, eller 7 dage efter levering. Personligt, ikke som masseudsendelse.
+- Én påmindelse efter 7-10 dage, ikke mere.
+- Svar på alle anmeldelser (også de gode) inden for et par dage. Det tæller i Googles lokale placering.
+- Siden `/anmeld` viser Google-knappen, så snart `googleReviewUrl` er udfyldt i `src/app/data/reviews.js`.

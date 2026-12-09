@@ -18,7 +18,7 @@ import { supportPlans } from "../../data/supportPlans";
 export const metadata = {
   title: "Hjemmeside pris: fra 2.500 kr – faste priser | WebHjerte",
   description:
-    "Hvad koster en hjemmeside? Landingside 2.500 kr, Basis 4.500 kr, Standard 8.500 kr og webshop fra 14.000 kr – fast pris inkl. moms. Se pakkerne og hvad de indeholder.",
+    "Hvad koster en hjemmeside? Landingside 2.500 kr, Basis 4.500 kr, Standard 8.500 kr og webshop fra 14.000 kr – fast pris inkl. moms. Se hvad pakkerne indeholder.",
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "WebHjerte – webbureau i Horsens" }],
     title: "Priser på webdesign – klare pakker uden skjulte gebyrer | WebHjerte",

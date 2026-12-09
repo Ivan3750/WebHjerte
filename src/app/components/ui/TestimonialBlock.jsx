@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { testimonials } from "../../data/testimonials";
 import { FadeUp } from "../home/fx/Reveal";
 import TrustpilotBadge, { Star } from "./TrustpilotBadge";
@@ -34,8 +35,11 @@ export default function TestimonialBlock() {
             </FadeUp>
           ))}
         </div>
-        <FadeUp className="mt-8 empty:hidden">
+        <FadeUp className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-5">
           <TrustpilotBadge />
+          <Link href="/anmeld" className="text-[16px] font-medium text-[#007aab] hover:text-[#00a8e8] underline underline-offset-4">
+            Har du fået en hjemmeside af mig? Skriv en anmeldelse
+          </Link>
         </FadeUp>
       </div>
     </section>

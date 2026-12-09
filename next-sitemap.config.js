@@ -42,6 +42,7 @@ export default {
     '/opengraph-image',
     '/ny-professionel-hjemmeside',
     '/gratis-analyse',
+    '/anmeld',
     '/privacy',
     '/terms',
     // Kunde-cases: holdes ude af Google, så kundernes brandnavne ikke giver WebHjerte-hits

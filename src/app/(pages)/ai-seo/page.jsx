@@ -13,7 +13,7 @@ const wrap = "max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 py-16 sm:py-24";
 export const metadata = {
   title: "AI SEO – tilvalg til din hjemmeside, fra 3.500 kr | WebHjerte",
   description:
-    "AI SEO som tilvalg til din hjemmeside: analyse, bedre indhold og struktureret data, så Google og AI-assistenter lettere forstår din virksomhed. Ingen garanti for placering. Fra 3.500 kr.",
+    "AI SEO som tilvalg: bedre indhold og struktureret data, så Google og AI-assistenter lettere forstår din virksomhed. Ingen garanti for placering. Fra 3.500 kr.",
   keywords: ["AI SEO", "AI synlighed", "GEO", "ChatGPT synlighed", "Google AI Overviews", "AI SEO Horsens"],
   openGraph: {
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "WebHjerte – webbureau i Horsens" }],

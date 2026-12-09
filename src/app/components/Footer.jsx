@@ -111,7 +111,10 @@ const Footer = () => {
                 hej@webhjerte.dk
               </a>
             </div>
-            <TrustpilotBadge variant="dark" className="mb-6" />
+            <TrustpilotBadge variant="dark" className="mb-2" />
+            <Link href="/anmeld" className="block text-[14px] text-[#b4bdbd] hover:text-white underline underline-offset-4 w-fit py-1.5 mb-4">
+              Skriv en anmeldelse
+            </Link>
             <div className="flex gap-2">
               {socials.map(({ href, icon: Icon, label }) => (
                 <Link

@@ -98,7 +98,7 @@ const own = [
     slug: "hvad-koster-en-hjemmeside-om-aaret",
     title: "Hvad koster en hjemmeside om året? Fra 150 kr | WebHjerte",
     description:
-      "Hvad koster en hjemmeside om året? Fra ca. 150 kr for en kodet side til 8.000–12.000 kr for en webshop. Domæne, hosting og vedligeholdelse med tre regneeksempler.",
+      "Hvad koster en hjemmeside om året? Fra ca. 150 kr for en kodet side til 8.000–12.000 kr for en webshop. Domæne, hosting og vedligeholdelse: tre regneeksempler.",
     keywords: ["hvad koster en hjemmeside om året", "hosting pris", "domæne pris", "hjemmeside abonnement", "hvad koster det at have en hjemmeside", "vedligeholdelse af hjemmeside"],
     name: "Hvad koster en hjemmeside om året?",
     category: "Priser",
