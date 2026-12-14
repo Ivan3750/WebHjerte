@@ -8,6 +8,7 @@
 | [lead-svar.md](lead-svar.md) | Письмові відповіді на ліди: перша відповідь, пропозиція, нагадування, «задорого» (данською) |
 | [vedligeholdelsesaftale.md](vedligeholdelsesaftale.md) | Текст договору на план підтримки Basis/Standard/Pro (данською) |
 | [markedsanalyse-jul-nytaar-2027.md](markedsanalyse-jul-nytaar-2027.md) | Аналіз ринку для різдвяно-новорічної теми: що відомо, чого ні, контент-план, календар публікацій і що міряти |
+| [plan-januar-2027.md](plan-januar-2027.md) | Аналіз Search Console і GA4 (вер.–груд. 2026) і план на січень 2027 |
 | [tracker.csv](tracker.csv) | Місячний трекер: виручка, плани, ліди, відгуки, ціль. Відкривається в Excel / Google Sheets / Numbers |
 
 ## Ціни (усі з moms, як на сайті)

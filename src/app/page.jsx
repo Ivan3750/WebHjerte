@@ -17,10 +17,12 @@ const BuildStory = dynamic(() => import("./components/home/BuildStory"));
 const TilbydeSection = dynamic(() => import("./components/home/TilbydeSection"));
 const HomeCases = dynamic(() => import("./components/home/HomeCases"));
 
+// Search Console (sep.–dec. 2026): "webbureau horsens" er sitets største lokale søgning (769 visninger, pos. ~22)
+// og forsiden fik flest klik, mens den hed "Webbureau Horsens …". Behold ordet forrest i titlen – ændr den ikke igen før marts 2027.
 export const metadata = {
-  title: "Hjemmeside til håndværkere i Horsens – fra 2.500 kr | WebHjerte",
+  title: "Webbureau Horsens – hjemmesider fra 2.500 kr | WebHjerte",
   description:
-    "Hjemmeside til VVS, el, tømrer, værksted og salon i Horsens: fast pris fra 2.500 kr, live på 2–10 dage. Se første design på 48 timer – 0 kr, hvis det ikke passer.",
+    "Webbureau i Horsens for håndværkere og servicefirmaer: fast pris fra 2.500 kr, live på 2–10 dage. Se første design på 48 timer – 0 kr, hvis det ikke passer.",
   keywords: [
     "webbureau Horsens",
     "webdesign Horsens",
@@ -61,7 +63,7 @@ const jsonLd = {
   "@type": "WebPage",
   "@id": "https://www.webhjerte.dk/#webpage",
   url: "https://www.webhjerte.dk/",
-  name: "Hjemmeside til håndværkere i Horsens – fra 2.500 kr | WebHjerte",
+  name: "Webbureau Horsens – hjemmesider fra 2.500 kr | WebHjerte",
   inLanguage: "da-DK",
   isPartOf: { "@id": "https://www.webhjerte.dk/#website" },
   about: { "@id": "https://www.webhjerte.dk/#organization" },

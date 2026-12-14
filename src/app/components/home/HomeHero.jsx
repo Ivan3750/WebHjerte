@@ -183,7 +183,7 @@ export default function HomeHero() {
               <span className="pulse-ring absolute inset-0 rounded-full text-[#3ddc97]" />
               <span className="relative w-2 h-2 rounded-full bg-[#3ddc97]" />
             </span>
-            Horsens og omegn · Tager nye projekter
+            Webbureau i Horsens · Tager nye projekter
           </motion.div>
 
           {/* Samme regler som på de andre sider: blå Unbounded-overskrift, rolig underlinje og læsevenlig brødtekst */}
