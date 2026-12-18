@@ -39,8 +39,9 @@ const nextConfig = {
       { source: "/digitalt-bureau-horsens", destination: "/", permanent: true },
       { source: "/geo-ai-synlighed", destination: "/ai-seo", permanent: true },
       { source: "/ai-loesninger", destination: "/ai-seo", permanent: true },
-      // Branchesider og "hjemmeside til virksomhed" er fjernet – ydelserne står samlet på /services
-      ...["haandvaerkere", "vvs", "elektriker", "tomrer", "restauranter", "saloner", "virksomhed"].map((s) => ({
+      // Restaurant-, salon- og virksomhedssiderne er fjernet – ydelserne står samlet på /services.
+      // Håndværkersiderne (håndværkere, VVS, elektriker, tømrer, maler, murer, blikkenslager) er åbne igen.
+      ...["restauranter", "saloner", "virksomhed"].map((s) => ({
         source: `/hjemmeside-til-${s}`,
         destination: "/services",
         permanent: true,

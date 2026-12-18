@@ -100,6 +100,93 @@ export const offer = {
   },
 };
 
+/*
+ * Brancher (håndværkere): hver side har sit eget "Det får du". Punktet om pakken er med for at sætte
+ * de rigtige forventninger: Landingside er én side til kampagner, de fleste fagfolk vælger mere.
+ * Ingen kronebeløb her – priser står på /services.
+ */
+const TRADE_OFFERS = {
+  "hjemmeside-til-haandvaerkere": {
+    title: "Det får du som håndværkerfirma",
+    items: [
+      { title: "En forside, der svarer på tre spørgsmål", text: "Hvad laver I, kommer I til mig, og hvordan får jeg fat i jer? Ydelser, område og et telefonnummer, der kan trykkes på, står øverst." },
+      { title: "Dine egne billeder i centrum", text: "Et galleri med de opgaver, du vil have flere af. Jeg komprimerer billederne, så siden stadig åbner hurtigt på mobilen." },
+      { title: "En formular, der giver brugbare henvendelser", text: "Kunden beskriver opgaven og kan vedhæfte et billede. Beskederne gemmes, så ingen går tabt." },
+      { title: "Lokal SEO fra start", text: "Titler, byer og struktur sat op, så Google kan se, hvad du laver og hvor. En Google Virksomhedsprofil kan vi gennemgå sammen." },
+      { title: "Den rigtige pakke til dit firma", text: "Landingside er én side til kampagner og annoncer. De fleste håndværkere får mere ud af Basis med 3–5 sider (forside, ydelser, projekter, kontakt). Standard giver op til 8 sider, analytics og booking. Jeg siger ærligt, hvad du har brug for." },
+      { title: "Du ejer det hele", text: "Domæne og kode er dine. 30 dages support er med, og bagefter kan du vælge vedligehold uden binding." },
+    ],
+  },
+  "hjemmeside-til-vvs": {
+    title: "Det får du som VVS-firma",
+    items: [
+      { title: "To veje øverst: akut og tilbud", text: "Én knap ringer til dig, én åbner en kort tilbudsformular. Den akutte og den planlagte kunde får hver deres vej." },
+      { title: "Ydelser i kundens ord", text: "Stoppet afløb, ny varmepumpe og nyt badeværelse som egne overskrifter, så siden kan findes på de søgninger, kunderne bruger." },
+      { title: "Tillid, der kan ses", text: "Autorisation, forsikring og anmeldelser placeret tidligt, så kunden ved, at de ringer til en, de kan stole på." },
+      { title: "Billeder af badeværelser og teknikrum", text: "Et galleri, du selv kan udvide med nye projekter. Før/efter og en kort tekst om, hvad opgaven gik ud på." },
+      { title: "Den rigtige pakke til dit firma", text: "Har du mest akut og service, kan Landingside (én side med nummer, ydelser og område) være nok. Med badeværelser og varmepumper som egne sider passer Basis eller Standard bedre. Du får at vide, hvad der giver mening, før du vælger." },
+      { title: "Drift bagefter", text: "30 dages support er med. Derefter kan hosting, backup og små rettelser køre for en fast månedlig pris uden binding." },
+    ],
+  },
+  "hjemmeside-til-elektriker": {
+    title: "Det får du som elektriker",
+    items: [
+      { title: "Autorisation og forsikring tydeligt øverst", text: "Det er det første, en kunde spørger om. Det står på forsiden, ikke gemt i bunden." },
+      { title: "En side om elbil-ladere", text: "Efterspørgslen er stor, og kunderne søger konkret. En side, der forklarer opsætning, forløb og hvad kunden skal have klar, fanger dem, der allerede har besluttet sig." },
+      { title: "Fejlfinding og tavler forklaret enkelt", text: "Opgaver beskrevet, så kunden kan genkende sit problem, uden at du skal skrive en fagbog." },
+      { title: "Tilbudsformular med billede", text: "Kunden kan vedhæfte et billede af tavlen eller stikkontakten, så du kan give et mere præcist svar første gang." },
+      { title: "Den rigtige pakke til dit firma", text: "Landingside er én side – egnet til fx en kampagne på ladere. Basis med 3–5 sider giver plads til ydelser, projekter og kontakt. Standard med op til 8 sider giver plads til en side pr. hovedydelse og måling af, hvad der giver henvendelser." },
+      { title: "Lokal SEO og Google-profil", text: "Byer og ydelser skrevet ind i siden og vejledning til din Google Virksomhedsprofil, så du kan findes i kortvisningen." },
+    ],
+  },
+  "hjemmeside-til-tomrer": {
+    title: "Det får du som tømrer",
+    items: [
+      { title: "Projekterne som hovedindhold", text: "Terrasser, tilbygninger og køkkener i et galleri med korte tekster: hvad opgaven var, og hvad du gjorde." },
+      { title: "Før/efter, der overbeviser", text: "Billederne er det, kunderne husker og viser videre til deres partner. Jeg sætter dem op, så de fylder og stadig åbner hurtigt." },
+      { title: "Forløbet forklaret", text: "Fra besigtigelse til aflevering. Det tager usikkerheden fra kunder, der skal bygge for første gang." },
+      { title: "En formular til rigtige projekter", text: "Kunden beskriver opgaven og kan vedhæfte skitse eller billede. Det filtrerer de uforpligtende fra." },
+      { title: "Den rigtige pakke til dit firma", text: "Landingside er én side til en kampagne. Er projekterne dit stærkeste argument, passer Basis (3–5 sider) eller Standard (op til 8) bedre, fordi hvert projekt og hver ydelse kan få sin egen side." },
+      { title: "Du kan selv tilføje projekter", text: "Bygges siden i WordPress, kan du selv lægge nye projekter op. Ellers hjælper jeg via en aftale." },
+    ],
+  },
+  "hjemmeside-til-maler": {
+    title: "Det får du som malerfirma",
+    items: [
+      { title: "Før/efter øverst på forsiden", text: "Ét rum eller én facade viser forskellen, før kunden har læst en sætning." },
+      { title: "Ydelser efter årstiden", text: "Indvendigt, udvendigt, lofter, træværk og fraflytning som egne afsnit, så de rigtige opgaver er synlige, når kunderne søger." },
+      { title: "Tilbud på billeder og mål", text: "Formularen beder om billeder og rummets størrelse, så du kan give et første overslag uden at køre ud." },
+      { title: "En forklaring på, hvad prisen dækker", text: "Afdækning, spartling, grunding og antal strøg beskrevet i klart sprog, så dine tilbud er nemme at sammenligne." },
+      { title: "Den rigtige pakke til dit firma", text: "Landingside er én side. Er du enkeltmandsfirma med få ydelser, kan den være nok. De fleste malere får mere ud af Basis (3–5 sider) med plads til projekter og ydelser, og Standard (op til 8) hvis du også vil måle, hvilke sider der giver henvendelser." },
+      { title: "Du opdaterer billederne selv", text: "Nye projekter er dit bedste salgsargument, så siden bygges, så du nemt kan tilføje dem." },
+    ],
+  },
+  "hjemmeside-til-murer": {
+    title: "Det får du som murerfirma",
+    items: [
+      { title: "To indgange: hjemmet og byggeprojekter", text: "Husejere og entreprenører stiller forskellige spørgsmål. Siden giver dem hver deres korte vej til formularen." },
+      { title: "Opgaver beskrevet konkret", text: "Fliser, puds, tilbygninger og reparationer som egne afsnit i kundens ord, ikke en liste over faget." },
+      { title: "Dokumentation i billeder", text: "Færdigt arbejde i dagslys og tæt på detaljerne, med korte tekster om løsning og materialer." },
+      { title: "Forløb, tidsplan og samarbejde", text: "En enkel forklaring på, hvordan du arbejder sammen med de andre fag, og hvad kunden kan forvente." },
+      { title: "Den rigtige pakke til dit firma", text: "Landingside er én side og passer til et firma, der mest får opgaver gennem henvisninger. Vil du findes på flere opgavetyper, giver Basis (3–5 sider) eller Standard (op til 8) plads til egne sider med billeder pr. opgave." },
+      { title: "Lokal synlighed", text: "Faget og kundens egne ord i teksterne, så du kan findes både på 'murer' og på 'fliser til badeværelse'." },
+    ],
+  },
+  "hjemmeside-til-blikkenslager": {
+    title: "Det får du som blikkenslagerfirma",
+    items: [
+      { title: "Problemerne som overskrifter", text: "Tagrenden drypper, vand ved skorstenen, stormskade: kunden genkender sit eget og trykker på knappen." },
+      { title: "Tydeligt, hvad du laver og ikke laver", text: "En enkel afgrænsning mod VVS, så de forkerte opkald bliver færre." },
+      { title: "En akut-vej med billede", text: "Et nummer, der kan trykkes på, og en kort formular, hvor kunden kan vedhæfte et billede af skaden." },
+      { title: "Før/efter fra taget", text: "Billeder fra højden af tagrender, inddækninger og tage, med en kort tekst om, hvad der var galt." },
+      { title: "Den rigtige pakke til dit firma", text: "Landingside er én side og passer, hvis du mest har brug for akutte henvendelser. Basis (3–5 sider) giver plads til tagrender, tagdækning og skadesager hver for sig, og Standard (op til 8) giver plads til flere områder og måling." },
+      { title: "En side til sæsonen", text: "Efterårets tagrender og stormsæsonens skader kan få egne afsnit, som du opdaterer, inden søgningerne stiger." },
+    ],
+  },
+};
+
+Object.assign(offer, TRADE_OFFERS);
+
 /** Fast tekst til blokken med foto: hvorfor WebHjerte. Samme løfter som resten af sitet. */
 export const promise = [
   "Du taler direkte med mig – den, der bygger siden. Ingen sælgere, ingen projektledere og ingen beskeder, der går tabt undervejs.",

@@ -92,6 +92,9 @@ const niches = [
   ["VVS", "/hjemmeside-til-vvs"],
   ["Elektrikere", "/hjemmeside-til-elektriker"],
   ["Tømrere", "/hjemmeside-til-tomrer"],
+  ["Malere", "/hjemmeside-til-maler"],
+  ["Murere", "/hjemmeside-til-murer"],
+  ["Blikkenslagere", "/hjemmeside-til-blikkenslager"],
 ];
 const link = ([t, p], d) => `- [${t}](${SITE}${p})${d ? `: ${d}` : ""}`;
 

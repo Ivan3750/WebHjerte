@@ -188,7 +188,7 @@ export default function HomeHero() {
 
           {/* Samme regler som på de andre sider: blå Unbounded-overskrift, rolig underlinje og læsevenlig brødtekst */}
           <motion.h1 variants={item} className="mb-6">
-            <span className="maintitle block !text-left !leading-[1.15] !text-[clamp(26px,3.1vw,40px)]">Hjemmeside til håndværkere og servicefirmaer i Horsens</span>
+            <span className="maintitle block !text-left !leading-[1.15] !text-[clamp(26px,3.1vw,40px)]">Hjemmeside til din virksomhed i Horsens</span>
             <span className="block mt-3 max-w-[34ch] text-[clamp(18px,1.9vw,24px)] font-medium text-white leading-[1.4]">
               Fast pris fra 2.500 kr – live på 2–10 dage
             </span>

@@ -5,6 +5,7 @@ import { hubPages } from "./hubs.js";
 import { platformPages } from "./platforms.js";
 import { articles as rawArticles } from "./articles.js";
 import { nichePages } from "./niches.js";
+import { tradePages } from "./tradePages.js";
 
 import { isHiddenSlug } from "../hidden.js";
 import { enrich } from "./extra.js";
@@ -12,7 +13,7 @@ import { enrichArticle } from "./articleExtra.js";
 
 
 // Skjulte sider (se data/hidden.js) er ikke med – så de hverken bygges, linkes eller kommer i sitemap
-const allPages = [...platformPages, ...servicePages, ...localPages, ...nichePages, ...aiPages, ...hubPages].map(enrich);
+const allPages = [...platformPages, ...servicePages, ...localPages, ...nichePages, ...tradePages, ...aiPages, ...hubPages].map(enrich);
 export const allContentPages = allPages.filter((p) => p.type !== "article");
 
 // Guides, der står som "article" i indholdsdata (fx webstrategi), hører til bloggen og ligger under /blog/

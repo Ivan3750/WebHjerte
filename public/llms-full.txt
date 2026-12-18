@@ -481,6 +481,362 @@ A: Ja. Jeg bygger i WordPress, hvis du vil kunne rette tekster og billeder selv.
 
 ---
 
+# Hjemmeside til håndværkere, der får telefonen til at ringe
+URL: https://www.webhjerte.dk/hjemmeside-til-haandvaerkere
+
+Dine kunder finder dig ikke på reklamer – de finder dig, når vandet løber, lyset går, eller terrassen skal bygges. En hjemmeside til en håndværker skal derfor ikke være pæn først og fremmest. Den skal gøre det let at vælge dig og endnu lettere at kontakte dig.
+
+Kort svar: En god håndværkerside besvarer tre spørgsmål på få sekunder: Hvad laver du? Arbejder du hos mig? Hvordan kommer jeg i kontakt med dig? Resten – billeder, anmeldelser, autorisation og pris – er det, der får kunden til at vælge dig frem for de to andre, vedkommende har åbnet i andre faner.
+
+## Sådan vælger kunderne en håndværker
+Når nogen skal have en håndværker, åbner de sjældent kun én side. De søger, åbner tre-fire resultater og vælger hurtigt – ofte på mobilen, ofte mens de har et problem, der skal løses. Den side, der først gør det klart, at du kan det, de har brug for, og arbejder i deres område, vinder samtalen.
+Det betyder, at en håndværkerside fungerer bedst, når den er bygget om kundens spørgsmål og ikke om firmaets historie. Kunden spørger sig selv: Kan de hjælpe mig? Er de til at stole på? Hvor hurtigt kan jeg få fat i dem? Kan jeg se, hvad de har lavet før?
+
+## Det leder dine kunder efter
+
+## Opbygningen, der virker på de fleste håndværkersider
+1. Øverst: ydelse, område og handling: En overskrift, der siger, hvad du laver og hvor, og en tydelig knap til at ringe eller skrive. Ingen slideshow, ingen velkomsttekst.
+2. Dine ydelser i korte afsnit: Hver ydelse får sin egen kort beskrivelse – og gerne sin egen side, når du vil findes på de specifikke søgninger.
+3. Dit arbejde – med billeder: Tre til seks projekter, hver med et før/efter-billede, hvad opgaven gik ud på, og hvor lang tid den tog.
+4. Tillid: anmeldelser, autorisation og garanti: Rigtige citater fra kunder med fornavn og by. Skriv, hvilken autorisation og forsikring du har.
+5. Sådan foregår det: Tre-fire korte trin fra første kontakt til færdigt arbejde. Det fjerner det, der gør kunder nervøse.
+6. Kontakt, der er nem: Telefonnummer, der kan trykkes, og en kort formular, hvor kunden kan beskrive opgaven og vedhæfte et billede.
+
+## Gør – og undgå
+
+## Fundet lokalt: Google, kort og anmeldelser
+Håndværkere bliver især fundet på tre måder: i Googles kortresultater (Google Virksomhedsprofil), i almindelige søgeresultater og via anbefalinger. Hjemmesiden er det, der binder det sammen: den bekræfter, hvem du er, og giver Google noget at forstå dit område ud fra.
+
+## Find din branche
+Håndværkerfirmaer har forskellige kunder og forskellige søgninger. Her er de brancher, jeg har skrevet særskilt om – med konkrete råd til netop dem.
+
+## Hvilken løsning passer til dig?
+Den rigtige størrelse afhænger af, hvor mange ydelser og områder du vil findes på – ikke af, hvor stort dit firma er. Det er min typiske anbefaling:
+Situation | Typisk løsning | Hvorfor
+Enkeltmandsfirma med få ydelser | Landingside eller Basis | Én samlet side med ydelser, billeder og kontakt er nok til at komme i gang.
+Flere ydelser og flere byer | Basis eller Standard | Egne sider pr. ydelse giver flere måder at blive fundet på.
+Mange projekter og behov for booking/tilbud | Standard | Galleri, formularer og måling af, hvilke sider der giver henvendelser.
+
+## Ofte stillede spørgsmål
+Q: Skal en håndværker overhovedet have en hjemmeside – er Facebook ikke nok?
+A: Facebook er godt til at vise dit arbejde, men kunder, der søger på Google efter en håndværker, ender oftest på hjemmesider og i Googles kort. En hjemmeside giver dig også din egen, stabile placering uden at være afhængig af, hvad en platform viser.
+
+Q: Hvad skal der stå på en håndværkers hjemmeside?
+A: Dine ydelser, dit arbejdsområde, billeder af udført arbejde, anmeldelser, autorisation og en nem måde at kontakte dig på. Resten er bonus.
+
+Q: Kan jeg selv opdatere billeder og tekster?
+A: Ja, hvis siden bygges i WordPress. Ellers kan jeg opdatere for dig via en aftale. Det vigtigste er, at billederne bliver ved med at komme til – det er dem, der overbeviser kunderne.
+
+Q: Hvor hurtigt kan jeg få flere henvendelser?
+A: Det afhænger af, hvor godt dit lokale marked er dækket. En ny, hurtig side med klare ydelser kan give flere kontakter fra de første uger, men placeringer på Google bygges typisk op over 2–3 måneder.
+
+Q: Hvad er forskellen på dig og de landsdækkende håndværkerportaler?
+A: Portaler tager ofte betaling pr. lead og deler dem med dine konkurrenter. Din egen hjemmeside og Google-profil giver kunder, der selv har valgt dig – og du ejer relationen.
+
+
+---
+
+# Hjemmeside til VVS-firma i Horsens – akutte opkald og gode projekter
+URL: https://www.webhjerte.dk/hjemmeside-til-vvs
+
+Et VVS-firma har to meget forskellige kunder: den, der har vand på gulvet lige nu, og den, der planlægger et nyt badeværelse om tre måneder. Din hjemmeside skal tale til begge – og gøre det klart, hvilken vej hver af dem skal gå.
+
+Kort svar: VVS-kunder søger ofte under pres. Siden skal derfor have et synligt akut-nummer øverst, en rolig tilbudsvej til de planlagte projekter og tydelige bevis for, at du er autoriseret og arbejder i kundens område. Resten er detaljer, der gør forskellen mellem et opkald og et tilbagetryk.
+
+## To kunder – to veje igennem siden
+Den akutte kunde har hast, er ofte stresset og kigger på mobilen. De leder efter ét sted: et telefonnummer og en bekræftelse på, at du kommer ud i deres område. Hver ekstra sætning eller menu er en grund til at trykke tilbage og prøve det næste firma.
+Den planlagte kunde har tid og vil sammenligne. De læser om dine ydelser, kigger på billeder af tidligere badeværelser og varmepumper og skriver, når de føler sig trygge. Her vinder du på detaljer, tillid og et let tilbudsflow.
+
+## De ydelser, kunderne søger på
+VVS dækker mange ting, men kunderne søger på meget konkrete problemer. Hver ydelse, du tilbyder, bør have sin egen overskrift – og helst sin egen side, hvis du vil findes på specifikke søgninger.
+
+## Siden bygget som en vej til opkaldet
+1. Øverst: akut-knap og tilbudsknap: Telefonnummeret er til at trykke på, og der står, hvilke områder og tider du dækker. Formularen er kort: navn, telefon, hvad det drejer sig om.
+2. Dine ydelser med egne overskrifter: Brug kundens ord: 'stoppet afløb', 'ny varmepumpe', 'nyt badeværelse'. Hver får et kort afsnit og en handling.
+3. Bevis: autorisation, forsikring og anmeldelser: Skriv, at du er autoriseret VVS-installatør, hvis du er det, og vis rigtige anmeldelser fra kunder i området.
+4. Projekter og billeder: Tre til seks gennemarbejdede cases med før/efter, hvad der blev lavet, og hvor lang tid det tog.
+5. Område og åbningstid: Nævn byerne med navn og skriv, hvornår man kan få fat i dig, og hvad der gælder for akutte henvendelser uden for normal tid.
+6. Spørgsmål og svar: Hvad koster et opkald? Hvor hurtigt kan I komme? Svar åbent på det, kunderne alligevel spørger om i telefonen.
+
+## Det, der får VVS-sider til at give opkald
+- Telefonnummer og tilbudsknap synlige uden at scrolle, især på mobil
+- Ydelser beskrevet som kunden ville søge dem – ikke som branchens fagsprog
+- Områder og byer skrevet ud, så kunden ved, at du kommer til dem
+- Autorisation, forsikring og garanti nævnt tydeligt og tidligt
+- Billeder fra rigtige opgaver – gerne fra køkken, badeværelse og teknikrum
+- Et svar på 'hvad koster det cirka?' – også hvis det kun er en ramme
+- En formular, hvor man kan vedhæfte et billede af problemet
+
+## Lokal SEO: bliv fundet, når det brænder på
+VVS er en af de brancher, hvor lokale søgninger afgør meget. Folk skriver 'VVS Horsens', 'vvs akut' eller 'stoppet afløb Horsens' – og vælger et af de første resultater, ofte i Googles kortvisning.
+
+## Hvilken løsning passer til et VVS-firma?
+Situation | Typisk løsning | Hvorfor
+Mest akut og service, få ydelser | Landingside eller Basis | Hurtig side med nummer, ydelser og område – klar på få dage.
+Både service og større projekter | Basis eller Standard | Egne sider til badeværelser og varmepumper med billeder og tilbudsformular.
+Flere byer og mange ydelser | Standard | Plads til lokale sider, galleri og måling af, hvilke sider der giver opkald.
+
+## Ofte stillede spørgsmål
+Q: Hvad skal et VVS-firma have på sin hjemmeside?
+A: Et tydeligt telefonnummer til akutte opkald, dine ydelser, dit område, autorisation og forsikring, billeder af udført arbejde, anmeldelser og en kort formular til tilbud.
+
+Q: Hvordan får et VVS-firma flere akutte opkald fra Google?
+A: Ved at have en hurtig side med et synligt telefonnummer, en optimeret Google Virksomhedsprofil med korrekte oplysninger og mange nylige anmeldelser, samt tekster, der nævner de byer, du dækker.
+
+Q: Bør akutte opkald og tilbud have hver sin vej på siden?
+A: Ja. Den akutte kunde vil ringe nu, den planlagte kunde vil læse og skrive. To tydelige knapper øverst gør, at begge får, hvad de leder efter, uden at lede.
+
+Q: Kan siden vise et galleri af badeværelser og varmepumper?
+A: Ja. Billeder fra rigtige opgaver er det stærkeste bevis på kvalitet. Jeg sætter galleriet op, så du nemt kan tilføje nye projekter bagefter.
+
+Q: Hvad hvis jeg også arbejder uden for Horsens?
+A: Så får hvert område sin egen lokale side eller sektion, så du kan blive fundet i flere byer uden at kopiere tekster.
+
+
+---
+
+# Hjemmeside til elektriker i Horsens – tillid først, så opkaldet
+URL: https://www.webhjerte.dk/hjemmeside-til-elektriker
+
+Kunder lader en elektriker gå ind i deres hjem og røre ved noget, der kan være farligt. Derfor handler en elektrikersides vigtigste opgave om tillid: at vise, at du er autoriseret, hvad du laver, og at der er et rigtigt menneske bag.
+
+Kort svar: En elektrikers hjemmeside vinder på tillid og tydelighed. Skriv, hvad du er autoriseret til, vis rigtige opgaver, forklar forløbet fra henvendelse til færdigt arbejde, og gør det nemt at beskrive opgaven med et billede. Elbil-ladere, tavler og fejlfinding er de emner, flest kunder leder efter.
+
+## Hvorfor tillid er alt for en elektriker
+Elarbejde handler om sikkerhed. Kunden ved, at fejl kan give brand eller stød, og vil derfor ikke bare have den billigste – men en, de kan stole på. Det gør hjemmesiden til en tillidsmaskine: den skal vise, at du er professionel, autoriseret og til at få fat i.
+Det er også derfor, de bedste elektrikersider ikke er de mest flotte, men de mest tydelige: de siger direkte, hvad de laver, hvor, og hvad kunden kan forvente.
+
+## Det søger kunderne efter
+
+## Siden bygget til at skabe tillid
+1. Øverst: hvem, hvad og hvor: En klar overskrift, dit område og to knapper: ring eller beskriv opgaven. Autorisation vises som et lille, tydeligt mærke.
+2. Ydelser med forklaring: Hver ydelse får et afsnit, der forklarer, hvad den indebærer, og hvornår kunden skal ringe i stedet for at vente.
+3. Rigtige opgaver: Fotos af færdige installationer, tavler og ladere, med kort tekst om opgaven. Det viser dit håndværk og din ryddelighed.
+4. Anmeldelser og referencer: Citater med fornavn og by, links til Google-anmeldelser og eventuelle erhvervskunder, du må nævne.
+5. Sådan foregår et forløb: Henvendelse → besigtigelse → tilbud → udførelse → dokumentation. Kunder bliver trygge, når de kan se forløbet.
+6. Nem kontakt med billede: Formularen lader kunden beskrive opgaven og vedhæfte et billede af tavlen eller stedet – så du kan give et mere præcist svar.
+
+## Gør – og undgå
+
+## Elbil-lader: den side, der kan give flest projekter
+Efterspørgslen på elbil-ladere vokser, og kunderne har mange spørgsmål, før de ringer: hvad koster det, hvor lang tid tager det, passer lederen til min bil, og skal der nyt i tavlen? En side, der besvarer dem ærligt, får henvendelser fra kunder, der allerede er langt i processen.
+- Forklar, hvad en installation typisk indebærer, og hvad kunden selv skal gøre først
+- Skriv, hvilke ladere og mærker du arbejder med – og hvad der afgør valget
+- Vis et eksempel på et færdigt projekt med billede
+- Fortæl, hvad der afgør prisen, så kunden forstår et tilbud
+- Giv mulighed for at sende et billede af tavlen og placeringen
+
+## Lokal synlighed for elektrikere
+
+## Hvilken løsning passer?
+Situation | Typisk løsning | Hvorfor
+Enkeltmand med service og fejlfinding | Landingside eller Basis | Tydelig side med ydelser, tillid og kontakt.
+Du vil have projekter som elbil-ladere og tavler | Basis eller Standard | Egne sider til de store projekter og galleri.
+Flere medarbejdere og flere områder | Standard | Lokale sider, formularer og måling af henvendelser.
+
+## Ofte stillede spørgsmål
+Q: Hvad skal en elektrikers hjemmeside indeholde?
+A: Dine ydelser, dit område, autorisation og forsikring, billeder af udført arbejde, anmeldelser, forløbet fra henvendelse til færdigt arbejde og en nem måde at kontakte dig på – gerne med mulighed for at vedhæfte billeder.
+
+Q: Skal jeg skrive priser på siden?
+A: Du behøver ikke lægge dig fast, men en forklaring på, hvad der afgør prisen – eller en vejledende ramme – filtrerer uforpligtende henvendelser fra og skaber tillid.
+
+Q: Er en side om elbil-ladere en god idé?
+A: Ja, hvis du installerer dem. Kunderne søger konkret på emnet og har mange spørgsmål. En selvstændig side kan fange søgninger, som en generel side ikke dækker.
+
+Q: Hvordan viser jeg, at jeg er autoriseret?
+A: Skriv tydeligt, hvad din autorisation dækker, og vis den som et synligt mærke øverst og på kontaktsiden. Nævn også brancheforeninger og forsikringer.
+
+Q: Hvor hurtigt er siden klar?
+A: Efter den første samtale får du et designudkast inden for 48 timer. Når du har godkendt det, er siden typisk live på 2–10 dage, afhængigt af omfang.
+
+
+---
+
+# Hjemmeside til tømrer i Horsens – vis projekterne, få de gode opgaver
+URL: https://www.webhjerte.dk/hjemmeside-til-tomrer
+
+Tømrerarbejde er store beslutninger. Kunden vil bygge en terrasse, en tilbygning eller et nyt køkken og vil se, hvad du har bygget, før de ringer. Din hjemmeside er dit portfolio – og din første besigtigelse.
+
+Kort svar: En tømrerside vinder på billeder, forløb og tillid. Vis færdige projekter med kort tekst om opgaven, forklar processen fra første samtale til afleveret arbejde, og gør det nemt at beskrive et projekt. Så filtrerer du de uforpligtende fra og får de opgaver, du helst vil have.
+
+## Kunden vil se, før de vælger
+Til store opgaver vælger kunden ud fra tillid og kvalitet. De spørger vennerne, søger på Google og kigger billeder. En hjemmeside, der viser dine projekter tydeligt – med de rigtige billeder og kort tekst – flytter dig fra 'et firma blandt mange' til 'den vi har lyst til at ringe til'.
+Det betyder også, at tømrersider ikke skal være lange og fyldt med tekst. De skal være visuelle, rolige og fortælle, hvad du bygger, hvordan du arbejder, og hvem man skriver til.
+
+## De opgaver, kunderne søger på
+
+## Siden bygget som et portfolio
+1. Øverst: et stærkt billede og en klar linje: Ét godt projektbillede, hvad du laver og hvor, og en tydelig knap til at beskrive opgaven.
+2. Ydelser i få, klare grupper: Terrasser, tilbygninger, køkkener, tag og vinduer. Hver gruppe med et eksempel og et link til flere billeder.
+3. Udvalgte projekter: Tre til seks cases med billeder, kort beskrivelse, materialer og tidsforbrug. Én side pr. projekt, hvis du vil findes på specifikke søgninger.
+4. Sådan arbejder jeg: Fra første samtale over besigtigelse og tilbud til aflevering. Kunden bliver tryg, når de kan se forløbet.
+5. Anmeldelser og tillid: Citater fra kunder, eventuel mesterbrev eller medlemskab, og referencer, du må nævne.
+6. Nem kontakt: En formular, hvor kunden kan beskrive projektet, vedhæfte skitser eller billeder og skrive ønsket tidsramme.
+
+## Gør – og undgå
+
+## Billeder, der sælger – uden at ødelægge hastigheden
+Billeder er tømrerens vigtigste redskab, men tunge billeder gør siden langsom. Jeg komprimerer og indlæser dem, så de fylder minimalt, men ser skarpe ud. Siden åbner hurtigt – også på mobilen på byggepladsen.
+For at få mest ud af det kan du tage billeder under og efter projektet: før, undervejs, færdigt, og en detalje. Selv telefonbilleder i godt lys duer, så længe de er rene og viser, hvad opgaven gik ud på.
+- Tag billeder i dagslys og med ryddet område
+- Tag både overblik og detaljer (samlinger, afslutninger)
+- Skriv kort, hvad opgaven var, og hvad der var særligt
+- Bed om lov, før du bruger billeder af kundens bolig
+
+## Lokal SEO for tømrere
+
+## Hvilken løsning passer?
+Situation | Typisk løsning | Hvorfor
+Få ydelser og begrænset billedmateriale | Landingside eller Basis | En samlet side med projekter og kontakt kommer hurtigt i gang.
+Du vil vise mange projekter | Basis eller Standard | Galleri og egne projektsider med billeder og tekst.
+Flere medarbejdere og store opgaver | Standard | Lokale sider, formularer og måling af, hvilke sider der giver opgaver.
+
+## Ofte stillede spørgsmål
+Q: Hvad skal en tømrers hjemmeside indeholde?
+A: Dine ydelser, udvalgte projekter med billeder og kort tekst, en forklaring på forløbet, anmeldelser, dit område og en nem måde at beskrive et projekt på.
+
+Q: Hvor mange billeder har jeg brug for?
+A: Start med tre til seks gode projekter, hver med fire-otte billeder. Det er bedre end mange tilfældige billeder. Du kan altid tilføje flere.
+
+Q: Kan jeg selv tilføje nye projekter?
+A: Ja, hvis siden bygges i WordPress, kan du selv tilføje projekter med billeder og tekst. Ellers kan jeg gøre det for dig via en aftale.
+
+Q: Bliver siden langsom af mange billeder?
+A: Ikke hvis den er bygget rigtigt. Jeg komprimerer og indlæser billederne, så siden åbner hurtigt, også på mobil.
+
+Q: Hvordan får jeg flere store opgaver?
+A: Ved at vise de opgaver, du vil have flere af, og ved at gøre det let at beskrive et projekt. Lokale sider og Google-anmeldelser hjælper de rigtige kunder med at finde dig.
+
+
+---
+
+# Hjemmeside til maler i Horsens – vis forskellen, før kunden ringer
+URL: https://www.webhjerte.dk/hjemmeside-til-maler
+
+En maler sælger noget, kunden kan se: en væg, der var gul af nikotin, og nu er hvid. Alligevel har mange malersider kun ét billede af en rulle og en tekst om kvalitet i detaljen. Din side skal vise forskellen og gøre det let at bede om et tilbud.
+
+Kort svar: En malerside vinder på før/efter-billeder, et tilbud der er til at forstå og tydelige ydelser: indvendigt, udvendigt, lofter, træværk og spartling. Skriv, hvad en pris normalt dækker (afdækning, spartling, antal strøg), og lad kunden sende billeder og mål, så du kan give et realistisk overslag uden først at køre ud.
+
+## Kunden køber en forskel – ikke en rulle maling
+De fleste søger efter en maler, lige efter de har besluttet sig: huset skal males før salg, lejligheden efter en fraflytning, træværket inden vinteren. De sammenligner pris, men først og fremmest sammenligner de, hvem de tror efterlader et pænt resultat og rydder op efter sig.
+Derfor skal en malerside hurtigt svare på tre ting: hvad du maler (indvendigt, udvendigt, lofter, træværk, facader), hvor du kommer, og hvordan det ser ud, når du er færdig.
+
+## De opgaver, kunderne søger på
+
+## Gør tilbuddet let at forstå
+- Skriv, hvad en pris normalt dækker: afdækning, spartling, grunding og antal strøg
+- Lad kunden sende tre billeder og rummets mål i formularen, så du kan give et første overslag uden besigtigelse
+- Forklar, hvordan du håndterer møbler, støv og oprydning – det er det, folk frygter mest
+- Skriv, om du tilbyder fast pris eller regning efter tid, og hvornår kunden får tilbuddet
+- Nævn de malingstyper, du bruger, hvis det betyder noget for kunden, fx allergivenlig maling
+
+## Bliv fundet, når kunderne skal have malet
+Søgningerne følger årstiderne: udvendig maling og træværk om foråret og sommeren, indvendigt arbejde om efteråret og vinteren og fraflytninger hele året. En side pr. hovedydelse og en Google Virksomhedsprofil med billeder gør dig synlig i begge sæsoner.
+
+## Ofte stillede spørgsmål
+Q: Hvad skal en malers hjemmeside indeholde?
+A: Dine ydelser, dit arbejdsområde, før/efter-billeder, en forklaring på, hvad et tilbud dækker, anmeldelser og en formular, hvor kunden kan sende billeder og mål.
+
+Q: Hvordan viser jeg kvalitet, hvis jeg ikke har professionelle fotos?
+A: Tag billeder med telefonen i dagslys, fra samme vinkel før og efter. Ægte billeder af rigtige rum virker bedre end stockfotos, og jeg hjælper med at beskære og placere dem, så de kommer til deres ret.
+
+Q: Kan kunderne få et prisoverslag via hjemmesiden?
+A: Ja, kunden sender billeder og mål, og du svarer med et overslag. Den endelige pris afhænger af en besigtigelse, men en formular med billeder sparer begge parter mange opkald.
+
+Q: Skal jeg have én side eller flere?
+A: Har du få ydelser og vil mest have telefonen til at ringe, kan en enkelt side være nok. Vil du findes på flere søgninger og vise mange projekter, er en hjemmeside med 3–5 sider en bedre start. Det finder vi ud af i første samtale.
+
+Q: Hvad hvis jeg både tager private og erhvervskunder?
+A: Så får de to grupper hver deres korte afsnit og hver deres formular. Private vil se resultatet, erhverv vil vide, om du kan holde en tidsplan.
+
+
+---
+
+# Hjemmeside til murer i Horsens – vis det solide arbejde
+URL: https://www.webhjerte.dk/hjemmeside-til-murer
+
+Murerarbejde bliver stående i årtier, og kunderne ved det. De leder ikke efter den hurtigste, men efter den, der gør det ordentligt og kan vise det. Din hjemmeside er derfor en dokumentation: færdige opgaver, hvordan du arbejder, og hvem der står bag.
+
+Kort svar: En murerside skal vise to ting: hvad du har bygget, og at man kan regne med dig. Vis færdige opgaver med korte tekster om løsningen, skriv ærligt om tidsplan og samarbejde med andre fag, og gør det let for både husejere og entreprenører at kontakte dig med en beskrivelse af opgaven.
+
+## To kundetyper med hver deres spørgsmål
+Husejeren spørger, om du kan lave badeværelset eller tilbygningen, hvor længe det tager, og om der bliver meget rod. Entreprenøren eller tømreren spørger, om du kommer til tiden, og om du kan passe ind i en tidsplan med de andre fag.
+Siden bør tale til begge uden at blive uoverskuelig. En enkel løsning er to korte indgange øverst, 'Til dit hjem' og 'Til byggeprojekter', som hver fører til de relevante opgaver og en formular.
+
+## Opgaver, der får folk til at ringe
+
+## Gør forløbet synligt: tid, rod og samarbejde
+- Skriv, hvordan et typisk forløb ser ud: besigtigelse, tilbud, opstart og aflevering
+- Vær ærlig om tørretider og vejr, så kunden ikke regner med, at alt er færdigt på en uge
+- Forklar, hvordan du arbejder sammen med VVS og elektriker, og hvem kunden skal tale med undervejs
+- Beskriv, hvordan du beskytter kundens gulve og håndterer byggeaffald
+- Nævn forsikring og garanti, hvis du har det
+
+## Fundet lokalt, også når kunden ikke bruger faget
+Mange søger ikke på murer, men på nyt badeværelse, revner i facaden eller ny skorsten. Siden bør derfor nævne både faget og kundens egne ord.
+
+## Ofte stillede spørgsmål
+Q: Hvad skal en murers hjemmeside indeholde?
+A: Dine konkrete opgaver, billeder af færdigt arbejde, en forklaring på forløbet, dit arbejdsområde, anmeldelser og en formular, hvor man kan beskrive opgaven. Skal du også have entreprenører som kunder, så en kort side til dem.
+
+Q: Hvordan viser jeg murerarbejde, som er svært at fotografere?
+A: Tag billeder i dagslys og tæt på fuger og kanter. Vis også, hvad der sker, før fliserne kommer op eller pudsen sættes på. Det er det, kunden ikke kan se bagefter.
+
+Q: Kan siden bruges til at få opgaver fra entreprenører?
+A: Ja, hvis den fortæller, hvilke opgaver og størrelser du tager, hvornår du kan starte, og hvordan man får fat i dig. Entreprenører læser hurtigt og vil se, at du er til at samarbejde med.
+
+Q: Hvor mange sider har en murer brug for?
+A: Det afhænger af, hvor mange slags opgaver du vil findes på. Få opgaver og primært henvisninger passer til en enkelt side. Flere opgavetyper med billeder til hver passer bedre til en hjemmeside med 3–8 sider. Det aftaler vi i første samtale.
+
+Q: Skal jeg skrive priser på siden?
+A: Du behøver ikke lægge dig fast på en pris pr. kvadratmeter. Forklar i stedet, hvad der påvirker prisen: underlag, adgang og materialer. Så forstår kunden dit tilbud, når det kommer.
+
+
+---
+
+# Hjemmeside til blikkenslager i Horsens – tag, tagrender og akut hjælp
+URL: https://www.webhjerte.dk/hjemmeside-til-blikkenslager
+
+Mange ved, at tagrenden drypper eller taget skal tjekkes, men ikke at det er en blikkenslager, de skal søge efter. Din hjemmeside skal derfor først oversætte, hvad du løser, i kundens egne ord, og derefter gøre det let at kontakte dig, især når det regner ind.
+
+Kort svar: En blikkenslagerside skal forklare faget i kundens sprog (tagrender, nedløb, inddækninger, tagdækning, zink og kobber), have en tydelig vej for akutte henvendelser efter storm og lækager og vise arbejde på højden med rigtige billeder. Skriv også, hvad du ikke laver, så kunder, der leder efter en VVS'er, ikke ringer forgæves.
+
+## Kunden søger på problemet, ikke på faget
+'Tagrenden drypper', 'vand ved skorstenen', 'nedløbet er knækket': det er ordene, kunderne bruger. Titlen blikkenslager kender mange kun fra en regning. Siden skal derfor starte i problemet og først bagefter nævne, hvad du hedder.
+Her opstår også forvekslingen med VVS. En enkelt tydelig linje om, hvad du laver, og hvad du ikke laver, fx at du ikke udfører vandinstallationer inde i huset, sparer begge parter opkald, der ikke bliver til noget.
+
+## Opgaver, kunderne leder efter
+
+## Gør det let at ringe, når det regner ind
+- Et telefonnummer, der kan trykkes på, øverst på hver side
+- Skriv, hvilke områder du dækker, og hvor hurtigt du typisk kan komme, men kun hvis det er sandt
+- En kort formular med plads til et billede af skaden, gerne taget fra jorden
+- En kort tekst om, hvad kunden kan gøre indtil da, fx flytte ting væk fra vandet
+- Åbningstider og hvad der gælder uden for dem
+
+## Synlig i efteråret og efter storm
+Søgningerne på tagrender stiger, når bladene falder, og efter hver storm. Er din side og din Google Virksomhedsprofil opdateret inden da, er det dig, kunderne finder.
+
+## Ofte stillede spørgsmål
+Q: Hvad er forskellen på blikkenslager og VVS på en hjemmeside?
+A: Kunderne blander ofte de to fag. Skriv derfor tydeligt, hvad du laver (tag, tagrender, inddækninger) og hvad du ikke laver, så kunder med rør og vand indendørs ikke ringer til dig forgæves.
+
+Q: Hvad skal en blikkenslagers hjemmeside indeholde?
+A: Problemerne i kundens ord, dine opgaver, billeder af færdigt arbejde, dit område, en synlig akut-vej og anmeldelser. Dokumentation og forsikring, hvis du har det.
+
+Q: Kan siden håndtere mange henvendelser efter en storm?
+A: Ja. En kort formular med billede gør, at kunden selv beskriver skaden, og du kan prioritere. Du kan også skrive øverst, at du tager henvendelser i rækkefølge, og hvornår kunden kan forvente svar.
+
+Q: Hvor mange sider har en blikkenslager brug for?
+A: Vil du mest have telefonen til at ringe efter storm og lækager, kan en enkelt side klare det. Vil du også findes på tagrender, tagdækning og renovering, er en hjemmeside med 3–5 sider en bedre start. Det aftaler vi i første samtale.
+
+Q: Hvordan viser jeg arbejde på højden?
+A: Tag billeder fra stigen eller fra jorden med zoom, og vis før og efter fra samme sted. Skriv kort, hvad der var galt, og hvad du gjorde. Det er nok til at skabe tillid.
+
+
+---
+
 # Er din hjemmeside klar til jul? 12 ting at tjekke i december
 URL: https://www.webhjerte.dk/blog/hjemmeside-klar-til-jul-tjekliste
 Forfatter: Ivan Kohan. Opdateret: 2026-11-27
