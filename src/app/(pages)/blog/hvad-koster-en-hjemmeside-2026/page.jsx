@@ -195,6 +195,7 @@ const related = [
   { href: "/blog/hvad-koster-en-hjemmeside-om-aaret", title: "Hvad koster en hjemmeside om året?", desc: "Domæne, hosting og vedligeholdelse." },
   { href: "/wordpress-hjemmeside", title: "Professionel WordPress-hjemmeside", desc: "Fra 4.500 kr – du redigerer selv." },
   { href: "/webshop-hjemmeside", title: "Webshop", desc: "Sælg online fra 14.000 kr." },
+  { href: "/webdesign-horsens", title: "Webdesign Horsens", desc: "Lokal webdesigner – design på 48 timer." },
   { href: "/portefolje", title: "Portefølje", desc: "Se hjemmesider, jeg har bygget." },
 ];
 
