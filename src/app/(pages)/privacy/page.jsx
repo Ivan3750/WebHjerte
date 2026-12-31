@@ -17,7 +17,7 @@ const TermsOfUse = () => {
             className="tab-content translations-content-item en visible text w-full "
             id="en"
           >
-            <p>Sidst opdateret: 6. maj 2025</p>
+            <p>Sidst opdateret: 31. december 2026</p>
             <p>
               Denne privatlivspolitik beskriver vores politikker og procedurer
               for indsamling, brug og videregivelse af dine oplysninger, når du
@@ -273,6 +273,13 @@ const TermsOfUse = () => {
               For mere information om de cookies, vi bruger, og dine
               valgmuligheder vedrørende cookies, kan du besøge vores
               Cookiepolitik eller afsnittet Cookies i vores Privatlivspolitik.
+            </p>
+            <h4>Rabat og tilbud på e-mail</h4>
+            <p>
+              Hvis du skriver din e-mail i rabatbanneret på bloggen og sætter
+              kryds i samtykkefeltet, bruger WebHjerte e-mailen til at sende dig
+              rabatten samt lejlighedsvise tips og tilbud. Du kan til enhver tid
+              trække samtykket tilbage ved at skrive til hej@webhjerte.dk.
             </p>
             <h3>Brug af dine personoplysninger</h3>
             <p>Virksomheden kan bruge personoplysninger til følgende formål:</p>
