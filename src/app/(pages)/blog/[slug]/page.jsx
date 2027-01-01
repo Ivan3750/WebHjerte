@@ -1,28 +1,44 @@
 import { notFound } from "next/navigation";
-import ArticleView from "../../../components/blog/ArticleView";
-import { getPost, getPosts } from "../../../lib/posts";
-import { pageMetadata } from "../../../data/content";
+import ContentPage from "../../../components/seo/ContentPage";
+import { articles, pageMetadata, articlePath } from "../../../data/content";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return getPosts().map((p) => ({ slug: p.slug }));
+  return articles.map((a) => ({ slug: a.slug }));
 }
 
+const find = (slug) => articles.find((a) => a.slug === slug);
+
 export async function generateMetadata({ params }) {
-  const post = getPost((await params).slug);
-  return post ? pageMetadata(post, `/blog/${post.slug}`, "article") : {};
+  const { slug } = await params;
+  const article = find(slug);
+  if (!article) return {};
+  return pageMetadata(article, articlePath(article), "article");
 }
 
 export default async function ArticleRoute({ params }) {
-  const post = getPost((await params).slug);
-  if (!post) notFound();
-  // Links til kladder og slettede artikler vises ikke
-  const live = new Set(getPosts().map((p) => `/blog/${p.slug}`));
-  const picked = (post.related || []).filter((r) => !r.href.startsWith("/blog/") || live.has(r.href));
-  const fill = getPosts()
-    .filter((p) => p.slug !== post.slug && p.category === post.category)
-    .map((p) => ({ href: `/blog/${p.slug}`, title: p.h1 }));
-  const related = [...picked, ...fill].filter((r, i, all) => all.findIndex((x) => x.href === r.href) === i).slice(0, 3);
-  return <ArticleView post={post} related={related} />;
+  const { slug } = await params;
+  const a = find(slug);
+  if (!a) notFound();
+  return (
+    <ContentPage
+      path={articlePath(a)}
+      type="article"
+      name={a.name}
+      eyebrow={a.category === "Guides" ? "Guide" : `Guide · ${a.category}`}
+      readMinutes={a.readMinutes}
+      h1={a.h1}
+      intro={a.intro}
+      summary={a.summary}
+      sections={a.sections}
+      faqs={a.faqs}
+      related={a.related}
+      breadcrumbs={[{ label: "Blog", href: "/blog" }]}
+      withForm={false}
+      description={a.description}
+      published={a.published}
+      updated={a.updated}
+    />
+  );
 }

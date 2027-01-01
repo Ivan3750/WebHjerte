@@ -35,7 +35,6 @@ export default function BlogDiscountBanner() {
   const [consent, setConsent] = useState(false);
   const [website, setWebsite] = useState("");
   const [status, setStatus] = useState("idle");
-  const [expanded, setExpanded] = useState(false);
   const isArticle = pathname?.startsWith("/blog/");
 
   useEffect(() => {
@@ -94,16 +93,11 @@ export default function BlogDiscountBanner() {
       aria-live="polite"
       className="fixed inset-x-0 bottom-0 z-[999] max-h-[75vh] overflow-y-auto rounded-t-3xl border-t border-white/10 bg-[#1c1e1e] text-white"
     >
-      <div className="max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 py-3 sm:py-5 flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-12">
+      <div className="max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 py-5 flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-12">
         <div className="pr-10 lg:pr-0">
-          <p className="text-[16px] sm:text-[20px] font-semibold tracking-tight">500 kr rabat på din nye hjemmeside</p>
-          {!expanded && status !== "success" && (
-            <button type="button" onClick={() => setExpanded(true)} className="sm:hidden mt-1 text-[14px] underline underline-offset-4">
-              Få rabatten
-            </button>
-          )}
+          <p className="text-[20px] font-semibold tracking-tight">500 kr rabat på din nye hjemmeside</p>
           {status !== "success" && (
-            <p className={`${expanded ? "" : "hidden sm:block "}text-[14px] text-[#b4bdbd] mt-1`}>
+            <p className="text-[14px] text-[#b4bdbd] mt-1">
               Skriv din e-mail, så reserverer jeg rabatten til dig i 30 dage. Gælder Basis og større pakker.
             </p>
           )}
@@ -112,7 +106,7 @@ export default function BlogDiscountBanner() {
         {status === "success" ? (
           <p className="text-[15px] flex-1 lg:pr-12">Tak! Jeg skriver til dig inden for 24 timer.</p>
         ) : (
-          <form onSubmit={handleSubmit} onFocus={loadToken} className={`flex-1 flex-col gap-2 lg:pr-12 ${expanded ? "flex" : "hidden sm:flex"}`}>
+          <form onSubmit={handleSubmit} onFocus={loadToken} className="flex-1 flex flex-col gap-2 lg:pr-12">
             <div className="flex flex-col sm:flex-row gap-2">
               <input
                 type="email"

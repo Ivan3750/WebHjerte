@@ -3,22 +3,27 @@ import { localPages } from "./local.js";
 import { servicePages } from "./services.js";
 import { hubPages } from "./hubs.js";
 import { platformPages } from "./platforms.js";
+import { articles as rawArticles } from "./articles.js";
 import { nichePages } from "./niches.js";
 
 import { isHiddenSlug } from "../hidden.js";
 import { enrich } from "./extra.js";
+import { enrichArticle } from "./articleExtra.js";
 
 
 // Skjulte sider (se data/hidden.js) er ikke med – så de hverken bygges, linkes eller kommer i sitemap
 const allPages = [...platformPages, ...servicePages, ...localPages, ...nichePages, ...aiPages, ...hubPages].map(enrich);
 export const allContentPages = allPages.filter((p) => p.type !== "article");
 
-// Blogartikler ligger i content/blog/*.json (se lib/posts.js)
+// Guides, der står som "article" i indholdsdata (fx webstrategi), hører til bloggen og ligger under /blog/
+const articles = [...rawArticles, ...allPages.filter((p) => p.type === "article")].map(enrichArticle);
 export const contentPages = allContentPages.filter((p) => !isHiddenSlug(p.slug));
+export { articles };
 
 export const SITE_URL = "https://www.webhjerte.dk";
 
 export const pagePath = (p) => `/${p.slug}`;
+export const articlePath = (a) => `/blog/${a.slug}`;
 
 export function pageMetadata(item, path, type = "website") {
   const url = `${SITE_URL}${path}`;

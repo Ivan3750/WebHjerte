@@ -2,6 +2,7 @@ import Link from "next/link";
 import { FadeUp, RevealLines } from "../home/fx/Reveal";
 import SpotlightCard from "../home/fx/SpotlightCard";
 import { ArrowBadge } from "../ui/ArrowIcon";
+import BlogCover from "./BlogCover";
 
 const ACCENTS = ["#00a8e8", "#3ddc97", "#f0a63a", "#8a8ff0", "#e0678a"];
 
@@ -76,5 +77,36 @@ export function ReadMore({ items, eyebrow = "Læs videre", lines = ["Næste skri
         </div>
       </div>
     </section>
+  );
+}
+
+/** Kort til blog-oversigten: illustration øverst, kort tekst. */
+export function PostCard({ href, title, desc, tag, index = 0, meta }) {
+  const accent = ACCENTS[index % ACCENTS.length];
+  const chip = (
+    <span
+      className="inline-flex items-center gap-2 text-[10.5px] uppercase tracking-[0.12em] rounded-full px-2.5 py-1"
+      style={{ color: accent, backgroundColor: `${accent}1a` }}
+    >
+      {tag}
+    </span>
+  );
+  return (
+    <Link href={href} className="group block h-full rounded-3xl">
+      <div className="h-full rounded-3xl bg-white border border-[#e8e6e6] group-hover:-translate-y-1 transition-all duration-500 flex flex-col">
+        <div className="m-2.5">
+          <BlogCover href={href} category={tag} />
+        </div>
+        <div className="px-5 sm:px-6 pt-3 pb-6 flex flex-col flex-1">
+          <div className="mb-3">{chip}</div>
+          <p className="text-[16.5px] font-semibold text-[#1c1e1e] leading-[1.35] mb-2 group-hover:text-[#00a8e8] transition-colors duration-300">{title}</p>
+          <p className="readable text-[15px] text-[#5a5d5d] leading-[1.65] mb-5 line-clamp-2">{desc}</p>
+          <div className="mt-auto flex items-center justify-between">
+            {meta ? <span className="text-[11.5px] text-[#8a9696]">{meta.split(" · ")[0]}</span> : <span className="text-[12px] font-medium text-[#5a5d5d]">Læs guiden</span>}
+            <ArrowBadge size="sm" />
+          </div>
+        </div>
+      </div>
+    </Link>
   );
 }
