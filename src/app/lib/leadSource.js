@@ -1,3 +1,5 @@
+import { blogLabel, trackBlogLead } from "./blogAnalytics";
+
 // Hvor kom henvendelsen fra? Første besøg gemmes i browseren (localStorage), så kanalen kan aflæses,
 // også når formularen sendes fra en anden side end den, man landede på. Ingen persondata – kun kanal og landingsside.
 const KEY = "wh_source";
@@ -34,14 +36,15 @@ export function captureLeadSource() {
 /** Kort tekst til lead-beskeden, fx "meta / paid / sommer · landede på /gratis-seo-tjek-horsens". */
 export function leadSourceLabel() {
   const s = read();
-  if (!s) return "";
-  const channel = [s.source, s.medium, s.campaign].filter(Boolean).join(" / ");
-  return `${channel}${s.landing ? ` · landede på ${s.landing}` : ""}`;
+  const channel = s ? [s.source, s.medium, s.campaign].filter(Boolean).join(" / ") : "";
+  const landing = s?.landing ? `landede på ${s.landing}` : "";
+  return [channel, landing, blogLabel()].filter(Boolean).join(" · ");
 }
 
 /** Skubber en målehændelse til GTM (bruges også som Meta-Lead via GTM) – med kanal og pakke. */
 export function pushLeadEvent(event, extra = {}) {
   try {
+    trackBlogLead(event);
     window.dataLayer = window.dataLayer || [];
     const s = read();
     window.dataLayer.push({ event, lead_source: s?.source || "ukendt", lead_medium: s?.medium || "", lead_landing: s?.landing || "", ...extra });

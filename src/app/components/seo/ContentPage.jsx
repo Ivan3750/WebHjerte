@@ -252,7 +252,7 @@ export default function ContentPage({
         <section className="scene bg-[#f7f6f6]">
           <div className="max-w-6xl mx-auto px-5 sm:px-10 lg:px-16 pt-14 sm:pt-20 pb-20 sm:pb-28 lg:grid lg:grid-cols-[230px_minmax(0,1fr)] lg:gap-16">
             <aside className="hidden lg:block">
-              <div className="sticky top-28 flex flex-col gap-8">
+              <div data-blog-toc className="sticky top-28 flex flex-col gap-8">
                 {toc.length > 1 && <TocNav items={toc} title={isArticle ? "I denne guide" : "På denne side"} />}
                 <div className="relative overflow-hidden rounded-3xl bg-[#1c1e1e] p-5">
                   <div aria-hidden className="pointer-events-none absolute -top-12 -right-12 w-32 h-32 rounded-full bg-[#00a8e8]/15 blur-2xl" />
@@ -267,7 +267,7 @@ export default function ContentPage({
               </div>
             </aside>
 
-            <div className="readable max-w-[740px] min-w-0">
+            <div data-blog-content data-read-minutes={readMinutes} className="readable max-w-[740px] min-w-0">
               {/* Illustration og et kort svar øverst – så man får pointen uden at læse hele guiden */}
               <FadeUp className="mb-14">
                 <BlogCover href={path} dark h="h-[220px] sm:h-[320px]" />

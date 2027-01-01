@@ -592,7 +592,9 @@ const TermsOfUse = () => {
             <p>
               Din browser gemmer desuden lokalt, hvilken kanal du først kom fra
               (fx Google eller en annonce). Oplysningen sendes kun med, hvis du
-              selv sender en formular.
+              selv sender en formular. Accepterer du statistik-cookies, måler vi
+              desuden, hvordan blogartikler læses, og husker dine seneste
+              artikler, så vi kan se, om bloggen fører til henvendelser.
             </p>
             <p>
               <CookieSettingsButton />

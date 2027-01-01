@@ -72,7 +72,7 @@ export async function POST(req) {
     const phone = clean(body?.phone, 40);
     const pakke = clean(body?.pakke, 80) || "Ikke angivet";
     const message = clean(body?.message, 3000);
-    const kilde = clean(body?.kilde, 200);
+    const kilde = clean(body?.kilde, 400);
 
     // Mindst én måde at kontakte kunden på (e-mail eller telefon); navn er valgfrit
     if (!email && !phone) {
