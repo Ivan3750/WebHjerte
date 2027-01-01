@@ -254,15 +254,14 @@ export default function ContentPage({
           <div className="max-w-[920px] mx-auto px-5 sm:px-10 pt-10 sm:pt-16 pb-20 sm:pb-28">
             <div data-blog-content data-read-minutes={readMinutes} className="readable min-w-0">
               {/* Kort svar øverst – så man får pointen uden at læse hele guiden */}
-              <FadeUp className="mb-14 flex flex-col gap-4">
-                {summary && <QuickAnswer question={h1} summary={summary} label={summaryLabel} />}
+              <div className="mb-12 flex flex-col gap-3">
+                {summary && <QuickAnswer summary={summary} label={summaryLabel} hooks={toc.slice(2, 5)} />}
                 {toc.length > 1 && (
                   <div data-blog-toc>
                     <TocNav items={toc} />
                   </div>
                 )}
-                <BlogCover href={path} dark h="h-[200px] sm:h-[300px]" />
-              </FadeUp>
+              </div>
               {afterSummary && <div className="mb-16">{afterSummary}</div>}
 
               <div className="flex flex-col gap-16 sm:gap-20">
@@ -280,6 +279,8 @@ export default function ContentPage({
                       )}
                       <SectionBody section={section} idx={idx} visual={visuals[idx]} />
                     </article>
+                    {/* Forsidebilledet kommer efter første afsnit, så teksten begynder med det samme */}
+                    {idx === 0 && <BlogCover href={path} dark h="h-[200px] sm:h-[300px]" />}
                   </div>
                 ))}
 
