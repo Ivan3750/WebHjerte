@@ -171,7 +171,7 @@ export const seasonArticles = [
         paragraphs: [
           "Hvis du ikke selv har tid, eller hvis du opdager, at noget ikke virker, kan jeg se på din hjemmeside og give dig en ærlig liste over, hvad der haster, og hvad der kan vente til januar. Du får altid en fast pris, før jeg går i gang, og jeg skriver ærligt, hvis du ikke har brug for mig.",
         ],
-        cta: { href: "/kontakt", label: "Skriv til mig" },
+        cta: { href: "/kontakt", label: "Få et gratis tilbud" },
       },
     ],
     faqs: [
@@ -1166,7 +1166,7 @@ export const seasonArticles = [
         paragraphs: [
           "Jeg kan se på din hjemmeside og fortælle dig ærligt, hvad der betyder noget for din virksomhed i 2027, og hvad du kan lade ligge. Ingen forpligtelser.",
         ],
-        cta: { href: "/kontakt", label: "Skriv til mig" },
+        cta: { href: "/kontakt", label: "Få et gratis tilbud" },
       },
     ],
     faqs: [

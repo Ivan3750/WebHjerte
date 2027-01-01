@@ -84,7 +84,7 @@ export default function HomeCases() {
               className="text-white font-semibold tracking-tight leading-[1.08] text-[clamp(24px,2.6vw,34px)] mb-3"
             />
             <FadeUp as="p" delay={0.15} className="text-[15px] text-[#b4bdbd] leading-[1.8] max-w-xl">
-              Fra lokale forretninger til større platforme – her er et udpluk af hjemmesider, vi har bygget fra bunden.
+              Fra lokale forretninger til større platforme – her er et udpluk af hjemmesider, jeg har bygget fra bunden.
             </FadeUp>
           </div>
           <FadeUp delay={0.2}>
@@ -104,7 +104,7 @@ export default function HomeCases() {
             style={pinned ? { x } : undefined}
             className="flex gap-5 sm:gap-7 px-5 sm:px-10 lg:px-16 w-max"
           >
-            {projects.map((p, i) => (
+            {projects.slice(0, 4).map((p, i) => (
               <Card key={p.slug} p={p} i={i} />
             ))}
             <div className="w-[8vw] shrink-0" aria-hidden />

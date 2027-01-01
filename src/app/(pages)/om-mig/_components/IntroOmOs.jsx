@@ -46,7 +46,7 @@ export default function IntroOmOs() {
         lead="Direkte kontakt med den person, der bygger din hjemmeside – fra første samtale til lancering."
         actions={
           <>
-            <PrimaryLink href="/kontakt">Book gratis samtale</PrimaryLink>
+            <PrimaryLink href="/kontakt">Få et gratis tilbud</PrimaryLink>
             <GhostLink href="/portefolje">Se mine projekter</GhostLink>
           </>
         }

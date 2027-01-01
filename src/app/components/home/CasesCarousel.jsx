@@ -31,7 +31,7 @@ export default function CasesCarousel() {
           </h2>
           <p className="text-[15px] sm:text-[15px] text-[#7a7a7a] leading-[1.7] sm:leading-[1.85]">
             Fra lokale forretninger til større platforme – her er et udpluk af
-            hjemmesider, vi har bygget fra bunden.
+            hjemmesider, jeg har bygget fra bunden.
           </p>
         </div>
 

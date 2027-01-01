@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-// Liggende "Skriv til mig"-knap på mobil (alle sider undtagen kontaktsiden).
+// Liggende "Få et gratis tilbud"-knap på mobil (alle sider undtagen kontaktsiden).
 // Skriftlig kontakt først: formularen giver svar i skrift, og henvendelsen kan måles.
 export default function StickyContactButton() {
   const [visible, setVisible] = useState(false);
@@ -33,7 +33,7 @@ export default function StickyContactButton() {
           strokeLinejoin="round"
         />
       </svg>
-      Skriv til mig
+      Få et gratis tilbud
     </Link>
   );
 }

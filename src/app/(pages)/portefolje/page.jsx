@@ -69,7 +69,7 @@ export default function Portefolje() {
         lead="Se, hvordan jeg har hjulpet virksomheder med en hjemmeside, der er nem at bruge – og som får kunderne til at tage fat i dem."
         actions={
           <>
-            <PrimaryLink href="/kontakt">Book gratis samtale</PrimaryLink>
+            <PrimaryLink href="/kontakt">Få et gratis tilbud</PrimaryLink>
             <GhostLink href="/services#priser">Se priser</GhostLink>
           </>
         }

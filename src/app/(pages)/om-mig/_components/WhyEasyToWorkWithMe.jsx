@@ -25,7 +25,7 @@ export default function WhyEasyToWorkWithMe() {
             href="/kontakt"
             className="btn-primary"
           >
-            Book gratis samtale
+            Få et gratis tilbud
           </Link>
         </FadeUp>
       </div>

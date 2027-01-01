@@ -3,6 +3,7 @@ import dynamic from "next/dynamic";
 import HomeHero from "./components/home/HomeHero";
 import ScrollStatement from "./components/home/ScrollStatement";
 import AboutBlock from "./components/home/AboutBlock";
+import HomeQuote from "./components/home/HomeQuote";
 import QuickLeadForm from "./components/ui/QuickLeadForm";
 import ScrollProgress from "./components/ui/ScrollProgress";
 import AiFocus from "./components/home/AiFocus";
@@ -123,12 +124,13 @@ export default function Home() {
       <ScrollProgress />
 
       <HomeHero />
+      <HomeQuote />
+      <HomeCases />
       <ScrollStatement />
       <BuildStory />
       <TilbydeSection />
       <AiFocus />
       <GuaranteesBlock />
-      <HomeCases />
       <AboutBlock />
 
       {/* Lokalt webbureau – indhold til søgninger som "webbureau Horsens" */}

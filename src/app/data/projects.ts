@@ -64,19 +64,19 @@ export const projects: Project[] = [
   {
     id: 1,
     slug: "pizzaria",
-    title: "Pizzaria website",
+    title: "Pizzeria website",
     subtitle: "Fra afhængighed af Wolt til egne kunder",
     heroImage: Pizzle,
     gallery: [Pizzle, Pizzle, Pizzle, Pizzle],
     tags: ["Website design", "Development"],
-    client: "Pizzaria",
+    client: "Pizzeria",
     location: "Horsens, Danmark",
     services: ["Website design", "Web udvikling", "Lokal SEO"],
     technologies: ["Next.js", "Tailwind CSS", "TypeScript"],
     overview:
       "En travl pizzaforretning i Horsens tjente færre penge, jo mere de solgte. Wolt og JustEat tog op mod 30% i gebyr af hver eneste bestilling, og uden en ordentlig hjemmeside havde forretningen intet alternativ at sende kunderne hen til. Løsningen var klar: byg en hjemmeside, kunderne rent faktisk vil bestille direkte fra.",
     overviewExtra:
-      "Vi byggede en hurtig, mobiloptimeret bestillingsside med minimal friktion – ingen unødvendige klik, ingen forvirring, bare mad bestilt på under et minut. Siden er samtidig skarpt optimeret til lokale søgninger som 'Pizza Horsens', så nye kunder finder frem uden at skulle igennem en app med gebyr på toppen.",
+      "Jeg byggede en hurtig, mobiloptimeret bestillingsside med minimal friktion – ingen unødvendige klik, ingen forvirring, bare mad bestilt på under et minut. Siden er samtidig skarpt optimeret til lokale søgninger som 'Pizza Horsens', så nye kunder finder frem uden at skulle igennem en app med gebyr på toppen.",
     designDescription:
       "Sultne øjne scroller hurtigt, så designet er bygget til at fange dem med det samme: lækre produktbilleder, tydelige priser og en bestillingsknap, der aldrig er langt væk. Hvert element er placeret for at fjerne tvivl og få flere til at gennemføre en bestilling i stedet for at forlade siden.",
     developmentDescription:
@@ -98,7 +98,7 @@ export const projects: Project[] = [
     overview:
       "Lønbæks Køreskole i Vejle konkurrerer ikke på at være billigst – de konkurrerer på at gøre eleverne til rigtig gode og sikre bilister. Det budskab er svært at sælge, når hjemmesiden ligner alle andre køreskolers, og folk sammenligner udelukkende på pris.",
     overviewExtra:
-      "Vi byggede en hjemmeside, der fortæller historien om, hvorfor grundig undervisning betaler sig i det lange løb – med en tydelig vej fra 'jeg overvejer at tage kørekort' til 'jeg har booket min første køretime'. Lokal SEO sikrer, at kommende elever i Vejle finder skolen, når de søger efter en køreskole.",
+      "Jeg byggede en hjemmeside, der fortæller historien om, hvorfor grundig undervisning betaler sig i det lange løb – med en tydelig vej fra 'jeg overvejer at tage kørekort' til 'jeg har booket min første køretime'. Lokal SEO sikrer, at kommende elever i Vejle finder skolen, når de søger efter en køreskole.",
     designDescription:
       "Et trygt og imødekommende design, der signalerer erfaring og faglighed frem for rabatter. Holdstart, priser og kontaktinfo er placeret, hvor en nervøs førstegangselev leder efter dem.",
     developmentDescription:
@@ -141,7 +141,7 @@ export const projects: Project[] = [
     overview:
       "Fitnessmarkedet er stopfyldt af aktører, der alle lover det samme. WorkOut havde et solidt træningsprodukt, men en hjemmeside, der ikke gav besøgende nogen god grund til at vælge netop dem frem for de næste tre faner i browseren.",
     overviewExtra:
-      "Vi byggede en side, der ikke bare fortæller om produktet, men aktivt sælger det: tydelige medlemsfordele, sociale beviser og en salgsfunnel, der guider den besøgende hele vejen til køb. SEO-arbejdet sikrer samtidig, at siden dukker op, når folk rent faktisk leder efter et online træningsprogram.",
+      "Jeg byggede en side, der ikke bare fortæller om produktet, men aktivt sælger det: tydelige medlemsfordele, sociale beviser og en salgsfunnel, der guider den besøgende hele vejen til køb. SEO-arbejdet sikrer samtidig, at siden dukker op, når folk rent faktisk leder efter et online træningsprogram.",
     designDescription:
       "Energisk, motiverende og skarpt kontrastfyldt – designet skal give lyst til at komme i gang, ikke bare informere. Hver sektion flytter den besøgende ét skridt tættere på et køb.",
     developmentDescription:

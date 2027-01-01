@@ -13,7 +13,7 @@ const defaultFacts = [
 export default function FormToLead({
   // eslint-disable-next-line no-unused-vars
   eyebrow = "Kom i gang",
-  titleLine = "Klar til en side, der ser proffesional ud?",
+  titleLine = "Klar til en side, der ser professionel ud?",
   description = "Har du allerede en hjemmeside, der trænger til et løft, eller starter du helt forfra? Skriv det i formularen - jeg svarer inden for 24 timer.",
   facts = defaultFacts,
   defaultPakke = "",
