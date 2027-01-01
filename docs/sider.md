@@ -72,6 +72,7 @@ Links til skjulte sider fjernes automatisk fra menu, footer og indhold (teksten 
 | Sådan bliver du nævnt af ChatGPT og Google AI | `/blog/saadan-bliver-du-nevnt-af-chatgpt-og-google-ai` |
 | Webstrategi | `/blog/webstrategi` |
 | Bæredygtigt webdesign | `/blog/baeredygtigt-webdesign` |
+| Sikkerhed på din hjemmeside | `/blog/hjemmeside-sikkerhed-for-smaa-virksomheder` |
 
 Sæson: jul, nytår og 2027 (tilføjet 27. november 2026, data i `data/content/articlesSeason.js`, ingen kronebeløb i teksterne):
 

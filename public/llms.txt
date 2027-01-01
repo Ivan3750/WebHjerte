@@ -68,6 +68,7 @@
 - [Webbureau Vejle](https://www.webhjerte.dk/webbureau-vejle): Hjemmesider til virksomheder i Vejle og trekantsområdet: fast pris fra 2.500 kr, første design på 48 timer og direkte kontakt med udvikleren.
 
 ## Guides
+- [Sikkerhed på din hjemmeside: 10 ting, en lille virksomhed skal have styr på](https://www.webhjerte.dk/blog/hjemmeside-sikkerhed-for-smaa-virksomheder): Sådan sikrer en lille virksomhed sin hjemmeside mod hacking: opdateringer, adgangskoder, totrinsgodkendelse, backup, e-mail og hvad du gør, hvis det går galt.
 - [Er din hjemmeside klar til jul? 12 ting at tjekke i december](https://www.webhjerte.dk/blog/hjemmeside-klar-til-jul-tjekliste): Tjekliste til din hjemmeside før julen: åbningstider, kontaktformular, betaling, levering, Google-profil og hastighed. 12 ting, du kan nå på en aften.
 - [Gavekort, juletilbud og sidste bestilling: sådan sælger du mere i december](https://www.webhjerte.dk/blog/gavekort-juletilbud-lokal-virksomhed): Sådan bruger en lokal virksomhed sin hjemmeside til julesalg: gavekort, juletilbud, sidste bestilling og en forside, der konverterer. Praktiske eksempler.
 - [Åbningstider i julen: sådan opdaterer du Google, hjemmesiden og Facebook](https://www.webhjerte.dk/blog/aabningstider-i-julen-google-hjemmeside-facebook): Sådan opdaterer du julens åbningstider ét sted ad gangen: Google Virksomhedsprofil, hjemmesiden og Facebook. Undgå forkerte tider og tabte kunder.

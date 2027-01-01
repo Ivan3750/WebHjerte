@@ -18,6 +18,7 @@ import {
 
 // Hver guide har sin egen illustration, så oversigten ikke er en væg af tekst.
 const BY_SLUG = [
+  ["sikkerhed", () => <VisualUptime />],
   ["klar-til-jul", () => <VisualUptime />],
   ["gavekort-juletilbud", () => <VisualFlow />],
   ["aabningstider-i-julen", () => <VisualClock />],
