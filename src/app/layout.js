@@ -5,6 +5,7 @@ import Footer from "./components/Footer";
 import Script from "next/script";
 import OwnerModeBadge from "./components/ui/OwnerModeBadge";
 import StickyContactButton from "./components/ui/StickyContactButton";
+import HideOnAdmin from "./components/ui/HideOnAdmin";
 import LeadSourceCapture from "./components/ui/LeadSourceCapture";
 import { trustpilot } from "./data/trustpilot";
 
@@ -27,7 +28,7 @@ const CONSENT_LOADER = `(function(){
   window.dataLayer = window.dataLayer || [];
   window.gtag = function(){ window.dataLayer.push(arguments); };
   gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
-  if (window.__WH_OWNER) return;
+  if (window.__WH_OWNER || location.pathname.indexOf('/admin') === 0) return;
   var loaded = false;
   function add(src, attrs) {
     var s = document.createElement('script');
@@ -210,10 +211,16 @@ export default function RootLayout({ children }) {
         </a>
         <OwnerModeBadge />
         <LeadSourceCapture />
-        <Header />
+        <HideOnAdmin>
+          <Header />
+        </HideOnAdmin>
         <main id="main-content">{children}</main>
-        <Footer />
-        <StickyContactButton />
+        <HideOnAdmin>
+          <Footer />
+        </HideOnAdmin>
+        <HideOnAdmin>
+          <StickyContactButton />
+        </HideOnAdmin>
       </body>
     </html>
   );

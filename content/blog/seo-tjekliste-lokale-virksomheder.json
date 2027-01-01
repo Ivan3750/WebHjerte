@@ -1,0 +1,60 @@
+{
+  "slug": "seo-tjekliste-lokale-virksomheder",
+  "title": "SEO-tjekliste for lokale virksomheder: 25 punkter | WebHjerte",
+  "h1": "SEO-tjekliste for lokale virksomheder: 25 punkter, du kan tjekke i dag",
+  "name": "SEO-tjekliste for lokale virksomheder",
+  "description": "SEO-tjekliste til lokale virksomheder: teknik, indhold, Google Virksomhedsprofil og lokale signaler. Lav dit eget webtjek på en time.",
+  "keywords": [
+    "seo tjekliste",
+    "lokal seo",
+    "seo tjek af hjemmeside",
+    "seo horsens",
+    "webtjek",
+    "gratis seo tjek"
+  ],
+  "category": "SEO",
+  "intro": "Det samme webtjek, jeg selv laver, når en ny kunde spørger, hvorfor de ikke kan findes på Google. Du skal bare bruge en mobil, en kop kaffe og en time.",
+  "summary": "Lokal SEO er mindre mystisk, end det lyder. Google vil vise den virksomhed, der tydeligst svarer på kundens søgning, ligger tæt på og ser troværdig ud. I praksis betyder det: en hurtig, mobilvenlig hjemmeside, én side pr. ydelse, en opdateret Google Virksomhedsprofil, ens kontaktoplysninger overalt og anmeldelser. Her er de 25 punkter, jeg går igennem.",
+  "cover": "",
+  "draft": false,
+  "published": "2026-11-06",
+  "updated": "2026-11-16",
+  "readMinutes": 9,
+  "body": "## Før du starter: søg på dig selv\n\nTag din mobil, åbn et privat vindue og søg på det, dine kunder ville søge på. Ikke dit firmanavn – det finder du altid. Søg på “tømrer Horsens”, “frisør Hedensted” eller “VVS Brædstrup”. Hvor ligger du? Ligger du i kortet? Hvad står der under dit navn?\n\nSkriv resultatet ned. Det er dit udgangspunkt, og det gør det meget nemmere at se, om dine ændringer virker om to måneder.\n\n## 1. Teknik – fundamentet\n\nTeknikken er ikke det sjoveste, men hvis den ikke er i orden, hjælper resten ikke. Det gode er, at det meste kun skal ordnes én gang.\n\n- Siden bruger https og har et gyldigt SSL-certifikat (hængelåsen i browseren).\n- Den indlæses på under 2–3 sekunder på mobil. Test den gratis på PageSpeed Insights.\n- Der findes kun én version af siden – www eller uden www – og den anden omdirigerer.\n- Der er et sitemap, og det er indsendt i Google Search Console.\n- robots.txt blokerer ikke vigtige sider, CSS eller scripts.\n- Hver side har en canonical-tag, så Google ved, hvilken adresse der er den rigtige.\n- Der er ingen døde links eller sider, der viser fejl 404.\n- Siden virker på både iPhone og Android og i Safari og Chrome.\n\n## 2. Indhold – det, Google faktisk læser\n\nDen mest almindelige fejl, jeg ser, er én side, der hedder “Ydelser”, med ti ydelser i en liste. Google kan ikke se, at du laver tagrenovering i Horsens, hvis det kun står som ét ord i en punktopstilling. Hver vigtig ydelse fortjener sin egen side.\n\n- Hver ydelse har sin egen side med en tydelig overskrift (H1), fx “Tagrenovering i Horsens”.\n- Sidens titel er ca. 50–60 tegn og indeholder ydelse + by.\n- Meta-beskrivelsen er ca. 140–160 tegn og giver en grund til at klikke (pris, garanti, hurtig levering).\n- Overskrifterne følger en logisk rækkefølge: H1 → H2 → H3.\n- Teksten svarer på de spørgsmål, kunderne stiller dig i telefonen.\n- Der er en FAQ med 5–10 rigtige spørgsmål.\n- Billeder har beskrivende filnavne og alt-tekst – ikke “IMG_4021.jpg”.\n- Siderne linker til hinanden, hvor det giver mening.\n- Priser eller prisintervaller står tydeligt. Det giver flere klik og bedre henvendelser.\n\n## 3. Lokale signaler – det, der får dig i kortet\n\nKortet øverst i Google (“local pack”) er der, hvor de fleste lokale kunder klikker. Her betyder din Google Virksomhedsprofil mere end selve hjemmesiden.\n\n> Ti ærlige anmeldelser fra lokale kunder slår næsten altid et dyrt SEO-abonnement.\n\n- Din Google Virksomhedsprofil er oprettet, verificeret og udfyldt 100 %.\n- Den rigtige hovedkategori er valgt – og relevante underkategorier.\n- Navn, adresse og telefon (NAP) er skrevet præcis ens på hjemmesiden, i Google, på Facebook og i kataloger.\n- Du beder aktivt om anmeldelser – og svarer på dem alle, også de dårlige.\n- Hjemmesiden nævner naturligt de byer og områder, du arbejder i.\n- Der er struktureret data (LocalBusiness) med adresse, telefon og åbningstider.\n- Du er nævnt i relevante lokale kataloger og brancheforeninger.\n\n## 4. Måling og AI-synlighed\n\n- Google Search Console er sat op, og du kigger på søgninger og klik en gang om måneden.\n- Du måler henvendelser (opkald, formularer) – ikke kun besøg.\n- robots.txt tillader AI-crawlere, hvis du vil kunne nævnes i ChatGPT og Google AI.\n- Dine vigtigste sider har et kort, klart svar øverst og en FAQ.\n\n## Sådan prioriterer du\n\nDu behøver ikke gøre det hele på én gang. Hvis jeg skulle vælge rækkefølgen for en lille virksomhed, ville det være sådan her:\n\n- **Google Virksomhedsprofil:** Udfyld den helt, tilføj billeder og bed dine fem seneste kunder om en anmeldelse. Det er gratis og giver ofte den hurtigste effekt.\n- **Teknikken:** Https, hastighed og mobil. Kan du ikke selv rette det, er det her, en udvikler er pengene værd.\n- **Dine tre vigtigste ydelser:** Giv dem hver sin side med by i titlen og svar på kundernes spørgsmål.\n- **Mål og justér:** Efter 6–8 uger: kig i Search Console og se, hvilke søgninger der begynder at komme.\n\n## Søgeordsanalyse på 30 minutter\n\nDu behøver ikke dyre værktøjer for at finde de vigtigste søgninger. Kunderne søger næsten altid efter en ydelse kombineret med et sted, og det kan du finde ud af på en halv time.\n\n- **Lav en liste:** Skriv dine ydelser i én kolonne og de byer, du arbejder i, i en anden. Kombinationerne er dine første søgeord.\n- **Spørg Google:** Skriv begyndelsen af en søgning og se forslagene. Kig også på “Andre søger også efter” nederst i resultaterne.\n- **Brug dine egne data:** Har du Google Search Console, så se under “Effektivitet”, hvilke søgninger du allerede vises på.\n- **Vælg én pr. side:** Giv hver side ét hovedsøgeord. To sider, der kæmper om samme søgning, svækker hinanden.\n\n## Sådan skriver du en ydelsesside, der rangerer\n\nEn god ydelsesside besvarer kundens spørgsmål i den rækkefølge, de opstår: Hvad er det? Gør I det her? Hvad koster det? Hvordan kommer jeg videre? Det er samtidig den rækkefølge, Google belønner.\n\n- Titel: ydelse + by + en konkret fordel, fx “Nyt badeværelse i Horsens – fast pris efter besigtigelse”\n- Én overskrift (H1), der siger det samme med andre ord\n- Første afsnit: hvad du laver, for hvem og hvor\n- Pris eller prisniveau – også selvom det er “fra”\n- Billeder af rigtigt udført arbejde\n- Svar på de 3–5 spørgsmål, kunderne oftest stiller\n- Én tydelig handling: ring, skriv eller book\n\n## Google Virksomhedsprofil: felterne, folk springer over\n\nDe fleste har udfyldt navn og adresse. Færre har brugt tid på resten – og det er dér, du kan komme foran.\n\n### Primær kategori\n\nDen vigtigste enkeltindstilling. Vælg den, der præcist beskriver din hovedydelse, og tilføj sekundære kategorier.\n\n### Ydelser med beskrivelse\n\nSkriv hver ydelse ind med et par sætninger. Det hjælper Google med at matche dig med konkrete søgninger.\n\n### Særlige åbningstider\n\nHelligdage og ferier. Forkerte åbningstider giver dårlige anmeldelser.\n\n### Billeder\n\nRigtige billeder af jer, bilerne, butikken og arbejdet. Tilføj nye løbende.\n\n## Anmeldelser – sådan får du flere\n\nAnmeldelser er både et signal til Google og den første ting, en ny kunde læser. Den bedste metode er kedelig, men den virker: spørg hver gang, på det rigtige tidspunkt, og gør det let.\n\nDet rigtige tidspunkt er, når kunden er tilfreds – lige efter opgaven er færdig. Send en kort besked med et direkte link til din profil. Giv aldrig rabat eller gaver for en anmeldelse; det er imod Googles regler.\n\n> **Svar på alle anmeldelser:** Tak for de gode, og svar sagligt på de dårlige. Kommende kunder læser dine svar lige så nøje som anmeldelserne.\n\n## Lokale links og omtale\n\nLinks fra andre hjemmesider fortæller Google, at du er en rigtig og kendt virksomhed. For en lokal virksomhed er de bedste links lokale: sportsklubben, du sponsorerer, leverandøren, der nævner dig som samarbejdspartner, eller lokalavisen, der skrev om dit nye værksted.\n\n- Sponsorater i lokale foreninger med link til din side\n- Leverandører og samarbejdspartnere, der viser deres forhandlere\n- Brancheforeninger og autorisationsregistre\n- Lokale kataloger som Krak og De Gule Sider\n- Lokale medier, når du har en historie at fortælle\n\n## Det kan du roligt ignorere\n\nDer findes mange gamle SEO-råd, som enten ikke virker længere eller kan skade dig.\n\n- At gentage søgeordet et bestemt antal gange\n- Meta-keywords – Google bruger dem ikke\n- Købte links og linkpakker\n- Hundredvis af næsten ens sider, hvor kun bynavnet skifter\n- At ændre titlerne hver uge for at “teste”\n\n## Et gennemgået eksempel: en tømrer i Horsens\n\nEn tømrer med én side, der hedder “Forside”, og en liste over alle ydelser i ét afsnit. I Google Search Console kan man se, at siden vises på “tømrer horsens” på side tre – men på intet andet.\n\nFørste måned: titlen ændres til “Tømrer i Horsens – terrasser, tagvinduer og tilbygninger”, Google-profilen udfyldes helt, og der bedes om anmeldelser fra de seneste ti kunder. Anden måned: tre ydelsessider for terrasser, tagvinduer og tilbygninger med billeder, prisniveau og svar på spørgsmål. Tredje måned: links fra den lokale fodboldklub og trælasten, der viser deres håndværkere.\n\nResultatet kan ikke garanteres, men mønstret er typisk: siden begynder at blive vist på flere og mere præcise søgninger, før den stiger på de store. Det er dem, der giver de bedste henvendelser.\n\n> **Eksempel:** Tømreren er opdigtet. Rækkefølgen – titler og profil først, ydelsessider derefter, omtale til sidst – er den, jeg anbefaler de fleste.\n\n## Din månedlige SEO-rutine på 30 minutter\n\n- **Search Console:** Se, hvilke søgninger der er kommet til, og hvilke sider der er faldet. Notér tre ting.\n- **Google-profil:** Svar på nye anmeldelser og spørgsmål, og tilføj et par nye billeder.\n- **Én forbedring:** Vælg én side, der næsten er på første side, og gør den bedre: mere konkret tekst, et billede, et svar på et spørgsmål.\n- **Bed om anmeldelser:** Send beskeden til de kunder, du har afsluttet opgaver for i måneden.\n\n## Vil du hellere have, at jeg gør det?\n\nHar du ikke tid, gennemgår jeg gerne listen for dig. Du får et gratis SEO-tjek af din hjemmeside med de tre ting, der vil gøre størst forskel – skrevet på almindeligt dansk, ikke en 40-siders rapport.\n\n[Få et gratis SEO-tjek](/gratis-seo-tjek-horsens)",
+  "faqs": [
+    {
+      "q": "Hvor lang tid tager det at se effekt af SEO?",
+      "a": "Tekniske rettelser og en opdateret Google-profil kan give effekt på få uger. Gode placeringer på konkurrenceprægede søgninger tager typisk 2–6 måneder."
+    },
+    {
+      "q": "Hvad er det vigtigste i lokal SEO?",
+      "a": "En udfyldt Google Virksomhedsprofil, anmeldelser, ens kontaktoplysninger overalt og en hurtig hjemmeside med én side pr. ydelse."
+    },
+    {
+      "q": "Kan jeg lave SEO selv?",
+      "a": "Ja. De fleste punkter på listen kræver ingen teknisk viden. Teknikken og hastigheden er dér, hvor mange har brug for hjælp."
+    },
+    {
+      "q": "Hvad koster SEO hos WebHjerte?",
+      "a": "SEO-grundlaget er bygget ind i alle nye hjemmesider fra 2.500 kr. Et SEO-tjek af din nuværende side er gratis."
+    },
+    {
+      "q": "Skal jeg lave en side for hver by?",
+      "a": "Kun for de byer, hvor du reelt arbejder og kan skrive noget unikt – fx om opgaver, du har lavet dér, eller særlige forhold. Mange næsten ens sider med skiftende bynavne kan gøre mere skade end gavn."
+    },
+    {
+      "q": "Hvor ofte skal jeg opdatere min hjemmeside for SEO?",
+      "a": "Der er ingen fast regel. Opdatér, når noget ændrer sig – priser, ydelser, nye cases – og gennemgå de vigtigste sider et par gange om året. Rigtige ændringer betyder mere end hyppige."
+    }
+  ],
+  "related": [
+    {
+      "href": "/seo-horsens",
+      "title": "SEO Horsens"
+    },
+    {
+      "href": "/gratis-seo-tjek-horsens",
+      "title": "Gratis SEO-tjek"
+    }
+  ]
+}

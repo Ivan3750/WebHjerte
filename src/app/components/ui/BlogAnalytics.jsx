@@ -12,7 +12,7 @@ const placeOf = (el) => {
   if (el.closest("header")) return "menu";
   if (el.closest("footer")) return "footer";
   if (el.closest('aside[aria-label="Rabat på ny hjemmeside"]')) return "rabatbanner";
-  if (el.closest("[data-blog-toc]")) return "sidekolonne";
+  if (el.closest("[data-blog-toc]")) return "indholdsfortegnelse";
   if (el.closest("[data-blog-content]")) return "artikeltekst";
   if (el.closest("main")) return "side"; // top, FAQ og "Flere guides"
   return "andet";

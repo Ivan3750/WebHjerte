@@ -1,10 +1,12 @@
 // Genererer public/llms.txt og public/llms-full.txt ud fra sidernes datafiler,
 // så AI-assistenter altid får et opdateret og komplet overblik over sitet.
 import { writeFileSync } from "node:fs";
-import { contentPages, articles } from "../src/app/data/content/index.js";
+import { contentPages } from "../src/app/data/content/index.js";
+import { getPosts } from "../src/app/lib/posts.js";
 import { isHiddenHref } from "../src/app/data/hidden.js";
 
 const SITE = "https://www.webhjerte.dk";
+const articles = getPosts();
 const section = (s) => {
   const out = [];
   if (s.h2) out.push(`## ${s.h2}`);
@@ -124,7 +126,7 @@ for (const p of contentPages) {
 for (const a of articles) {
   full.push(`\n---\n\n# ${a.h1}\nURL: ${SITE}/blog/${a.slug}\nForfatter: Ivan Kohan. Opdateret: ${a.updated}\n\n${a.intro}\n`);
   if (a.summary) full.push(`Kort svar: ${a.summary}\n`);
-  a.sections.forEach((s) => full.push(section(s) + "\n"));
+  full.push(a.body + "\n");
   if (a.faqs?.length) full.push("## Ofte stillede spørgsmål\n" + a.faqs.map((f) => `Q: ${f.q}\nA: ${f.a}`).join("\n\n") + "\n");
 }
 writeFileSync(new URL("../public/llms-full.txt", import.meta.url), full.join("\n"));

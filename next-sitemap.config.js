@@ -43,6 +43,7 @@ export default {
     '/ny-professionel-hjemmeside',
     '/gratis-analyse',
     '/anmeld',
+    '/admin',
     '/privacy',
     '/terms',
     // Kunde-cases: holdes ude af Google, så kundernes brandnavne ikke giver WebHjerte-hits
@@ -59,7 +60,7 @@ export default {
         userAgent: '*',
         allow: '/',
         // /_next/ må IKKE blokeres: Google skal kunne hente CSS/JS for at rendere siden
-        disallow: ['/api/'],
+        disallow: ['/api/', '/admin'],
       },
       // AI-assistenter og AI-søgning er velkomne: indholdet er skrevet til at blive citeret
       ...AI_CRAWLERS.map((userAgent) => ({ userAgent, allow: '/', disallow: ['/api/'] })),
