@@ -5,6 +5,7 @@ import { FadeUp, RevealLines } from "../home/fx/Reveal";
 import SectionBody, { slugify, autoVisual } from "./ContentBlocks";
 import BlogCover from "./BlogCover";
 import TocNav from "./TocNav";
+import QuickAnswer from "./QuickAnswer";
 import { ReadMore } from "./RelatedCards";
 import { SITE_URL, breadcrumbLd } from "../../lib/seo";
 import SectionHead from "../ui/SectionHead";
@@ -250,33 +251,17 @@ export default function ContentPage({
 
       {isArticle ? (
         <section className="scene bg-[#f7f6f6]">
-          <div className="max-w-6xl mx-auto px-5 sm:px-10 lg:px-16 pt-14 sm:pt-20 pb-20 sm:pb-28 lg:grid lg:grid-cols-[230px_minmax(0,1fr)] lg:gap-16">
-            <aside className="hidden lg:block">
-              <div data-blog-toc className="sticky top-28 flex flex-col gap-8">
-                {toc.length > 1 && <TocNav items={toc} title={isArticle ? "I denne guide" : "På denne side"} />}
-                <div className="relative overflow-hidden rounded-3xl bg-[#1c1e1e] p-5">
-                  <div aria-hidden className="pointer-events-none absolute -top-12 -right-12 w-32 h-32 rounded-full bg-[#00a8e8]/15 blur-2xl" />
-                  <div className="relative">
-                    <p className="text-[13px] font-semibold text-white leading-snug mb-2">Vil du have hjælp til din hjemmeside?</p>
-                    <p className="text-[12px] text-[#8a9696] leading-[1.7] mb-4">Fast pris og svar inden for 24 timer.</p>
-                    <PrimaryLink href="/kontakt" className="!text-[12px]">
-                      Få et tilbud
-                    </PrimaryLink>
+          <div className="max-w-[920px] mx-auto px-5 sm:px-10 pt-10 sm:pt-16 pb-20 sm:pb-28">
+            <div data-blog-content data-read-minutes={readMinutes} className="readable min-w-0">
+              {/* Kort svar øverst – så man får pointen uden at læse hele guiden */}
+              <FadeUp className="mb-14 flex flex-col gap-4">
+                {summary && <QuickAnswer question={h1} summary={summary} label={summaryLabel} />}
+                {toc.length > 1 && (
+                  <div data-blog-toc>
+                    <TocNav items={toc} />
                   </div>
-                </div>
-              </div>
-            </aside>
-
-            <div data-blog-content data-read-minutes={readMinutes} className="readable max-w-[740px] min-w-0">
-              {/* Illustration og et kort svar øverst – så man får pointen uden at læse hele guiden */}
-              <FadeUp className="mb-14">
-                <BlogCover href={path} dark h="h-[220px] sm:h-[320px]" />
-                {summary && (
-                  <aside className="mt-5 rounded-3xl bg-white border border-[#e8e6e6] p-6 sm:p-8">
-                    <p className="text-[11px] uppercase tracking-[0.16em] text-[#00a8e8] font-semibold mb-3">{summaryLabel}</p>
-                    <p data-speakable className="text-[16.5px] leading-[1.75] text-[#2a2f30]">{summary}</p>
-                  </aside>
                 )}
+                <BlogCover href={path} dark h="h-[200px] sm:h-[300px]" />
               </FadeUp>
               {afterSummary && <div className="mb-16">{afterSummary}</div>}
 
@@ -287,13 +272,9 @@ export default function ContentPage({
                     <article id={section.id || (section.h2 ? slugify(section.h2) : undefined)} className="scroll-mt-28">
                       {section.h2 && (
                         <div className="mb-6">
-                          <p className="text-[12px] tabular-nums text-[#00a8e8] mb-3 flex items-center gap-3">
-                            {String(idx + 1).padStart(2, "0")}
-                            <span className="w-10 h-px bg-[#00a8e8]/40" />
-                          </p>
                           <RevealLines
                             lines={[section.h2]}
-                            className="text-[#1c1e1e] font-semibold tracking-tight leading-[1.2] text-[clamp(24px,2.6vw,34px)] max-w-[26ch] [overflow-wrap:break-word]"
+                            className="text-[#1c1e1e] font-semibold tracking-tight leading-[1.2] text-[clamp(24px,2.6vw,34px)] max-w-[30ch] [overflow-wrap:break-word]"
                           />
                         </div>
                       )}
