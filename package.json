@@ -12,18 +12,13 @@
     "prebuild": "node scripts/generate-llms.mjs"
   },
   "dependencies": {
-    "@fortawesome/fontawesome-free": "^6.7.2",
-    "@supabase/supabase-js": "^2.50.0",
-    "axios": "^1.7.9",
     "framer-motion": "^12.9.4",
     "lucide-react": "^0.483.0",
-    "mysql2": "^3.14.1",
-    "next": "15.1.11",
+    "next": "~15.5.31",
     "next-sitemap": "^4.2.3",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "react-icons": "^5.5.0",
-    "uuid": "^11.1.0"
+    "react-icons": "^5.5.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
@@ -31,11 +26,16 @@
     "@types/react": "19.1.0",
     "autoprefixer": "^10.4.21",
     "eslint": "^9",
-    "eslint-config-next": "15.1.6",
-    "postcss": "^8.5.3",
+    "eslint-config-next": "~15.5.31",
+    "postcss": "^8.5.23",
     "tailwindcss": "^3.4.17"
   },
   "author": "Ivan Kohan",
   "license": "ISC",
-  "description": "WebHjerte - Hjemmesider til små virksomheder i Horsens og Midtjylland"
+  "description": "WebHjerte - Hjemmesider til små virksomheder i Horsens og Midtjylland",
+  "overrides": {
+    "next": {
+      "postcss": "$postcss"
+    }
+  }
 }

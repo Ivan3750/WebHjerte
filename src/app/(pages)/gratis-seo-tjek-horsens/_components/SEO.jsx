@@ -1,10 +1,8 @@
 "use client";
 
 import { useState, useCallback, useMemo } from "react";
-import axios from "axios";
 import Link from "next/link";
 
-const API_KEY = "AIzaSyC5P33iO7gB-4Dt5eKfUsOSxG1j8k6hCZE";
 
 const scoreColor = (score) => {
   if (score >= 90) return { ring: "#22c55e", text: "#22c55e", bg: "#0d2010" };
@@ -80,13 +78,12 @@ export default function SEO() {
     setMetrics(null);
 
     try {
-      const res = await axios.get(
-        `https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=${encodeURIComponent(
-          formattedUrl
-        )}&key=${API_KEY}&category=PERFORMANCE&category=ACCESSIBILITY&category=BEST_PRACTICES&category=SEO`
-      );
+      const res = await fetch(`/api/pagespeed?url=${encodeURIComponent(formattedUrl)}`);
+      const data = await res.json().catch(() => null);
+      if (res.status === 429) throw new Error("rate_limit");
+      if (!res.ok || !data?.lighthouseResult) throw new Error("failed");
 
-      const lh = res.data.lighthouseResult;
+      const lh = data.lighthouseResult;
       const score = (key) => Math.round((lh.categories[key]?.score ?? 0) * 100);
 
       setMetrics({
@@ -99,8 +96,12 @@ export default function SEO() {
         fcp: lh.audits["first-contentful-paint"]?.displayValue ?? null,
         tbt: lh.audits["total-blocking-time"]?.displayValue ?? null,
       });
-    } catch {
-      setError("Noget gik galt - kontroller URL'en og prøv igen");
+    } catch (err) {
+      setError(
+        err.message === "rate_limit"
+          ? "For mange forespørgsler. Prøv igen om lidt."
+          : "Noget gik galt - kontroller URL'en og prøv igen",
+      );
     } finally {
       setLoading(false);
     }

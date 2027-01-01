@@ -23,6 +23,44 @@ const inter = Inter({
 
 const SITE_URL = "https://www.webhjerte.dk";
 
+const CONSENT_LOADER = `(function(){
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function(){ window.dataLayer.push(arguments); };
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+  if (window.__WH_OWNER) return;
+  var loaded = false;
+  function add(src, attrs) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = src;
+    for (var k in attrs || {}) s.setAttribute(k, attrs[k]);
+    document.head.appendChild(s);
+  }
+  function sync() {
+    var c = window.Cookiebot && window.Cookiebot.consent;
+    if (!c) return;
+    var ads = c.marketing ? 'granted' : 'denied';
+    gtag('consent', 'update', { analytics_storage: c.statistics ? 'granted' : 'denied', ad_storage: ads, ad_user_data: ads, ad_personalization: ads });
+    window['ga-disable-G-QFGJWT1F24'] = !c.statistics;
+    if (!c.statistics) {
+      if (loaded) location.reload(); // samtykket er trukket tilbage: stop de scripts, der allerede kører
+      return;
+    }
+    if (loaded) return;
+    loaded = true;
+    add('https://analytics.ahrefs.com/analytics.js', { 'data-key': 'dQ/aslmLQa//XoyDENgNAQ' });
+    window._site_hash_code = 'e54642b7017f6579741beb660c932b9d';
+    window._suid = 72309;
+    add('https://a.plerdy.com/public/js/click/main.js?v=' + Math.random(), { 'data-plerdymainscript': 'plerdymainscript' });
+    window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+    add('https://www.googletagmanager.com/gtm.js?id=GTM-TJH4S29Q');
+    add('https://www.googletagmanager.com/gtag/js?id=G-QFGJWT1F24');
+    gtag('js', new Date());
+    gtag('config', 'G-QFGJWT1F24');
+  }
+  window.addEventListener('CookiebotOnConsentReady', sync);
+})();`;
+
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   alternates: { canonical: "./", types: { "text/plain": "/llms.txt" } },
@@ -148,60 +186,10 @@ export default function RootLayout({ children }) {
             __html: `(function(){try{var k="wh_owner",p=new URLSearchParams(location.search).get("owner");if(p==="on")localStorage.setItem(k,"1");else if(p==="off")localStorage.removeItem(k);if(localStorage.getItem(k)==="1"){window.__WH_OWNER=true;window["ga-disable-G-QFGJWT1F24"]=true;}}catch(e){}})();`,
           }}
         />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `if(!window.__WH_OWNER){var ah=document.createElement("script");ah.src="https://analytics.ahrefs.com/analytics.js";ah.async=true;ah.setAttribute("data-key","dQ/aslmLQa//XoyDENgNAQ");document.head.appendChild(ah);}`,
-          }}
-        />
-        <Script
-          id="plerdy-script"
-          strategy="lazyOnload"
-          dangerouslySetInnerHTML={{
-            __html: `
-          if(!window.__WH_OWNER){
-          var _protocol="https:"==location.protocol?"https://":"http://";
-          _site_hash_code="e54642b7017f6579741beb660c932b9d";
-          _suid=72309;
-          var plerdyScript=document.createElement("script");
-          plerdyScript.defer=true;
-          plerdyScript.dataset.plerdymainscript="plerdymainscript";
-          plerdyScript.src="https://a.plerdy.com/public/js/click/main.js?v="+Math.random();
-          document.head.appendChild(plerdyScript);
-          }
-        `,
-          }}
-        />
-        <Script
-          id="gtm-script"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              if(!window.__WH_OWNER){
-              (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-              new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-              j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-              'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-              })(window,document,'script','dataLayer','GTM-TJH4S29Q');
-              }
-            `,
-          }}
-        />
+        {/* Statistik (Ahrefs, Plerdy, GTM, GA4) indlæses først, når besøgende har givet samtykke i Cookiebot */}
+        <script dangerouslySetInnerHTML={{ __html: CONSENT_LOADER }} />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://analytics.ahrefs.com" />
-        <Script id="gtag-init" strategy="afterInteractive">
-          {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          if(!window.__WH_OWNER){
-            var gs=document.createElement('script');
-            gs.async=true;
-            gs.src='https://www.googletagmanager.com/gtag/js?id=G-QFGJWT1F24';
-            document.head.appendChild(gs);
-            gtag('js', new Date());
-            gtag('config', 'G-QFGJWT1F24');
-          }
-        `}
-        </Script>
         <Script
           id="Cookiebot"
           src="https://consent.cookiebot.com/uc.js"
@@ -214,14 +202,6 @@ export default function RootLayout({ children }) {
         className={`${unbounded.variable} ${inter.variable} antialiased`}
         suppressHydrationWarning
       >
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-TJH4S29Q"
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          ></iframe>
-        </noscript>
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-black focus:px-4 focus:py-2 focus:rounded"

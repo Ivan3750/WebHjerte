@@ -170,7 +170,7 @@ const own = [
       { q: "Hvad sker der, hvis jeg stopper med at betale for hosting?", a: "Hjemmesiden går offline. Derfor er det vigtigt, at du ejer domænet og har en kopi af siden, så den kan flyttes til en anden udbyder." },
     ],
     related: [
-      { href: "/blog/hvad-koster-en-hjemmeside-2026", title: "Hvad koster en hjemmeside i 2026?", desc: "Priser på selve hjemmesiden." },
+      { href: "/blog/hvad-koster-en-hjemmeside-2026", title: "Hvad koster en hjemmeside i 2027?", desc: "Priser på selve hjemmesiden." },
       { href: "/hosting-og-vedligeholdelse", title: "Hosting og vedligeholdelse", desc: "Fra 249 kr/md uden binding." },
       { href: "/services#priser", title: "Hjemmeside priser", desc: "Faste pakker og priser." },
     ],

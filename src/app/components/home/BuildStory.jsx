@@ -276,7 +276,7 @@ export default function BuildStory() {
   const lineScale = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   return (
-    <section ref={ref} className="scene relative bg-[#1c1e1e] h-[380vh] md:h-[440vh]">
+    <section ref={ref} className="scene relative bg-[#1c1e1e] h-[260vh] md:h-[280vh]">
       <div className="sticky top-[68px] h-[calc(100dvh-68px)] overflow-hidden">
         <div className="relative h-full max-w-7xl mx-auto px-5 sm:px-10 lg:px-16 grid md:grid-cols-[1fr_1.1fr] gap-4 md:gap-14 items-center content-center md:content-stretch py-4 md:py-10">
           {/* Mockup (øverst på mobil) */}

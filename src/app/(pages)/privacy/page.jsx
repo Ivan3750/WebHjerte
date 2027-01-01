@@ -1,4 +1,5 @@
 import PageHero from "../../components/ui/PageHero";
+import CookieSettingsButton from "../../components/ui/CookieSettingsButton";
 export const metadata = {
   title: "Privatlivspolitik | WebHjerte",
   description:
@@ -17,7 +18,7 @@ const TermsOfUse = () => {
             className="tab-content translations-content-item en visible text w-full "
             id="en"
           >
-            <p>Sidst opdateret: 31. december 2026</p>
+            <p>Sidst opdateret: 1. januar 2027</p>
             <p>
               Denne privatlivspolitik beskriver vores politikker og procedurer
               for indsamling, brug og videregivelse af dine oplysninger, når du
@@ -549,6 +550,52 @@ const TermsOfUse = () => {
               Du rådes til at gennemgå denne privatlivspolitik regelmæssigt for
               eventuelle ændringer. Ændringer i denne privatlivspolitik træder i
               kraft, når de offentliggøres på denne side.
+            </p>
+            <h2>Tjenester, vi bruger</h2>
+            <ul>
+              <li>
+                <p>
+                  <strong>Cookiebot (Usercentrics):</strong> viser cookiebanneret og gemmer dit samtykke. Nødvendig.
+                </p>
+              </li>
+              <li>
+                <p>
+                  <strong>Google Analytics og Google Tag Manager (Google):</strong> måler besøg og henvendelser. Indlæses kun, hvis du accepterer statistik-cookies.
+                </p>
+              </li>
+              <li>
+                <p>
+                  <strong>Ahrefs Web Analytics:</strong> måler besøgstal. Indlæses kun, hvis du accepterer statistik-cookies.
+                </p>
+              </li>
+              <li>
+                <p>
+                  <strong>Plerdy:</strong> registrerer klik og scroll, så siderne kan forbedres. Indlæses kun, hvis du accepterer statistik-cookies.
+                </p>
+              </li>
+              <li>
+                <p>
+                  <strong>Telegram:</strong> når du sender en formular, får Ivan dine oplysninger (navn, e-mail, telefon, besked og hvilken kanal du kom fra) som en besked i Telegram.
+                </p>
+              </li>
+              <li>
+                <p>
+                  <strong>Google PageSpeed Insights:</strong> når du bruger det gratis SEO-tjek, sendes den webadresse, du indtaster, til Google.
+                </p>
+              </li>
+              <li>
+                <p>
+                  <strong>Vercel:</strong> hoster hjemmesiden og behandler tekniske oplysninger som IP-adresse for at levere siderne.
+                </p>
+              </li>
+            </ul>
+            <p>
+              Din browser gemmer desuden lokalt, hvilken kanal du først kom fra
+              (fx Google eller en annonce). Oplysningen sendes kun med, hvis du
+              selv sender en formular.
+            </p>
+            <p>
+              <CookieSettingsButton />
             </p>
             <h2>Behandling af data via AI-tjenester</h2>
             <p>

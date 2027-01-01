@@ -1,5 +1,8 @@
 import { NextResponse } from "next/server";
 
+// Lighthouse-kørslen tager ofte 20–40 sekunder
+export const maxDuration = 60;
+
 // Simpel in-memory rate limit, så Google API-nøglen ikke kan misbruges til masseopslag
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 6;
