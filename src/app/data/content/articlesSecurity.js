@@ -65,11 +65,32 @@ export const securityArticles = [
         },
       },
       {
-        h2: "Vil du have hjælp til at holde siden sikker?",
+        h2: "Sådan kan jeg hjælpe dig",
         paragraphs: [
           "Ingen kan love, at en hjemmeside aldrig bliver angrebet. Men faste opdateringer, backup og overvågning gør risikoen mindre og oprydningen hurtigere. Det kan jeg tage mig af, så du ikke skal huske det.",
         ],
-        cta: { href: "/hosting-og-vedligeholdelse", label: "Hosting og vedligeholdelse" },
+        subs: [
+          {
+            h3: "Vedligeholdelse Basis",
+            paragraphs: ["Siden kører sikkert og hurtigt. Du får hosting og SSL-certifikat, daglig backup, opdateringer og sikkerhed, overvågning af oppetid og fornyelse af domænet."],
+          },
+          {
+            h3: "Vedligeholdelse Standard",
+            paragraphs: ["Til dig, der løbende retter tekster. Du får alt i Basis, op til 30 minutters ændringer om måneden, en månedlig statusrapport og svar inden for 1 hverdag."],
+          },
+          {
+            h3: "Vedligeholdelse Pro",
+            paragraphs: ["Til dig, der også vil vokse på Google. Du får alt i Standard, op til 2 timers ændringer om måneden, SEO-rapport fra Search Console, indsamling af Google-anmeldelser og opdatering af din Google Business Profile."],
+            cta: { href: "/hosting-og-vedligeholdelse", label: "Se vedligeholdelse" },
+          },
+          {
+            h3: "Ny hjemmeside, webshop og SEO",
+            paragraphs: [
+              "Er siden så gammel, at den ikke længere kan opdateres forsvarligt, bygger jeg en ny: hjemmeside, WordPress eller webshop til fast pris. Jeg hjælper også med at blive fundet på Google.",
+            ],
+            cta: { href: "/services", label: "Se alle ydelser" },
+          },
+        ],
       },
     ],
     faqs: [

@@ -529,8 +529,16 @@ Skriv ned, hvor siden er hostet, hvor domænet ligger, og hvem der har adgang. N
 3. Find hullet og gendan: Gendan fra en backup fra før angrebet, og opdatér alt, før siden går live igen. Ellers kan det ske igen.
 4. Vurder persondata: Kan persondata være berørt, skal bruddet som udgangspunkt anmeldes til Datatilsynet inden for 72 timer, medmindre det sandsynligvis ikke indebærer en risiko for de berørte. Det sker via virk.dk.
 
-## Vil du have hjælp til at holde siden sikker?
+## Sådan kan jeg hjælpe dig
 Ingen kan love, at en hjemmeside aldrig bliver angrebet. Men faste opdateringer, backup og overvågning gør risikoen mindre og oprydningen hurtigere. Det kan jeg tage mig af, så du ikke skal huske det.
+### Vedligeholdelse Basis
+Siden kører sikkert og hurtigt. Du får hosting og SSL-certifikat, daglig backup, opdateringer og sikkerhed, overvågning af oppetid og fornyelse af domænet.
+### Vedligeholdelse Standard
+Til dig, der løbende retter tekster. Du får alt i Basis, op til 30 minutters ændringer om måneden, en månedlig statusrapport og svar inden for 1 hverdag.
+### Vedligeholdelse Pro
+Til dig, der også vil vokse på Google. Du får alt i Standard, op til 2 timers ændringer om måneden, SEO-rapport fra Search Console, indsamling af Google-anmeldelser og opdatering af din Google Business Profile.
+### Ny hjemmeside, webshop og SEO
+Er siden så gammel, at den ikke længere kan opdateres forsvarligt, bygger jeg en ny: hjemmeside, WordPress eller webshop til fast pris. Jeg hjælper også med at blive fundet på Google.
 
 ## Ofte stillede spørgsmål
 Q: Kan en lille hjemmeside virkelig blive hacket?
